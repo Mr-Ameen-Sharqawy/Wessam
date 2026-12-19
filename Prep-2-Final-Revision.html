@@ -1,0 +1,7343 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Final Revision | Prep 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Fredoka:wght@400;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#ff9f43;--secondary:#00b894;--accent:#54a0ff;--dark:#222f3e;--bg:#f7f1e3;--danger:#ff6b6b}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Nunito','Cairo',sans-serif}body{background:var(--bg);background-image:radial-gradient(#00d2d3 1px,transparent 1px);background-size:20px 20px;color:var(--dark);min-height:100vh;display:flex;flex-direction:column;align-items:center}header{background:#fff;width:100%;padding:20px;text-align:center;box-shadow:0 4px 15px #0001;border-bottom:5px solid var(--primary)}h1{color:#00a8a8;font-family:Fredoka,sans-serif;font-size:2.2rem;text-shadow:2px 2px 0 #222f3e;margin-bottom:5px}h2{color:var(--primary);font-size:1.1rem}.container{width:95%;max-width:850px;margin:20px auto;background:white;border-radius:20px;box-shadow:0 10px 25px #0001;padding:20px;border:3px solid #00d2d3;flex:1}.screen{display:none;animation:fadeIn .4s ease-in-out}.screen.active{display:block}.input-group{margin:20px 0;text-align:center}label{display:block;font-size:1.2rem;margin-bottom:10px;font-weight:bold}input[type=text],input[type=number]{width:80%;padding:14px;font-size:1.1rem;border:3px solid #00d2d3;border-radius:50px;outline:none;text-align:center;background:#f9f9f9}input:focus{border-color:var(--primary);box-shadow:0 0 15px #ff9f434d}.btn{background:var(--primary);color:white;border:0;padding:14px 34px;font-size:1.1rem;border-radius:50px;cursor:pointer;font-weight:bold;box-shadow:0 5px 0 #e58e26;transition:.2s;margin-top:18px;width:100%;max-width:300px}.btn:active{transform:translateY(5px);box-shadow:none}.btn-blue{background:var(--accent);box-shadow:0 5px 0 #2e86de}.btn-whatsapp{background:#25d366;box-shadow:0 5px 0 #128c7e}.nav-tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px;padding-top:15px;border-top:2px dashed #eee}.tab-btn{background:#f1f2f6;border:2px solid #dfe4ea;padding:12px 20px;border-radius:15px;cursor:pointer;font-weight:bold;font-size:1.05rem;color:#747d8c;min-width:120px}.tab-btn:hover{background:#fff;border-color:var(--primary);color:var(--primary);transform:translateY(-2px)}.question-card{background:#fff;border:2px solid #f1f2f6;border-left:5px solid var(--accent);padding:18px;margin-bottom:16px;border-radius:15px}.question-text{font-size:1.12rem;font-weight:700;margin-bottom:13px;line-height:1.5}.reading-passage{background:#eef7ff;border:2px solid #b9ddff;border-radius:12px;padding:12px 14px;margin-bottom:12px;color:#24527a;font-size:1rem;line-height:1.65;font-weight:600}.reading-question{background:#fff8e8;border-left:4px solid #ff9f43;border-radius:8px;padding:10px 12px;margin-bottom:13px;color:#9a5b00;font-size:1.08rem;font-weight:700;line-height:1.5}.options-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.option-label{display:flex;align-items:center;background:#f8f9fa;padding:11px;border-radius:10px;border:2px solid #eee;cursor:pointer;font-size:1rem}.option-label:hover{border-color:var(--accent);background:#eef5ff}input[type=radio]{margin-right:10px;width:19px;height:19px;accent-color:var(--primary)}.progress{background:#eee;border-radius:20px;height:12px;margin:10px 0 20px;overflow:hidden}.progress-bar{height:100%;background:var(--secondary);width:0;transition:.3s}.score-circle{width:160px;height:160px;border-radius:50%;background:var(--secondary);color:#fff;display:flex;justify-content:center;align-items:center;font-size:3rem;font-weight:bold;margin:20px auto;border:6px solid #fff;box-shadow:0 0 0 6px var(--secondary)}.message{text-align:center;font-size:1.35rem;color:var(--primary);margin-bottom:25px;font-weight:bold}.report-section{background:#f1f2f6;padding:20px;border-radius:15px;margin-top:20px;text-align:center}.summary{text-align:center;font-weight:bold;color:#555;margin-bottom:8px}.mistakes-section{margin:15px 0;padding:15px;background:#fff5f5;border:2px solid #ffd0d0;border-radius:15px}.mistakes-title{color:#d63031;text-align:center;font-weight:bold;margin-bottom:10px;font-family:Cairo}.mistake-item{padding:9px 0;border-bottom:1px solid #ffdede;line-height:1.5}.mistake-item:last-child{border-bottom:0}.mistake-q{font-weight:bold}.wrong-answer{color:#d63031}.correct-answer{color:#168f62}footer{padding:20px;font-size:1rem;color:#666;text-align:center;font-weight:bold;background:#fff;width:100%;margin-top:20px;border-top:1px solid #eee}.heart{color:red}@keyframes fadeIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}@media(max-width:600px){.options-grid{grid-template-columns:1fr}h1{font-size:1.8rem}.score-circle{width:130px;height:130px;font-size:2.5rem}.container{width:100%;border:none;border-radius:0}.tab-btn{width:45%}}
+
+/* ---- additions ---- */
+input[type=tel]{width:80%;padding:14px;font-size:1.1rem;border:3px solid #00d2d3;border-radius:50px;outline:none;text-align:center;background:#f9f9f9}
+.option-label:focus-within{border-color:var(--accent);background:#eef5ff}
+.option-label.selected{border-color:var(--primary);background:#fff4e6}
+.skills-title{text-align:center;font-family:Cairo,sans-serif;font-weight:bold;color:#555;margin:16px 0 8px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:18px}
+.skill-chip{border:2px solid #dfe4ea;background:#f1f2f6;border-radius:14px;padding:8px 16px;min-width:120px;text-align:center;font-weight:bold}
+.skill-chip small{display:block;font-size:1.05rem;margin-top:2px}
+.skill-chip.good{border-color:#2ed573;background:#eafaf1;color:#168f62}
+.skill-chip.mid{border-color:#ffa502;background:#fff6e5;color:#b36b00}
+.skill-chip.low{border-color:#ff6b6b;background:#fff0f0;color:#d63031}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:15px}
+.actions .btn{margin-top:0}
+.mistake-item bdi{font-weight:bold}
+@media(prefers-reduced-motion:reduce){.screen{animation:none}.btn,.tab-btn,.progress-bar{transition:none}}
+
+/* ---- additions ---- */
+.options-grid label:last-child:nth-child(odd){grid-column:1/-1}
+/* ---- contact bar ---- */
+.contact-bar{width:100%;background:var(--dark);color:#fff;border-bottom:4px solid var(--primary);padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;align-items:center;font-family:'Cairo','Nunito',sans-serif}
+.contact-bar .cb-name{font-family:Fredoka,'Cairo',sans-serif;font-weight:600;font-size:1.05rem;letter-spacing:.3px}
+.contact-bar .cb-links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.contact-bar a{color:#fff;text-decoration:none;font-weight:bold;font-size:.95rem;padding:6px 16px;border-radius:50px;background:rgba(255,255,255,.14);transition:.2s}
+.contact-bar a:hover{transform:translateY(-2px)}
+.contact-bar a.wa{background:#25d366}
+.contact-bar a.call{background:var(--accent)}
+</style>
+</head>
+<body>
+<div class="contact-bar">
+  <span class="cb-name">Mrs. Wessam Ragab</span>
+  <span class="cb-links">
+    <a class="call" href="tel:+201225878491">📞 01225878491</a>
+    <a class="wa" href="https://wa.me/201225878491" target="_blank" rel="noopener" lang="ar" dir="rtl">💬 تواصل عبر الواتس</a>
+  </span>
+</div>
+
+<header><h1>Final Revision - Prep 2</h1><h2>Vocabulary</h2></header>
+<div class="container">
+
+<section id="welcome-screen" class="screen active">
+  <div class="input-group">
+    <div style="font-size:3rem;margin-bottom:10px">👋</div>
+    <h3 lang="ar" dir="rtl" style="margin-bottom:20px;font-family:Cairo">أهلاً بك يا بطل!</h3>
+    <label for="studentName">Enter Student Name:</label>
+    <input type="text" id="studentName" placeholder="e.g., Ahmed Ali" autocomplete="off">
+  </div>
+  <p lang="ar" dir="rtl" style="text-align:center;color:var(--dark);font-weight:bold;font-family:Cairo;font-size:1.15rem">اختر الموديول لتبدأ الاختبار</p>
+  <div class="nav-tabs" id="model-tabs"></div>
+</section>
+
+<section id="quiz-screen" class="screen">
+  <div style="text-align:center;margin-bottom:15px">
+    <h3 id="model-title" style="color:var(--primary)"></h3>
+    <div id="question-counter" class="summary"></div>
+  </div>
+  <div class="progress"><div id="progress-bar" class="progress-bar"></div></div>
+  <div id="quiz-content"></div>
+  <div style="text-align:center;padding-bottom:20px"><button class="btn" onclick="submitQuiz()">Submit Answers ✅</button></div>
+</section>
+
+<section id="result-screen" class="screen">
+  <div class="score-circle" id="score-display">0/30</div>
+  <div class="message" id="encouragement-msg"></div>
+  <div class="summary" id="result-summary"></div>
+  <div class="skills-title" lang="ar" dir="rtl">مستواك في كل مهارة</div>
+  <div class="skills" id="skills-box"></div>
+  <div id="mistakes-section" class="mistakes-section"></div>
+  <div class="report-section">
+    <h3 lang="ar" dir="rtl" style="margin-bottom:15px;font-family:Cairo">أرسل التقرير للمستر</h3>
+    <div id="teacher-phone-group">
+      <label for="teacherPhone" style="font-size:1rem">Teacher's WhatsApp Number:</label>
+      <input type="tel" id="teacherPhone" placeholder="01xxxxxxxxx" inputmode="numeric" autocomplete="off">
+    </div>
+    <button class="btn btn-whatsapp" onclick="sendWhatsApp()">Send via WhatsApp 💬</button>
+  </div>
+  <div class="actions">
+    <button class="btn" onclick="retryModule()">Retry This Module 🔁</button>
+    <button class="btn btn-blue" onclick="backToModules()">Try Another Module 🔄</button>
+  </div>
+</section>
+
+</div>
+<footer>Made with Love by Mrs. Wessam Ragab <span class="heart">❤</span></footer>
+
+<script>
+// ============================================================
+//  Settings (تقدر تعدلهم بسهولة)
+// ============================================================
+// Put the teacher's number here (e.g. '01012345678') to hide the phone box from students.
+// Leave it empty '' and the student types it once (it is remembered on that device).
+const TEACHER_PHONE = '01225878491';
+const SHUFFLE_QUESTIONS = true;   // random question order every attempt
+const SHUFFLE_OPTIONS   = true;   // random answer order every attempt
+const MAX_MISTAKES_IN_REPORT = 10;
+
+// ============================================================
+//  Questions  (tag = Vocabulary | Grammar | Reading)
+// ============================================================
+const allModels = {
+  "1": [
+    {
+      "q": "A/An “...............” is a group of countries on one large land area.",
+      "options": [
+        "continent",
+        "country",
+        "city",
+        "town"
+      ],
+      "a": "continent",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If you feel ............... about something online, you should talk to an adult.",
+      "options": [
+        "comfortable",
+        "trusted",
+        "uncomfortable",
+        "respectful"
+      ],
+      "a": "uncomfortable",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An “...............” is something that blocks your path.",
+      "options": [
+        "obstacle",
+        "courage",
+        "bravery",
+        "step"
+      ],
+      "a": "obstacle",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is a piece of creative work.",
+      "options": [
+        "Courage",
+        "Artwork",
+        "Self-discovery",
+        "Love"
+      ],
+      "a": "Artwork",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Gen Alpha is helping to ............... the future with their new ideas.",
+      "options": [
+        "shape",
+        "limit",
+        "believe",
+        "wonder"
+      ],
+      "a": "shape",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An “...............” is a strong effect that something has on someone or something.",
+      "options": [
+        "form",
+        "thought",
+        "impact",
+        "step"
+      ],
+      "a": "impact",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is an object made by shaping materials like stone, wood, etc.",
+      "options": [
+        "Meme",
+        "Health",
+        "Sculpture",
+        "Tree"
+      ],
+      "a": "Sculpture",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is a cover for the face, often used in celebrations, shows, or for protection.",
+      "options": [
+        "nose",
+        "mask",
+        "tree",
+        "star"
+      ],
+      "a": "mask",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means being brave when facing difficulties.",
+      "options": [
+        "Obstacle",
+        "Challenge",
+        "Courage",
+        "Determination"
+      ],
+      "a": "Courage",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Many teenagers ............... funny memes with their friends on social media.",
+      "options": [
+        "limit",
+        "share",
+        "balance",
+        "wonder"
+      ],
+      "a": "share",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Everything you do online leaves a/an ............... , like a footprint.",
+      "options": [
+        "privacy",
+        "trace",
+        "danger",
+        "password"
+      ],
+      "a": "trace",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is an idea, opinion, or something that comes to your mind.",
+      "options": [
+        "nose",
+        "thought",
+        "tree",
+        "star"
+      ],
+      "a": "thought",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means something strange or unknown that makes you curious.",
+      "options": [
+        "Small",
+        "Mysterious",
+        "Smart",
+        "Clever"
+      ],
+      "a": "Mysterious",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Gen Alpha should use social media ............... .",
+      "options": [
+        "foolishly",
+        "wisely",
+        "carelessly",
+        "badly"
+      ],
+      "a": "wisely",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... password is like a secret code that only you know.",
+      "options": [
+        "unsafe",
+        "careless",
+        "weak",
+        "strong"
+      ],
+      "a": "strong",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is a material used for making pottery and sculptures.",
+      "options": [
+        "Personality",
+        "Clay",
+        "Parent",
+        "Emotion"
+      ],
+      "a": "Clay",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is a difficult situation or task.",
+      "options": [
+        "challenge",
+        "medal",
+        "result",
+        "success"
+      ],
+      "a": "challenge",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is a collection of valuable things like gold, silver, or jewels.",
+      "options": [
+        "Team",
+        "Tea",
+        "Water",
+        "Treasure"
+      ],
+      "a": "Treasure",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is a popular new development, often seen in digital content.",
+      "options": [
+        "balance",
+        "trend",
+        "community",
+        "skill"
+      ],
+      "a": "trend",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is an action in a series that is part of a process or procedure.",
+      "options": [
+        "journey",
+        "mystery",
+        "trip",
+        "step"
+      ],
+      "a": "step",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Here are some ............... to help you protect your privacy and keep your information secure.",
+      "options": [
+        "trees",
+        "stars",
+        "books",
+        "tips"
+      ],
+      "a": "tips",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means allowing people to take part or respond directly.",
+      "options": [
+        "True",
+        "Special",
+        "Interactive",
+        "Bad"
+      ],
+      "a": "Interactive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means not giving up easily.",
+      "options": [
+        "Determination",
+        "Love",
+        "Hate",
+        "Medal"
+      ],
+      "a": "Determination",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” means a group of people born around the same time.",
+      "options": [
+        "habit",
+        "generation",
+        "language",
+        "mountain"
+      ],
+      "a": "generation",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” are dead bodies that have been preserved for a long time, especially in ancient Egypt.",
+      "options": [
+        "Pants",
+        "Plants",
+        "Mummies",
+        "Birds"
+      ],
+      "a": "Mummies",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means something that has many parts and may be difficult to understand.",
+      "options": [
+        "Complex",
+        "Talented",
+        "Simple",
+        "Useful"
+      ],
+      "a": "Complex",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means very hard to believe; amazing.",
+      "options": [
+        "True",
+        "Fake",
+        "Incredible",
+        "Tall"
+      ],
+      "a": "Incredible",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Digital ............... is the path or history of your activities online.",
+      "options": [
+        "farm",
+        "footprint",
+        "toy",
+        "trend"
+      ],
+      "a": "footprint",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Soha felt ............... after she passed her quiz.",
+      "options": [
+        "discouraged",
+        "sad",
+        "proud",
+        "lazy"
+      ],
+      "a": "proud",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means more important than usual.",
+      "options": [
+        "Fat",
+        "Small",
+        "Smart",
+        "Special"
+      ],
+      "a": "Special",
+      "tag": "Vocabulary"
+    }
+  ],
+  "2": [
+    {
+      "q": "“...............” are small things people buy or keep to remember a place or trip.",
+      "options": [
+        "Chairs",
+        "Tasks",
+        "Desks",
+        "Souvenirs"
+      ],
+      "a": "Souvenirs",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "She had been ............... for six months to run a long race in her city.",
+      "options": [
+        "saying",
+        "asking",
+        "facing",
+        "training"
+      ],
+      "a": "training",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” are computer programs that allow people to share information, opinions, pictures, videos, etc. on the internet.",
+      "options": [
+        "Social media",
+        "Self-discovery",
+        "Love",
+        "Courage"
+      ],
+      "a": "Social media",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is a custom that people do regularly.",
+      "options": [
+        "chair",
+        "tradition",
+        "courage",
+        "bravery"
+      ],
+      "a": "tradition",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means the state of being free from public attention.",
+      "options": [
+        "Privacy",
+        "Setting",
+        "Data",
+        "Footprint"
+      ],
+      "a": "Privacy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” are individuals who have grown up with technology, such as computers, the internet, and mobile devices.",
+      "options": [
+        "Digital natives",
+        "Digital devices",
+        "Digital cameras",
+        "Digital machines"
+      ],
+      "a": "Digital natives",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is a particular form of something that is different from others of the same.",
+      "options": [
+        "Paint",
+        "Plant",
+        "Version",
+        "Bird"
+      ],
+      "a": "Version",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means to be worth a lot of money.",
+      "options": [
+        "Terrible",
+        "Bad",
+        "Brave",
+        "Valuable"
+      ],
+      "a": "Valuable",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is one millionth of a billionth of a second.",
+      "options": [
+        "Chair",
+        "Task",
+        "Femtosecond",
+        "Souvenir"
+      ],
+      "a": "Femtosecond",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” are small digital images or icons used to express ideas or emotions in electronic communication.",
+      "options": [
+        "Emojis",
+        "Books",
+        "Desks",
+        "Chairs"
+      ],
+      "a": "Emojis",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I ............... many challenges, but I stayed strong and determined.",
+      "options": [
+        "faced",
+        "drove",
+        "arrived",
+        "stayed"
+      ],
+      "a": "faced",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is the number of people living in a place.",
+      "options": [
+        "Color",
+        "Violence",
+        "Population",
+        "Pollution"
+      ],
+      "a": "Population",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means free from danger or risk.",
+      "options": [
+        "Thin",
+        "Short",
+        "Secure",
+        "Big"
+      ],
+      "a": "Secure",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means made up of many bright or different colors.",
+      "options": [
+        "Colorful",
+        "Stupid",
+        "Courageous",
+        "Safe"
+      ],
+      "a": "Colorful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I’m proud ............... you.",
+      "options": [
+        "of",
+        "off",
+        "at",
+        "in"
+      ],
+      "a": "of",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is a famous place or building people visit.",
+      "options": [
+        "watch",
+        "face",
+        "landmark",
+        "moon"
+      ],
+      "a": "landmark",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is the amount of time spent looking at a screen.",
+      "options": [
+        "Bedtime",
+        "Free time",
+        "Screen time",
+        "Timer"
+      ],
+      "a": "Screen time",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An “...............” is a secret word or phrase used to access personal information.",
+      "options": [
+        "password",
+        "meme",
+        "emoji",
+        "post"
+      ],
+      "a": "password",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To “...............” is to take part in something or become involved.",
+      "options": [
+        "engage with",
+        "drive",
+        "ride",
+        "write"
+      ],
+      "a": "engage with",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I asked my father ............... help.",
+      "options": [
+        "of",
+        "for",
+        "at",
+        "in"
+      ],
+      "a": "for",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is the main city of a country.",
+      "options": [
+        "Continent",
+        "Capital",
+        "Landmark",
+        "Population"
+      ],
+      "a": "Capital",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I can't understand the instructions of this machine. They are ............... .",
+      "options": [
+        "simple",
+        "complex",
+        "clear",
+        "easy"
+      ],
+      "a": "complex",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” mean information processed or stored by a computer.",
+      "options": [
+        "Jobs",
+        "Qualities",
+        "Study",
+        "Data"
+      ],
+      "a": "Data",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is a situation in which different things are of equal or proper weight or amount.",
+      "options": [
+        "Generation",
+        "Meme",
+        "Emoji",
+        "Balance"
+      ],
+      "a": "Balance",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is the information that you send to or receive from someone.",
+      "options": [
+        "balance",
+        "message",
+        "start",
+        "generation"
+      ],
+      "a": "message",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We ............... the old city and took many photos.",
+      "options": [
+        "watered",
+        "explored",
+        "ate",
+        "drank"
+      ],
+      "a": "explored",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Soha always enjoyed English, but this year she ............... a new challenge.",
+      "options": [
+        "ate",
+        "faced",
+        "slept",
+        "washed"
+      ],
+      "a": "faced",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... are popular new developments, often seen in digital content or social behavior.",
+      "options": [
+        "Dresses",
+        "Trends",
+        "Books",
+        "Notebooks"
+      ],
+      "a": "Trends",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means a mark or impression left by something.",
+      "options": [
+        "Trace",
+        "Secure",
+        "Data",
+        "Privacy"
+      ],
+      "a": "Trace",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means the first copy of its kind.",
+      "options": [
+        "Original",
+        "Formal",
+        "Incredible",
+        "Tall"
+      ],
+      "a": "Original",
+      "tag": "Vocabulary"
+    }
+  ],
+  "3": [
+    {
+      "q": "Many Egyptian inventors received ............... for their achievements.",
+      "options": [
+        "effects",
+        "skills",
+        "tasks",
+        "prizes"
+      ],
+      "a": "prizes",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Leila tries hard to ............... her work with her personal life.",
+      "options": [
+        "balance",
+        "delete",
+        "express",
+        "kill"
+      ],
+      "a": "balance",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Cairo has a large ............... of over 20 million people.",
+      "options": [
+        "imagination",
+        "gallery",
+        "pollution",
+        "population"
+      ],
+      "a": "population",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When Mona ............... a quiz, she felt discouraged.",
+      "options": [
+        "ate",
+        "drank",
+        "failed",
+        "jumped"
+      ],
+      "a": "failed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Egyptian ............... includes ancient history, music, and food.",
+      "options": [
+        "imagination",
+        "gallery",
+        "culture",
+        "material"
+      ],
+      "a": "culture",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is the environment in which something is set.",
+      "options": [
+        "shop",
+        "school",
+        "hospital",
+        "setting"
+      ],
+      "a": "setting",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Every morning, I go ............... a run in the park.",
+      "options": [
+        "of",
+        "for",
+        "at",
+        "in"
+      ],
+      "a": "for",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The painting is so ............... and colorful.",
+      "options": [
+        "imagination",
+        "gallery",
+        "amazing",
+        "materials"
+      ],
+      "a": "amazing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Her story can ............... people not to give up.",
+      "options": [
+        "inspire",
+        "damage",
+        "neglect",
+        "forget"
+      ],
+      "a": "inspire",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should ............... your screen time. It's good for you.",
+      "options": [
+        "jump",
+        "limit",
+        "rise",
+        "increase"
+      ],
+      "a": "limit",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means something that is personal and not meant to be shared with everyone.",
+      "options": [
+        "Stupid",
+        "Private",
+        "Clever",
+        "Smart"
+      ],
+      "a": "Private",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The trip to Cairo was ............... because I saw the Pyramids.",
+      "options": [
+        "imagination",
+        "unforgettable",
+        "culture",
+        "material"
+      ],
+      "a": "unforgettable",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Artists can use different ............... in their artwork.",
+      "options": [
+        "imagination",
+        "gallery",
+        "amazing",
+        "materials"
+      ],
+      "a": "materials",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The first step in the process of turning an idea into an invention is ............... a problem.",
+      "options": [
+        "testing",
+        "finding",
+        "making",
+        "solving"
+      ],
+      "a": "finding",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Some ............... express our feelings.",
+      "options": [
+        "streets",
+        "emojis",
+        "dresses",
+        "skirts"
+      ],
+      "a": "emojis",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is the knowledge or skill that you get from doing, seeing or feeling things.",
+      "options": [
+        "Experience",
+        "Experiment",
+        "Generation",
+        "Job"
+      ],
+      "a": "Experience",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Mona had never run such a long ............... before.",
+      "options": [
+        "determination",
+        "bravery",
+        "courage",
+        "race"
+      ],
+      "a": "race",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We watched a traditional ............... during the festival.",
+      "options": [
+        "imagination",
+        "gallery",
+        "ceremony",
+        "materials"
+      ],
+      "a": "ceremony",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... were born from around 2010 to the mid-2020s.",
+      "options": [
+        "Gen Z",
+        "Gen Alpha",
+        "Gen Y",
+        "Gen M"
+      ],
+      "a": "Gen Alpha",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We went to the art ............... to see the new paintings.",
+      "options": [
+        "imagination",
+        "gallery",
+        "amazing",
+        "materials"
+      ],
+      "a": "gallery",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Ahmed Zewail was not only a scientist but also a ............... model.",
+      "options": [
+        "rule",
+        "role",
+        "roll",
+        "line"
+      ],
+      "a": "role",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I can't ............... out the answer to this math problem.",
+      "options": [
+        "write",
+        "figure",
+        "call",
+        "leave"
+      ],
+      "a": "figure",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "With a little ............... , you can change simple ideas into amazing works of art.",
+      "options": [
+        "imagination",
+        "gallery",
+        "amazing",
+        "materials"
+      ],
+      "a": "imagination",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When Laila ran at a good ............... , the crowd was cheering.",
+      "options": [
+        "weak",
+        "speed",
+        "team",
+        "beam"
+      ],
+      "a": "speed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Asia and Africa are two different ............... .",
+      "options": [
+        "countries",
+        "cities",
+        "capitals",
+        "continents"
+      ],
+      "a": "continents",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is a person who is fully grown up.",
+      "options": [
+        "child",
+        "toddler",
+        "adult",
+        "teenager"
+      ],
+      "a": "adult",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "They use online ............... for learning and connecting with friends worldwide.",
+      "options": [
+        "tombs",
+        "deserts",
+        "storms",
+        "platforms"
+      ],
+      "a": "platforms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Laila kept ............... because she didn't want to give up.",
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "went"
+      ],
+      "a": "going",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... person is believed to be honest.",
+      "options": [
+        "trusted",
+        "old",
+        "short",
+        "tall"
+      ],
+      "a": "trusted",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Many inventions start with a simple ............... .",
+      "options": [
+        "impact",
+        "thought",
+        "building",
+        "sound"
+      ],
+      "a": "thought",
+      "tag": "Vocabulary"
+    }
+  ],
+  "4": [
+    {
+      "q": "A/An ............... is anything an artist makes to express their ideas and feelings.",
+      "options": [
+        "experiment",
+        "artwork",
+        "discovery",
+        "tradition"
+      ],
+      "a": "artwork",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can use technology to ............... global problems.",
+      "options": [
+        "wave",
+        "wait",
+        "stay",
+        "solve"
+      ],
+      "a": "solve",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The Pyramids are the most famous ............... in Egypt.",
+      "options": [
+        "landmark",
+        "population",
+        "tradition",
+        "culture"
+      ],
+      "a": "landmark",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "It's important to stay ............... online.",
+      "options": [
+        "safe",
+        "tall",
+        "bad",
+        "dangerous"
+      ],
+      "a": "safe",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Laila didn't ............... the race or a medal, but she won against her fear.",
+      "options": [
+        "win",
+        "stay",
+        "cheer",
+        "shake"
+      ],
+      "a": "win",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Gen Alpha are true ............... because they grew up with technology everywhere.",
+      "options": [
+        "digital natives",
+        "designers",
+        "experts",
+        "conflicts"
+      ],
+      "a": "digital natives",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Creativity is a valuable life ............... .",
+      "options": [
+        "feeling",
+        "vision",
+        "skill",
+        "metal"
+      ],
+      "a": "skill",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Instead of giving up, she showed ............... .",
+      "options": [
+        "sadness",
+        "determination",
+        "laziness",
+        "shopping"
+      ],
+      "a": "determination",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My brother studies medicine at Cairo ............... .",
+      "options": [
+        "Tower",
+        "University",
+        "School",
+        "History"
+      ],
+      "a": "University",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Some galleries are filled with amazing ............... .",
+      "options": [
+        "subjects",
+        "crops",
+        "liquids",
+        "paintings"
+      ],
+      "a": "paintings",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A wedding is a type of ............... that is celebrated in many cultures.",
+      "options": [
+        "population",
+        "landmark",
+        "ceremony",
+        "souvenir"
+      ],
+      "a": "ceremony",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Always keep your accounts ............... by using strong passwords.",
+      "options": [
+        "free",
+        "secure",
+        "public",
+        "bad"
+      ],
+      "a": "secure",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Many kids use apps to ............... with friends through short videos.",
+      "options": [
+        "brainstorm",
+        "communicate",
+        "stress",
+        "disappoint"
+      ],
+      "a": "communicate",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should ............... yourself to succeed.",
+      "options": [
+        "doubt",
+        "refuse",
+        "ignore",
+        "trust"
+      ],
+      "a": "trust",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The people of Tokyo are described as polite and ............... .",
+      "options": [
+        "lazy",
+        "noisy",
+        "disrespectful",
+        "respectful"
+      ],
+      "a": "respectful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "She was ............... a big challenge.",
+      "options": [
+        "listening",
+        "reading",
+        "looking",
+        "facing"
+      ],
+      "a": "facing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I truly believe that art should actively connect and really ............... with people.",
+      "options": [
+        "engage",
+        "hide",
+        "discover",
+        "feel"
+      ],
+      "a": "engage",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A good online ............... includes time for both learning and fun.",
+      "options": [
+        "empathy",
+        "balance",
+        "notification",
+        "moral"
+      ],
+      "a": "balance",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Never ............... personal information with strangers.",
+      "options": [
+        "talk",
+        "remove",
+        "share",
+        "check"
+      ],
+      "a": "share",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Giving gifts at Eid is an important ............... in many countries.",
+      "options": [
+        "center",
+        "tradition",
+        "capital",
+        "landmark"
+      ],
+      "a": "tradition",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Gen Alpha often ............... new trends faster than adults.",
+      "options": [
+        "misunderstand",
+        "discover",
+        "frustrate",
+        "limit"
+      ],
+      "a": "discover",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Many people experience a feeling of ............... when they stand on a very high place.",
+      "options": [
+        "fear",
+        "hunger",
+        "thirst",
+        "boredom"
+      ],
+      "a": "fear",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Your digital ............... shows what you do online.",
+      "options": [
+        "privacy",
+        "footprint",
+        "settings",
+        "password"
+      ],
+      "a": "footprint",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "There are many jobs in the ............... of technology.",
+      "options": [
+        "field",
+        "farm",
+        "land",
+        "ground"
+      ],
+      "a": "field",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A place where you can go to see paintings and sculptures is called a ............... .",
+      "options": [
+        "museum",
+        "cinema",
+        "library",
+        "stadium"
+      ],
+      "a": "museum",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The old castle ‫ القلعة‬was full of ............... passages ‫ ممرات‬and hidden rooms.",
+      "options": [
+        "modern",
+        "mysterious",
+        "clear",
+        "open"
+      ],
+      "a": "mysterious",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The prefix “dis -” in “discouraged” gives the ............... meaning.",
+      "options": [
+        "same",
+        "opposite",
+        "similar",
+        "noun"
+      ],
+      "a": "opposite",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is someone whose job is to show visitors a place or an area.",
+      "options": [
+        "tour guide",
+        "driver",
+        "visitor",
+        "blogger"
+      ],
+      "a": "tour guide",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... like YouTube and Instagram are popular with Gen Z and Gen Alpha.",
+      "options": [
+        "Conflicts",
+        "Social media",
+        "Moral values",
+        "Practical skills"
+      ],
+      "a": "Social media",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A large ............... is in the stadium to watch the final match of the championship.",
+      "options": [
+        "speech",
+        "process",
+        "audience",
+        "design"
+      ],
+      "a": "audience",
+      "tag": "Vocabulary"
+    }
+  ],
+  "5": [
+    {
+      "q": "Good ............... settings help you protect your information.",
+      "options": [
+        "share",
+        "effect",
+        "action",
+        "privacy"
+      ],
+      "a": "privacy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The artist used different ............... , like stone and wood for his sculpture.",
+      "options": [
+        "materials",
+        "ideas",
+        "emotions",
+        "galleries"
+      ],
+      "a": "materials",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "She brought back a small statue as a ............... from her trip to Luxor.",
+      "options": [
+        "mummy",
+        "treasure",
+        "souvenir",
+        "mask"
+      ],
+      "a": "souvenir",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a place where you can see stunning pieces of art.",
+      "options": [
+        "workshop",
+        "theater",
+        "sitting room",
+        "gallery"
+      ],
+      "a": "gallery",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Teachers and parents are trying to limit ............... time for Gen Alpha.",
+      "options": [
+        "screen",
+        "study",
+        "healthy",
+        "balance"
+      ],
+      "a": "screen",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My grandfather says that catching fish teaches us ............... .",
+      "options": [
+        "patience",
+        "invention",
+        "beach",
+        "speech"
+      ],
+      "a": "patience",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To turn the adjective “slow” into an adverb, we add ............... .",
+      "options": [
+        "-ation",
+        "-ly",
+        "-ful",
+        "-ness"
+      ],
+      "a": "-ly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Use a strong ............... to protect your social media accounts.",
+      "options": [
+        "password",
+        "user",
+        "system",
+        "trace"
+      ],
+      "a": "password",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... with an activity is to take part in such activity or become involved in it.",
+      "options": [
+        "engage",
+        "enter",
+        "capture",
+        "include"
+      ],
+      "a": "engage",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... means to keep different things in equal and correct amounts.",
+      "options": [
+        "connect",
+        "include",
+        "share",
+        "balance"
+      ],
+      "a": "balance",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The king was buried with all his ............... including gold and jewels.",
+      "options": [
+        "mummy",
+        "treasures",
+        "clothes",
+        "souvenirs"
+      ],
+      "a": "treasures",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “hard” is a synonym for “...............”.",
+      "options": [
+        "easy",
+        "simple",
+        "difficult",
+        "brave"
+      ],
+      "a": "difficult",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is someone who introduces new ideas or creates new methods.",
+      "options": [
+        "farmer",
+        "gardener",
+        "innovator",
+        "fisherman"
+      ],
+      "a": "innovator",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “courage” is “...............”.",
+      "options": [
+        "bravery",
+        "fear",
+        "strength",
+        "power"
+      ],
+      "a": "fear",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The ............... of China is more than one billion people.",
+      "options": [
+        "continent",
+        "population",
+        "culture",
+        "tradition"
+      ],
+      "a": "population",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Small digital pictures used to show feelings in messages, like a smiley face, are called ............... .",
+      "options": [
+        "memes",
+        "trends",
+        "emojis",
+        "natives"
+      ],
+      "a": "emojis",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “-ful” in “colorful” turns a noun into a/an ............... .",
+      "options": [
+        "adverb",
+        "adjective",
+        "verb",
+        "noun"
+      ],
+      "a": "adjective",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Most websites and apps have ............... .",
+      "options": [
+        "men",
+        "dresses",
+        "settings",
+        "women"
+      ],
+      "a": "settings",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Cairo is the ............... city of Egypt.",
+      "options": [
+        "tiny",
+        "capital",
+        "small",
+        "terrible"
+      ],
+      "a": "capital",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Karim enjoys solving ............... puzzles that make him think very hard.",
+      "options": [
+        "safe",
+        "complex",
+        "simple",
+        "easy"
+      ],
+      "a": "complex",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To turn the adjective “constant” into an adverb, we add “...............”.",
+      "options": [
+        "-tion",
+        "-ity",
+        "-al",
+        "-ly"
+      ],
+      "a": "-ly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To keep your accounts safe, you should use a strong ............... with letters, numbers, and symbols.",
+      "options": [
+        "footprint",
+        "password",
+        "setting",
+        "trace"
+      ],
+      "a": "password",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "She was proud of her son when he won the competition. The opposite of “proud” is ............... .",
+      "options": [
+        "strong",
+        "glad",
+        "ashamed",
+        "pleased"
+      ],
+      "a": "ashamed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Incredible” and “amazing” are ............... .",
+      "options": [
+        "opposites",
+        "antonyms",
+        "verbs",
+        "synonyms"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Asia is the largest ............... in the world.",
+      "options": [
+        "city",
+        "country",
+        "continent",
+        "town"
+      ],
+      "a": "continent",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Your words didn't encourage me. They ............... me.",
+      "options": [
+        "discouraged",
+        "helped",
+        "supported",
+        "motivated"
+      ],
+      "a": "discouraged",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of the word “hidden” is ............... .",
+      "options": [
+        "secret",
+        "covered",
+        "unseen",
+        "visible"
+      ],
+      "a": "visible",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means keeping your personal information safe from others.",
+      "options": [
+        "Privacy",
+        "Data",
+        "A clue",
+        "An identity"
+      ],
+      "a": "Privacy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If you don't give up easily, this means you have ............... .",
+      "options": [
+        "preparation",
+        "determination",
+        "recommendation",
+        "information"
+      ],
+      "a": "determination",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of “online” is “...............”.",
+      "options": [
+        "connected",
+        "communicated",
+        "included",
+        "offline"
+      ],
+      "a": "offline",
+      "tag": "Vocabulary"
+    }
+  ],
+  "6": [
+    {
+      "q": "If students work hard like Zewail, they will achieve great ............... .",
+      "options": [
+        "poverty",
+        "wealth",
+        "success",
+        "reaction"
+      ],
+      "a": "success",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should check your privacy ............... on social media to control who sees your posts.",
+      "options": [
+        "footprints",
+        "settings",
+        "passwords",
+        "traces"
+      ],
+      "a": "settings",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We want to ............... different countries and cultures.",
+      "options": [
+        "explore",
+        "drink",
+        "wash",
+        "eat"
+      ],
+      "a": "explore",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Modern” and “...............” are synonyms.",
+      "options": [
+        "old",
+        "new",
+        "traditional",
+        "ancient"
+      ],
+      "a": "new",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To get the opposite of the word “polite”, we add the prefix ............... .",
+      "options": [
+        "dis-",
+        "il-",
+        "un-",
+        "im-"
+      ],
+      "a": "im-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of the word “valuable” is ............... .",
+      "options": [
+        "hidden",
+        "precious",
+        "harmful",
+        "cheap"
+      ],
+      "a": "precious",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "They could win the match. The antonym of “win” is “...............”.",
+      "options": [
+        "read",
+        "lose",
+        "cut",
+        "gain"
+      ],
+      "a": "lose",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My friend, Ali, finds grammar lessons difficult. He especially ............... with reported speech.",
+      "options": [
+        "started",
+        "struggled",
+        "supported",
+        "selected"
+      ],
+      "a": "struggled",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We add the suffix “...............” to form the adjective from the noun “emotion”.",
+      "options": [
+        "-ly",
+        "-able",
+        "-ic",
+        "-al"
+      ],
+      "a": "-al",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a person who solves crimes or mysteries.",
+      "options": [
+        "teacher",
+        "detective",
+        "pilot",
+        "driver"
+      ],
+      "a": "detective",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To form the noun of the verb “behave”, we add the suffix “...............”.",
+      "options": [
+        "-y",
+        "-ly",
+        "-ior",
+        "-able"
+      ],
+      "a": "-ior",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Failing a quiz makes me discouraged. The word “discouraged” can have the same meaning as ............... .",
+      "options": [
+        "happy",
+        "glad",
+        "disappointed",
+        "disagreed"
+      ],
+      "a": "disappointed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “ancient” is the antonym of “...............”.",
+      "options": [
+        "old",
+        "historic",
+        "modern",
+        "traditional"
+      ],
+      "a": "modern",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of the word “careful” is “...............”.",
+      "options": [
+        "cautious",
+        "careless",
+        "weak",
+        "powerful"
+      ],
+      "a": "careless",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When we feel that something is difficult, it takes courage to keep ............... .",
+      "options": [
+        "doing",
+        "going",
+        "playing",
+        "studying"
+      ],
+      "a": "going",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Women and girls usually follow the latest ............... in fashion.",
+      "options": [
+        "trees",
+        "trams",
+        "trends",
+        "traps"
+      ],
+      "a": "trends",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To turn the verb “organize” into an adjective, we add “...............”.",
+      "options": [
+        "-ence",
+        "-ion",
+        "-al",
+        "-d"
+      ],
+      "a": "-al",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To form the adjective from the word “artist”, we add the suffix “...............”.",
+      "options": [
+        "-ment",
+        "-ly",
+        "-tion",
+        "-ic"
+      ],
+      "a": "-ic",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “simple” is the antonym of “...............”.",
+      "options": [
+        "complex",
+        "easy",
+        "weak",
+        "clear"
+      ],
+      "a": "complex",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To turn the verb “impress” into a noun, we add “...............”.",
+      "options": [
+        "-al",
+        "-ness",
+        "-ful",
+        "-ion"
+      ],
+      "a": "-ion",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "During his journey with Science, Dr. Zewail ............... a lot of challenges.",
+      "options": [
+        "overslept",
+        "overdid",
+        "overrated",
+        "overcame"
+      ],
+      "a": "overcame",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Lazy” and “energetic” are ............... .",
+      "options": [
+        "synonyms",
+        "antonyms",
+        "nouns",
+        "adverbs"
+      ],
+      "a": "antonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You can see many different ............... in a gallery.",
+      "options": [
+        "valuable",
+        "hidden",
+        "artworks",
+        "imagination"
+      ],
+      "a": "artworks",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Gen Alpha children are ............... discovering new movements in their communities.",
+      "options": [
+        "temporary",
+        "constantly",
+        "constant",
+        "permanent"
+      ],
+      "a": "constantly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “...............” forms the noun from the verb “invent”.",
+      "options": [
+        "-al",
+        "-ed",
+        "-ion",
+        "-ment"
+      ],
+      "a": "-ion",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My brother felt ............... when he took part in the art competition.",
+      "options": [
+        "sad",
+        "excited",
+        "upset",
+        "terrible"
+      ],
+      "a": "excited",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Secure” and “safe” are “...............”.",
+      "options": [
+        "opposites",
+        "antonyms",
+        "verbs",
+        "synonyms"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Europe and America are two different ............... .",
+      "options": [
+        "countries",
+        "villages",
+        "continents",
+        "cities"
+      ],
+      "a": "continents",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Nowadays, parents are trying to ............... the time their children spend using digital devices.",
+      "options": [
+        "increase",
+        "limit",
+        "decrease",
+        "gain"
+      ],
+      "a": "limit",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Every artwork has a powerful ............... .",
+      "options": [
+        "sculpture",
+        "hidden",
+        "message",
+        "words"
+      ],
+      "a": "message",
+      "tag": "Vocabulary"
+    }
+  ],
+  "7": [
+    {
+      "q": "What are your ............... experiences in Egypt?",
+      "options": [
+        "kindness",
+        "unkindness",
+        "calmness",
+        "unforgettable"
+      ],
+      "a": "unforgettable",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is the synonym of “impact”.",
+      "options": [
+        "Cause",
+        "Start",
+        "Effect",
+        "Plan"
+      ],
+      "a": "Effect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The prefix “un-” in “uncomfortable” gives the ............... meaning.",
+      "options": [
+        "same",
+        "similar",
+        "opposite",
+        "noun"
+      ],
+      "a": "opposite",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Artists use different materials to create ............... .",
+      "options": [
+        "way",
+        "hidden",
+        "ways",
+        "sculptures"
+      ],
+      "a": "sculptures",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "He wanted to ............... the race as he hurt his knee very much.",
+      "options": [
+        "quite",
+        "quit",
+        "give",
+        "gain"
+      ],
+      "a": "quit",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Gen Alpha individuals like using technological devices to ............... their identity in today's world.",
+      "options": [
+        "decrease",
+        "create",
+        "degrade",
+        "discourage"
+      ],
+      "a": "create",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of “private” is “...............”.",
+      "options": [
+        "personal",
+        "public",
+        "open",
+        "weak"
+      ],
+      "a": "public",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “...............” forms the adjective of the noun “success”.",
+      "options": [
+        "-ness",
+        "-al",
+        "-ly",
+        "-ful"
+      ],
+      "a": "-ful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Sometimes, we want to win ............... our fear, not win a medal or a cup.",
+      "options": [
+        "for",
+        "against",
+        "to",
+        "after"
+      ],
+      "a": "against",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The Pyramids in Giza are more ............... than anything I have visited before.",
+      "options": [
+        "bad",
+        "impressive",
+        "ugly",
+        "curious"
+      ],
+      "a": "impressive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Working women try hard to ............... their personal life with their work.",
+      "options": [
+        "balance",
+        "increase",
+        "decrease",
+        "limit"
+      ],
+      "a": "balance",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The Egyptian ............... is getting higher every year.",
+      "options": [
+        "people",
+        "landmark",
+        "population",
+        "culture"
+      ],
+      "a": "population",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... is a very important life skill.",
+      "options": [
+        "Paintings",
+        "Creativity",
+        "Feelings",
+        "Artists"
+      ],
+      "a": "Creativity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Nowadays, people use emojis to ............... their emotions.",
+      "options": [
+        "limit",
+        "express",
+        "extend",
+        "exercise"
+      ],
+      "a": "express",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of \"imagination\" is ............... .",
+      "options": [
+        "local",
+        "reality",
+        "creativity",
+        "international"
+      ],
+      "a": "reality",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I have lots of ............... for the new project in Sharm El Sheikh.",
+      "options": [
+        "solve",
+        "decide",
+        "create",
+        "thoughts"
+      ],
+      "a": "thoughts",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You can join our tea ............... tomorrow in our house.",
+      "options": [
+        "ceremony",
+        "journey",
+        "culture",
+        "country"
+      ],
+      "a": "ceremony",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Leila felt ............... when she lost the race.",
+      "options": [
+        "disappoints",
+        "disappointed",
+        "disappoint",
+        "disappointing"
+      ],
+      "a": "disappointed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “...............” forms the adverb of the adjective “safe\".",
+      "options": [
+        "-al",
+        "-ment",
+        "-tion",
+        "-ly"
+      ],
+      "a": "-ly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Many parents encourage their children to use ............... skills online.",
+      "options": [
+        "digital",
+        "mechanical",
+        "manual",
+        "interpersonal"
+      ],
+      "a": "digital",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You can change your website ............... to control who can see your information.",
+      "options": [
+        "sets",
+        "settings",
+        "sits",
+        "sitting"
+      ],
+      "a": "settings",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To face any challenge, focus ............... one rule at a time.",
+      "options": [
+        "for",
+        "on",
+        "in",
+        "at"
+      ],
+      "a": "on",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The gallery is filled with amazing ............... of artwork.",
+      "options": [
+        "colorful",
+        "pieces",
+        "element",
+        "incredible"
+      ],
+      "a": "pieces",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Gen Alpha is a generation that is hoped to ............... the future.",
+      "options": [
+        "ship",
+        "shape",
+        "tape",
+        "tip"
+      ],
+      "a": "shape",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The Grand Egyptian Museum has many ancient ............... .",
+      "options": [
+        "bazaar",
+        "treasures",
+        "celebrations",
+        "shows"
+      ],
+      "a": "treasures",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should have ............... to overcome your challenges.",
+      "options": [
+        "fear",
+        "determination",
+        "anger",
+        "laziness"
+      ],
+      "a": "determination",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To succeed in life, you have to follow some ............... to reach your goals.",
+      "options": [
+        "inventions",
+        "steps",
+        "versions",
+        "problems"
+      ],
+      "a": "steps",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The artist used ............... for making this amazing statue.",
+      "options": [
+        "incredible",
+        "clay",
+        "paintings",
+        "message"
+      ],
+      "a": "clay",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A lot of people use social media to ............... with their friends around the world.",
+      "options": [
+        "fight",
+        "communicate",
+        "disagree",
+        "disappoint"
+      ],
+      "a": "communicate",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The Sphinx looks ............... for many people around the world.",
+      "options": [
+        "invaluable",
+        "frightening",
+        "mysterious",
+        "known"
+      ],
+      "a": "mysterious",
+      "tag": "Vocabulary"
+    }
+  ],
+  "8": [
+    {
+      "q": "Every artwork expresses the artist's thoughts and ............... .",
+      "options": [
+        "colorful",
+        "installations",
+        "feelings",
+        "clay"
+      ],
+      "a": "feelings",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “small” is “...............”.",
+      "options": [
+        "big",
+        "tiny",
+        "short",
+        "clear"
+      ],
+      "a": "big",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Gen Alpha are called ............... .",
+      "options": [
+        "digital",
+        "digital devices",
+        "digital natives",
+        "digital activities"
+      ],
+      "a": "digital natives",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When you face a problem, you should ............... ideas to solve it.",
+      "options": [
+        "invent",
+        "turn",
+        "feel",
+        "brainstorm"
+      ],
+      "a": "brainstorm",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To get the opposite from the adjective “possible” we add the prefix ............... .",
+      "options": [
+        "un-",
+        "im-",
+        "dis-",
+        "ir-"
+      ],
+      "a": "im-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "One of the tips for keeping safe online is to change your ............... often.",
+      "options": [
+        "crossword",
+        "compound",
+        "word order",
+        "password"
+      ],
+      "a": "password",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You can buy ............... and bargain at Khan El Khalili Bazaar.",
+      "options": [
+        "mummies",
+        "treasures",
+        "souvenirs",
+        "bodies"
+      ],
+      "a": "souvenirs",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Our school encourages students to participate in the annual art exhibition to promote ............... and imagination.",
+      "options": [
+        "amazing",
+        "creativity",
+        "art",
+        "hidden"
+      ],
+      "a": "creativity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Gen Alpha learn to use technology even ............... they learn to read.",
+      "options": [
+        "after",
+        "before",
+        "during",
+        "while"
+      ],
+      "a": "before",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The ............... in Tokyo is large, and the people are polite.",
+      "options": [
+        "population",
+        "country",
+        "continent",
+        "pollution"
+      ],
+      "a": "population",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is something difficult that you have to do.",
+      "options": [
+        "medal",
+        "challenge",
+        "prize",
+        "clue"
+      ],
+      "a": "challenge",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should keep our information ............... to stay safe online.",
+      "options": [
+        "danger",
+        "dangerous",
+        "security",
+        "secure"
+      ],
+      "a": "secure",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The engineers built a ............... of the new smartphone before making the last version.",
+      "options": [
+        "plan",
+        "impact",
+        "prototype",
+        "picture"
+      ],
+      "a": "prototype",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Each country has its own ............... and culture.",
+      "options": [
+        "souvenirs",
+        "wonders",
+        "treasures",
+        "traditions"
+      ],
+      "a": "traditions",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Your ............... is a mark or impression something leaves online.",
+      "options": [
+        "digital footprint",
+        "digital printer",
+        "paper print",
+        "fingerprint"
+      ],
+      "a": "digital footprint",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "This gallery is filled with ............... artworks.",
+      "options": [
+        "create",
+        "imagination",
+        "valuable",
+        "feelings"
+      ],
+      "a": "valuable",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "They often share ............... and use emojis to express their feelings.",
+      "options": [
+        "memos",
+        "memes",
+        "photos",
+        "book"
+      ],
+      "a": "memes",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Many famous ............... have changed the world with their amazing ideas.",
+      "options": [
+        "painters",
+        "athletes",
+        "teachers",
+        "inventors"
+      ],
+      "a": "inventors",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means long lines of cars that cannot move or are moving very slowly.",
+      "options": [
+        "Obstacle",
+        "Courage",
+        "Bravery",
+        "Traffic jam"
+      ],
+      "a": "Traffic jam",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The prefix we add to “credible” to get the opposite is “...............”.",
+      "options": [
+        "in-",
+        "un-",
+        "im-",
+        "dis-"
+      ],
+      "a": "in-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The trip to Ras Mohamed was a/an ............... experience.",
+      "options": [
+        "forgettable",
+        "geothermal",
+        "peaceful",
+        "unforgettable"
+      ],
+      "a": "unforgettable",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Parents want their children to ............... their screen time.",
+      "options": [
+        "increase",
+        "higher",
+        "limit",
+        "double"
+      ],
+      "a": "limit",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The postcards are so ............... with pictures of the temple at sunset.",
+      "options": [
+        "colorful",
+        "local",
+        "terrible",
+        "calm"
+      ],
+      "a": "colorful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Tahya Masr ............... helps solve traffic problems.",
+      "options": [
+        "Bridge",
+        "Lake",
+        "Tower",
+        "Solution"
+      ],
+      "a": "Bridge",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should all take ............... in finding a solution to the problem of pollution.",
+      "options": [
+        "port",
+        "part",
+        "party",
+        "medicine"
+      ],
+      "a": "part",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should think ............... before posting personal information online.",
+      "options": [
+        "carelessly",
+        "uncomfortable",
+        "hopefully",
+        "carefully"
+      ],
+      "a": "carefully",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should ............... a good online balance for both learning and fun.",
+      "options": [
+        "take",
+        "leave",
+        "do",
+        "find"
+      ],
+      "a": "find",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The verb “experience” means to go ............... something yourself.",
+      "options": [
+        "on",
+        "to",
+        "through",
+        "for"
+      ],
+      "a": "through",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To “...............” is to travel or go from place to place.",
+      "options": [
+        "move around",
+        "stay",
+        "drink",
+        "write"
+      ],
+      "a": "move around",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "After washing the clothes, she put them in the ............... to remove the water.",
+      "options": [
+        "oven",
+        "fridge",
+        "dryer",
+        "sink"
+      ],
+      "a": "dryer",
+      "tag": "Vocabulary"
+    }
+  ],
+  "9": [
+    {
+      "q": "She bought an ............... necklace from Khan El Khalili.",
+      "options": [
+        "bad",
+        "noisy",
+        "curious",
+        "impressive"
+      ],
+      "a": "impressive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The museum has original treasures. This means the treasures are ............... .",
+      "options": [
+        "untrue",
+        "cheap",
+        "false",
+        "real"
+      ],
+      "a": "real",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Gen Alpha are true ............... as they are born with technology all around them.",
+      "options": [
+        "digital natives",
+        "engineers",
+        "citizens",
+        "doctors"
+      ],
+      "a": "digital natives",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means feeling worried, nervous, or under pressure.",
+      "options": [
+        "Happy",
+        "Pleased",
+        "Stressed",
+        "Glad"
+      ],
+      "a": "Stressed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "His room was so ............... that it was hard to find all the clothes under the bed.",
+      "options": [
+        "neat",
+        "clean",
+        "tidy",
+        "messy"
+      ],
+      "a": "messy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Paris is the ............... city of France.",
+      "options": [
+        "citadel",
+        "castle",
+        "capital",
+        "local"
+      ],
+      "a": "capital",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “famous” is ............... .",
+      "options": [
+        "well-known",
+        "popular",
+        "unknown",
+        "ancient"
+      ],
+      "a": "unknown",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "People admire him because he is ............... and reliable.",
+      "options": [
+        "greedy",
+        "dishonest",
+        "fool",
+        "trusted"
+      ],
+      "a": "trusted",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We add the suffix “...............” to form the noun from the verb “connect”.",
+      "options": [
+        "-al",
+        "-ion",
+        "-ment",
+        "-ed"
+      ],
+      "a": "-ion",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Egypt’s historical ............... is so incredible.",
+      "options": [
+        "culture",
+        "mummies",
+        "souvenirs",
+        "continents"
+      ],
+      "a": "culture",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Be careful! The floor is wet and you might start ............... .",
+      "options": [
+        "jumping",
+        "standing",
+        "slipping",
+        "running"
+      ],
+      "a": "slipping",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My Facebook account is secure. This means it is ............... .",
+      "options": [
+        "weak",
+        "safe",
+        "unsafe",
+        "dangerous"
+      ],
+      "a": "safe",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We add the suffix “...............” to get the noun from “imagine”.",
+      "options": [
+        "-ation",
+        "-ed",
+        "-est",
+        "-ily"
+      ],
+      "a": "-ation",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is a train that runs on a single rail, usually above the ground.",
+      "options": [
+        "car",
+        "bus",
+        "taxi",
+        "monorail"
+      ],
+      "a": "monorail",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of the word “popular” is “...............”.",
+      "options": [
+        "nearby",
+        "unknown",
+        "various",
+        "known"
+      ],
+      "a": "unknown",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I bought a small statue of Horus as a ............... .",
+      "options": [
+        "treasure",
+        "stone",
+        "souvenir",
+        "mummy"
+      ],
+      "a": "souvenir",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "This necklace is ............... . It is not fake.",
+      "options": [
+        "unreal",
+        "wrong",
+        "original",
+        "false"
+      ],
+      "a": "original",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is a passage (ممر) built under the ground or through a mountain.",
+      "options": [
+        "bravery",
+        "fear",
+        "strength",
+        "tunnel"
+      ],
+      "a": "tunnel",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My holiday in Maldives is an ............... experience for me.",
+      "options": [
+        "unnecessary",
+        "unforgettable",
+        "unhappy",
+        "unpleasant"
+      ],
+      "a": "unforgettable",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Every time we go online, we leave a ............... that stays forever.",
+      "options": [
+        "car",
+        "mark",
+        "trace",
+        "book"
+      ],
+      "a": "trace",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Her teachers always ............... her to study hard. This means they support her.",
+      "options": [
+        "dislike",
+        "encourage",
+        "stop",
+        "discourage"
+      ],
+      "a": "encourage",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is a road that passes over another road on a bridge.",
+      "options": [
+        "tunnel",
+        "water",
+        "sea",
+        "flyover"
+      ],
+      "a": "flyover",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Everything you do online leaves a trace. The synonym of “trace” is ............... .",
+      "options": [
+        "footprint",
+        "grace",
+        "brace",
+        "secret"
+      ],
+      "a": "footprint",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "She used a bottle of water to ............... the plants every morning.",
+      "options": [
+        "collect",
+        "invent",
+        "spray",
+        "drink"
+      ],
+      "a": "spray",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Incredible and unbelievable are ............... .",
+      "options": [
+        "antonyms",
+        "verbs",
+        "nouns",
+        "synonyms"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Children in the Gen Alpha use smart ............... like phones and tablets.",
+      "options": [
+        "food",
+        "clothes",
+        "devices",
+        "cars"
+      ],
+      "a": "devices",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Mount Fuji is a very famous ............... in Japan.",
+      "options": [
+        "city",
+        "landmark",
+        "village",
+        "town"
+      ],
+      "a": "landmark",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We are late because of the heavy ............... . We get blocked.",
+      "options": [
+        "highway",
+        "tunnel",
+        "traffic jam",
+        "monorail"
+      ],
+      "a": "traffic jam",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Our army used a ............... code in the last war.",
+      "options": [
+        "brave",
+        "secret",
+        "public",
+        "known"
+      ],
+      "a": "secret",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The student felt ............... before the exam because she had studied hard.",
+      "options": [
+        "nervous",
+        "afraid",
+        "confident",
+        "angry"
+      ],
+      "a": "confident",
+      "tag": "Vocabulary"
+    }
+  ],
+  "10": [
+    {
+      "q": "The antonym of the word “small” is ............... .",
+      "options": [
+        "clear",
+        "short",
+        "tiny",
+        "big"
+      ],
+      "a": "big",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should ............... between your screen time and family life.",
+      "options": [
+        "balance",
+        "treat",
+        "imagine",
+        "ignore"
+      ],
+      "a": "balance",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a custom that people do regularly.",
+      "options": [
+        "step",
+        "tradition",
+        "building",
+        "tomb"
+      ],
+      "a": "tradition",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We have different ............... of smartphones in our company.",
+      "options": [
+        "materials",
+        "steps",
+        "thoughts",
+        "versions"
+      ],
+      "a": "versions",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Using public transportation helps reduce ............... .",
+      "options": [
+        "projects",
+        "pollution",
+        "solutions",
+        "work"
+      ],
+      "a": "pollution",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The prefix “...............” gets the antonym of “forgettable”.",
+      "options": [
+        "im-",
+        "il-",
+        "dis-",
+        "un-"
+      ],
+      "a": "un-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Support” and “encourage” are ............... .",
+      "options": [
+        "opposites",
+        "antonyms",
+        "synonyms",
+        "adverbs"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When you use social media, you leave behind ............... about what you like.",
+      "options": [
+        "clues",
+        "books",
+        "cars",
+        "dresses"
+      ],
+      "a": "clues",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The museum held national art ............... to celebrate young artists.",
+      "options": [
+        "market",
+        "competition",
+        "map",
+        "lab"
+      ],
+      "a": "competition",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Inventions don’t have to be ...............; what matters is their impact.",
+      "options": [
+        "easy",
+        "simple",
+        "complex",
+        "patient"
+      ],
+      "a": "complex",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Mariam was born in 2014. She belongs to Gen ............... .",
+      "options": [
+        "Site",
+        "Alpha",
+        "Zoom",
+        "Footprint"
+      ],
+      "a": "Alpha",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Everything you do online helps build your online ............... .",
+      "options": [
+        "vet",
+        "identity",
+        "event",
+        "toy"
+      ],
+      "a": "identity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The government is building new roads and bridges to ............... the traffic problem.",
+      "options": [
+        "solve",
+        "cause",
+        "make",
+        "stress"
+      ],
+      "a": "solve",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The noun \" tradition\" can be an adjective by adding the suffix \"............... \".",
+      "options": [
+        "-ness",
+        "-less",
+        "-ful",
+        "-al"
+      ],
+      "a": "-al",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Many students ............... in the school’s art fair by painting, drawing, and showing their creative projects.",
+      "options": [
+        "take place",
+        "participate",
+        "celebrate",
+        "know"
+      ],
+      "a": "participate",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The artist received ............... for his work after it was displayed in a famous gallery.",
+      "options": [
+        "price",
+        "share",
+        "recognition",
+        "introduction"
+      ],
+      "a": "recognition",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I was late for school because we got stuck in a ............... .",
+      "options": [
+        "star",
+        "chance",
+        "traffic jam",
+        "solution"
+      ],
+      "a": "traffic jam",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "People who were born between 1997 and 2012 are called ............... .",
+      "options": [
+        "Gen Alpha",
+        "Gen Z",
+        "Gen X",
+        "Gen Y"
+      ],
+      "a": "Gen Z",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When people travel, they learn about new ............... and traditions in different countries.",
+      "options": [
+        "technology",
+        "cultures",
+        "pollution",
+        "factories"
+      ],
+      "a": "cultures",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Be careful with what you post online because it might stay there ............... .",
+      "options": [
+        "forever",
+        "ever",
+        "never",
+        "of"
+      ],
+      "a": "forever",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Do you have any ............... about how to test this tool?",
+      "options": [
+        "impacts",
+        "engineers",
+        "thoughts",
+        "inventors"
+      ],
+      "a": "thoughts",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Life in a city is usually very ............... because of the many cars and people.",
+      "options": [
+        "slow",
+        "quiet",
+        "fast",
+        "green"
+      ],
+      "a": "fast",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Gen Alpha ............... children born from 2013 till now.",
+      "options": [
+        "includes",
+        "excludes",
+        "leaves out",
+        "forgets"
+      ],
+      "a": "includes",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Rodayna likes to ............... coins and stamps.",
+      "options": [
+        "post",
+        "do",
+        "collect",
+        "burn"
+      ],
+      "a": "collect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The train went through a dark ............... under the mountain.",
+      "options": [
+        "river",
+        "flyover",
+        "tunnel",
+        "bridge"
+      ],
+      "a": "tunnel",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Both Gen Z and Gen Alpha are growing up in a/an ............... world.",
+      "options": [
+        "traditional",
+        "normal",
+        "digital",
+        "ancient"
+      ],
+      "a": "digital",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Mahmoud Mokhtar’s most famous ............... is Nahdat Misr Statue.",
+      "options": [
+        "tea",
+        "water",
+        "work",
+        "adverb"
+      ],
+      "a": "work",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We went to Khan El-Khalili Bazaar and bought some ............... .",
+      "options": [
+        "souvenirs",
+        "landmarks",
+        "towns",
+        "cities"
+      ],
+      "a": "souvenirs",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Mahmoud Mokhtar was one of the famous Egyptian ............... .",
+      "options": [
+        "sculptors",
+        "teachers",
+        "farmers",
+        "nurses"
+      ],
+      "a": "sculptors",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Learning a new language is a slow ............... that takes time and practice.",
+      "options": [
+        "mistake",
+        "process",
+        "object",
+        "tool"
+      ],
+      "a": "process",
+      "tag": "Vocabulary"
+    }
+  ],
+  "11": [
+    {
+      "q": "It's important to stay ............... by doing sports or going for walks.",
+      "options": [
+        "active",
+        "fat",
+        "small",
+        "kind"
+      ],
+      "a": "active",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Generation Z and Generation Alpha have some important things ............... .",
+      "options": [
+        "in vain",
+        "in time",
+        "in common",
+        "in order"
+      ],
+      "a": "in common",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A new ............... was built to help cars cross the busy road below.",
+      "options": [
+        "park",
+        "flyover",
+        "jam",
+        "tunnel"
+      ],
+      "a": "flyover",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "During exams, I often feel very ............... .",
+      "options": [
+        "satisfied",
+        "pleased",
+        "happy",
+        "stressed"
+      ],
+      "a": "stressed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “organized” is ............... .",
+      "options": [
+        "tidy",
+        "orderly",
+        "messy",
+        "neat"
+      ],
+      "a": "messy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The ............... used clay to create a statue that showed the life of ordinary people.",
+      "options": [
+        "writer",
+        "musician",
+        "teacher",
+        "sculptor"
+      ],
+      "a": "sculptor",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "His bedroom was so ............... that he couldn't find his shoes.",
+      "options": [
+        "tidy",
+        "shiny",
+        "bright",
+        "messy"
+      ],
+      "a": "messy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Unforgettable and memorable are ............... .",
+      "options": [
+        "antonyms",
+        "opposites",
+        "nouns",
+        "synonyms"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Many Gen Z and Gen Alpha kids care ............... the environment.",
+      "options": [
+        "of",
+        "off",
+        "at",
+        "about"
+      ],
+      "a": "about",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You can ............... knowledge by reading many different kinds of books.",
+      "options": [
+        "gain",
+        "lose",
+        "buy",
+        "sell"
+      ],
+      "a": "gain",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The officer found a ............... that helped identify the thief.",
+      "options": [
+        "trend",
+        "toy",
+        "clue",
+        "farm"
+      ],
+      "a": "clue",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "In big cities, it's easier to ............... using buses, bikes, or trains.",
+      "options": [
+        "stay",
+        "move around",
+        "fly",
+        "play"
+      ],
+      "a": "move around",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is a path or way for walking.",
+      "options": [
+        "Continent",
+        "Country",
+        "City",
+        "Trail"
+      ],
+      "a": "Trail",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To “...............” is to join or link with someone or something.",
+      "options": [
+        "wave",
+        "begin",
+        "start",
+        "connect"
+      ],
+      "a": "connect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a model of something new made with very simple materials.",
+      "options": [
+        "promo",
+        "prototype",
+        "probability",
+        "brainstorm"
+      ],
+      "a": "prototype",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Ashraf thinks the internet will last ............... .",
+      "options": [
+        "forever",
+        "at",
+        "heavy",
+        "small"
+      ],
+      "a": "forever",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Mokhtar's art played a big ............... in modern Egyptian art history.",
+      "options": [
+        "port",
+        "part",
+        "profile",
+        "statue"
+      ],
+      "a": "part",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The city uses a ............... to help people travel faster above the streets.",
+      "options": [
+        "car",
+        "monorail",
+        "bus",
+        "taxi"
+      ],
+      "a": "monorail",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We need to ............... the model before making the final product.",
+      "options": [
+        "present",
+        "test",
+        "impact",
+        "think"
+      ],
+      "a": "test",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should protect your online ............... and never share personal details online.",
+      "options": [
+        "pen",
+        "identity",
+        "bee",
+        "pet"
+      ],
+      "a": "identity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means having similar ideas and interests.",
+      "options": [
+        "In common",
+        "In contrast",
+        "In love",
+        "In hate"
+      ],
+      "a": "In common",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Big traffic jams cause ............... , making the air dirty.",
+      "options": [
+        "solutions",
+        "travel",
+        "pollution",
+        "stress"
+      ],
+      "a": "pollution",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is a special beauty or attraction.",
+      "options": [
+        "Charm",
+        "Weight",
+        "Height",
+        "Honesty"
+      ],
+      "a": "Charm",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Mokhtar ............... international recognition by exhibiting his work in Paris.",
+      "options": [
+        "gained",
+        "forgot",
+        "dropped",
+        "lost"
+      ],
+      "a": "gained",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is a large mass of ice that moves slowly.",
+      "options": [
+        "heart",
+        "mystery",
+        "team",
+        "glacier"
+      ],
+      "a": "glacier",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is a small piece of information that helps you solve a problem.",
+      "options": [
+        "post",
+        "clue",
+        "meme",
+        "password"
+      ],
+      "a": "clue",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To “...............” is to be part of something.",
+      "options": [
+        "stop",
+        "starve",
+        "include",
+        "stay"
+      ],
+      "a": "include",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “stressed” is the opposite of “...............”.",
+      "options": [
+        "worried",
+        "busy",
+        "relaxed",
+        "difficult"
+      ],
+      "a": "relaxed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means being in distant places.",
+      "options": [
+        "Far apart",
+        "Close",
+        "Nearby",
+        "Near"
+      ],
+      "a": "Far apart",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The school organized an exhibition to ............... creativity and teamwork among students.",
+      "options": [
+        "drive",
+        "mix",
+        "promote",
+        "fight"
+      ],
+      "a": "promote",
+      "tag": "Vocabulary"
+    }
+  ],
+  "12": [
+    {
+      "q": "To ............... is to gather items, usually over time.",
+      "options": [
+        "stay",
+        "study",
+        "collect",
+        "watch"
+      ],
+      "a": "collect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The ............... of Yasmine's invention was that it cleaned water and produced biofuel at the same time.",
+      "options": [
+        "challenge",
+        "weakness",
+        "impact",
+        "risk"
+      ],
+      "a": "impact",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is a small lake near the sea.",
+      "options": [
+        "team",
+        "tea",
+        "lagoon",
+        "treasure"
+      ],
+      "a": "lagoon",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means being allowed to do something.",
+      "options": [
+        "Permission",
+        "Communication",
+        "Opinion",
+        "Connection"
+      ],
+      "a": "Permission",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Ramy saw the street filled ............... cars when school was finished.",
+      "options": [
+        "over",
+        "at",
+        "upon",
+        "with"
+      ],
+      "a": "with",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of the word “real” is “...............”.",
+      "options": [
+        "honest",
+        "successful",
+        "fake",
+        "true"
+      ],
+      "a": "fake",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We ............... knowledge and experience when we visit new places.",
+      "options": [
+        "draw",
+        "buy",
+        "gain",
+        "sail"
+      ],
+      "a": "gain",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The words “crowded” and “busy” are ............... .",
+      "options": [
+        "antonyms",
+        "synonyms",
+        "opposites",
+        "contrasts"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “...............” turns the adjective “free” into a noun.",
+      "options": [
+        "-er",
+        "-dom",
+        "-ion",
+        "-al"
+      ],
+      "a": "-dom",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "He received international ............... for his amazing art.",
+      "options": [
+        "inventions",
+        "recognition",
+        "movements",
+        "identity"
+      ],
+      "a": "recognition",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means for all time; always.",
+      "options": [
+        "Temporarily",
+        "Never",
+        "Forever",
+        "Rarely"
+      ],
+      "a": "Forever",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Amina said the beach was the best ............... for their summer trip.",
+      "options": [
+        "synonyms",
+        "verbs",
+        "situation",
+        "destination"
+      ],
+      "a": "destination",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When you are different from others in a good way, this means you are ............... .",
+      "options": [
+        "special",
+        "weak",
+        "usual",
+        "normal"
+      ],
+      "a": "special",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A footprint that happens without your knowing is called a/an ............... footprint.",
+      "options": [
+        "negative",
+        "active",
+        "passive",
+        "new"
+      ],
+      "a": "passive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Patience and working hard can ............... a difference in our life.",
+      "options": [
+        "make",
+        "pack",
+        "do",
+        "find"
+      ],
+      "a": "make",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A person who makes statues from stone or clay is a ............... .",
+      "options": [
+        "painter",
+        "hero",
+        "musician",
+        "sculptor"
+      ],
+      "a": "sculptor",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "It is a very ............... game that most of my friends play.",
+      "options": [
+        "bad",
+        "sad",
+        "popular",
+        "lost"
+      ],
+      "a": "popular",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Online ............... is the way a person presents themselves on the internet.",
+      "options": [
+        "identity",
+        "picture",
+        "clue",
+        "comment"
+      ],
+      "a": "identity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Blocked” and “open” are ............... .",
+      "options": [
+        "antonyms",
+        "synonyms",
+        "meanings",
+        "the same"
+      ],
+      "a": "antonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means having very strong feeling or excitement about something.",
+      "options": [
+        "Big",
+        "Easy",
+        "Difficult",
+        "Passionate"
+      ],
+      "a": "Passionate",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Teachers usually ............... ideas before starting the lesson.",
+      "options": [
+        "miss",
+        "spray",
+        "turn",
+        "brainstorm"
+      ],
+      "a": "brainstorm",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of the word “solution” is “...............”.",
+      "options": [
+        "answer",
+        "gift",
+        "right",
+        "problem"
+      ],
+      "a": "problem",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Petra is an ancient city that was ............... into red rocks.",
+      "options": [
+        "hiked",
+        "visited",
+        "carved",
+        "painted"
+      ],
+      "a": "carved",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Your ............... is what makes you special.",
+      "options": [
+        "identity",
+        "wire",
+        "fear",
+        "bridge"
+      ],
+      "a": "identity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Mahmoud Mokhtar ............... old Egyptian art with new European styles.",
+      "options": [
+        "baked",
+        "poured",
+        "started",
+        "mixed"
+      ],
+      "a": "mixed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We'll go on a tour to four amazing ............... .",
+      "options": [
+        "rocks",
+        "destinations",
+        "charms",
+        "memories"
+      ],
+      "a": "destinations",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When I went to the museum, I saw many ............... .",
+      "options": [
+        "statues",
+        "plants",
+        "rivers",
+        "trees"
+      ],
+      "a": "statues",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Both Gen Z and Gen Alpha use smartphones, tablets, and computers to ............... with others.",
+      "options": [
+        "express",
+        "include",
+        "connect",
+        "leave"
+      ],
+      "a": "connect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "It is not kind to post ............... comments about other people.",
+      "options": [
+        "unkind",
+        "smart",
+        "careful",
+        "nice"
+      ],
+      "a": "unkind",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The government is trying to find ............... to most of our problems.",
+      "options": [
+        "obstacles",
+        "solutions",
+        "salutes",
+        "saves"
+      ],
+      "a": "solutions",
+      "tag": "Vocabulary"
+    }
+  ],
+  "13": [
+    {
+      "q": "A “...............” is someone you admire and try to be like.",
+      "options": [
+        "chief",
+        "role model",
+        "sensor",
+        "student"
+      ],
+      "a": "role model",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Social media can be fun, but also dangerous if you are not ............... .",
+      "options": [
+        "lazy",
+        "careful",
+        "stupid",
+        "greedy"
+      ],
+      "a": "careful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Paris and Tokyo are popular travel ............... for tourists around the world.",
+      "options": [
+        "locations",
+        "destinations",
+        "mountains",
+        "deals"
+      ],
+      "a": "destinations",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "There are big traffic jams ............... the streets and highways of Cairo.",
+      "options": [
+        "at",
+        "on",
+        "of",
+        "over"
+      ],
+      "a": "on",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We add the suffix “...............” to get the noun from the adjective “fair”.",
+      "options": [
+        "-ity",
+        "-ness",
+        "-ance",
+        "-ment"
+      ],
+      "a": "-ness",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The ancient Egyptians developed new methods for ............... in the fertile Nile Valley.",
+      "options": [
+        "innovation",
+        "agriculture",
+        "tradition",
+        "recognition"
+      ],
+      "a": "agriculture",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “...............” changes the word “nation” into an adjective.",
+      "options": [
+        "-al",
+        "-ul",
+        "-ed",
+        "-or"
+      ],
+      "a": "-al",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My trip to the mountains gave me great ............... that I will never forget.",
+      "options": [
+        "memories",
+        "objects",
+        "lagoons",
+        "destinations"
+      ],
+      "a": "memories",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Most students feel ............... before exams.",
+      "options": [
+        "happy",
+        "glad",
+        "stressed",
+        "stressful"
+      ],
+      "a": "stressed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “distant” is “...............”.",
+      "options": [
+        "far apart",
+        "nearby",
+        "separate",
+        "between"
+      ],
+      "a": "nearby",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Active footprints happen when you ............... to share something online.",
+      "options": [
+        "collect",
+        "choose",
+        "grow",
+        "read"
+      ],
+      "a": "choose",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” engineer uses science to help people with medical problems.",
+      "options": [
+        "civil",
+        "computer",
+        "biomedical",
+        "mechanical"
+      ],
+      "a": "biomedical",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Tourists enjoy the Blue ............... in Iceland.",
+      "options": [
+        "Pool",
+        "Lagoon",
+        "Trade",
+        "Memory"
+      ],
+      "a": "Lagoon",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Always think before you post online to protect your ............... footprint.",
+      "options": [
+        "creativity",
+        "digital",
+        "point of view",
+        "schedule"
+      ],
+      "a": "digital",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We add the suffix “...............” to get the noun from the verb feel.",
+      "options": [
+        "-ment",
+        "-ing",
+        "-or",
+        "-less"
+      ],
+      "a": "-ing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "One of the greatest projects in Cairo is building a lot of ............... to solve the traffic problem.",
+      "options": [
+        "walls",
+        "apartments",
+        "flyovers",
+        "houses"
+      ],
+      "a": "flyovers",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Many people are waiting for the train at the ............... .",
+      "options": [
+        "post office",
+        "train station",
+        "airport",
+        "restaurant"
+      ],
+      "a": "train station",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To change the verb “appreciate” into a noun, we add the suffix “...............”.",
+      "options": [
+        "-ize",
+        "-al",
+        "-ion",
+        "-ist"
+      ],
+      "a": "-ion",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The ancient statue was ............... from a single piece of stone.",
+      "options": [
+        "dug",
+        "dealt",
+        "carved",
+        "deleted"
+      ],
+      "a": "carved",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Kind” and “gentle” are ............... .",
+      "options": [
+        "antonyms",
+        "synonyms",
+        "opposites",
+        "contrast"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Farida looked everywhere for her ............... book, but she could not find it.",
+      "options": [
+        "lost",
+        "awesome",
+        "popular",
+        "happy"
+      ],
+      "a": "lost",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of the word “support” is “...............”.",
+      "options": [
+        "oppose",
+        "discourage",
+        "encourage",
+        "ignore"
+      ],
+      "a": "encourage",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Your ............... includes everything you choose to share online.",
+      "options": [
+        "active",
+        "passive",
+        "entertainment",
+        "strength"
+      ],
+      "a": "active",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should all take part in finding a ............... to the problem of pollution.",
+      "options": [
+        "cause",
+        "reason",
+        "solution",
+        "tuition"
+      ],
+      "a": "solution",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Hany Azer is a role model because he ............... young inventors.",
+      "options": [
+        "studies",
+        "spends",
+        "solves",
+        "supports"
+      ],
+      "a": "supports",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Using social media, generations Z and Alpha can ............... and have fun with others.",
+      "options": [
+        "contact",
+        "correct",
+        "connect",
+        "contract"
+      ],
+      "a": "connect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Building more roads and bridges in Cairo will help make it easy to move ............... .",
+      "options": [
+        "on",
+        "at",
+        "around",
+        "behind"
+      ],
+      "a": "around",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The birthday party gave us ............... that we will never forget.",
+      "options": [
+        "lagoons",
+        "memories",
+        "rocks",
+        "clouds"
+      ],
+      "a": "memories",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is the opposite of “ancient”.",
+      "options": [
+        "Old",
+        "Modern",
+        "Happy",
+        "Lazy"
+      ],
+      "a": "Modern",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To stay safe online, you should be aware ............... what you share on social media.",
+      "options": [
+        "from",
+        "to",
+        "for",
+        "of"
+      ],
+      "a": "of",
+      "tag": "Vocabulary"
+    }
+  ],
+  "14": [
+    {
+      "q": "If people live ..............., they can communicate using mobile phones.",
+      "options": [
+        "far apart",
+        "apart",
+        "far part",
+        "near"
+      ],
+      "a": "far apart",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Biomedical engineers use tools like ............... to help patients.",
+      "options": [
+        "movements",
+        "impacts",
+        "stations",
+        "sensors"
+      ],
+      "a": "sensors",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "After he died, he gained ............... for his work.",
+      "options": [
+        "meaningful",
+        "message",
+        "recognition",
+        "special"
+      ],
+      "a": "recognition",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Active” and “energetic” are “...............”.",
+      "options": [
+        "synonyms",
+        "opposites",
+        "antonyms",
+        "nouns"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The boy ran fast to ............... his mother who was waiting at the door.",
+      "options": [
+        "climb",
+        "reach",
+        "kick",
+        "jump"
+      ],
+      "a": "reach",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Last week, I went to school late as I got ............... in a traffic jam.",
+      "options": [
+        "stick",
+        "sticking",
+        "sticker",
+        "stuck"
+      ],
+      "a": "stuck",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Gen Z and Gen Alpha are interested in the environment and treating people with ............... .",
+      "options": [
+        "fair",
+        "fairness",
+        "careless",
+        "carelessness"
+      ],
+      "a": "fairness",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “-ness” in “happiness” turns the adjective into a/an ............... .",
+      "options": [
+        "verb",
+        "adverb",
+        "noun",
+        "preposition"
+      ],
+      "a": "noun",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Everyone liked the sculpture he made. It's an ............... statue.",
+      "options": [
+        "paintings",
+        "amazing",
+        "imagination",
+        "creativity"
+      ],
+      "a": "amazing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "People use different forms of technology to share their thoughts and ............... important issues.",
+      "options": [
+        "support",
+        "contact",
+        "relax",
+        "discourage"
+      ],
+      "a": "support",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Civil ............... deals with designing and building things like bridges and stations.",
+      "options": [
+        "engineering",
+        "learning",
+        "teaching",
+        "reading"
+      ],
+      "a": "engineering",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A traffic jam happens when long lines of cars can't move or are moving very ............... .",
+      "options": [
+        "fast",
+        "quickly",
+        "slow",
+        "slowly"
+      ],
+      "a": "slowly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “safe” is “...............”.",
+      "options": [
+        "dangerous",
+        "unkind",
+        "secure",
+        "careful"
+      ],
+      "a": "dangerous",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “awesome” is a synonym for “...............”.",
+      "options": [
+        "terrible",
+        "boring",
+        "amazing",
+        "awful"
+      ],
+      "a": "amazing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Next time, I will exhibit more ............... artworks.",
+      "options": [
+        "elements",
+        "interactive",
+        "engage",
+        "paintings"
+      ],
+      "a": "interactive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To turn the adjective “quick” into an adverb, we add “...............”.",
+      "options": [
+        "-al",
+        "-ly",
+        "-tion",
+        "-ive"
+      ],
+      "a": "-ly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “peace” can be an adjective by adding “...............”.",
+      "options": [
+        "-al",
+        "-ed",
+        "-ful",
+        "-able"
+      ],
+      "a": "-ful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My cousin is a/an ............... . He designs and builds machines, systems, or structures.",
+      "options": [
+        "patient",
+        "role model",
+        "firefighter",
+        "engineer"
+      ],
+      "a": "engineer",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If people have something in common, this means they have the same ideas and ............... .",
+      "options": [
+        "interest",
+        "interesting",
+        "interested",
+        "interests"
+      ],
+      "a": "interests",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We show ............... towards other people when we understand their feelings.",
+      "options": [
+        "conflicts",
+        "strength",
+        "empathy",
+        "skills"
+      ],
+      "a": "empathy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Mahmoud Mokhtar is well known as a very creative ............... .",
+      "options": [
+        "painting",
+        "clay",
+        "teacher",
+        "sculptor"
+      ],
+      "a": "sculptor",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "It is important to help and support people who are ............... need.",
+      "options": [
+        "in",
+        "for",
+        "off",
+        "with"
+      ],
+      "a": "in",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If you have the same ideas and interests with someone, it means you have something in ............... .",
+      "options": [
+        "special",
+        "common",
+        "particular",
+        "different"
+      ],
+      "a": "common",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Trusted” and “...............” are synonyms.",
+      "options": [
+        "reliable",
+        "unreliable",
+        "terrible",
+        "enjoyable"
+      ],
+      "a": "reliable",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "In big cities like Cairo, it's easy to ............... using buses, bikes or trains.",
+      "options": [
+        "move on",
+        "move around",
+        "move to",
+        "move back"
+      ],
+      "a": "move around",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Luxor and Aswan are popular travel ............... for tourists around the world.",
+      "options": [
+        "Facts",
+        "traditions",
+        "paths",
+        "destinations"
+      ],
+      "a": "destinations",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Amir used to ............... when he was young. He made an amazing sculpture.",
+      "options": [
+        "teach",
+        "cook",
+        "sculpt",
+        "sing"
+      ],
+      "a": "sculpt",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should all treat old people ............... kindness.",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "in"
+      ],
+      "a": "with",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Most of our ancient statues were ............... from stones.",
+      "options": [
+        "believed",
+        "carved",
+        "moved",
+        "visited"
+      ],
+      "a": "carved",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Your digital footprint is made up through the ............... you leave behind when using social media.",
+      "options": [
+        "keys",
+        "photos",
+        "clues",
+        "clay"
+      ],
+      "a": "clues",
+      "tag": "Vocabulary"
+    }
+  ],
+  "15": [
+    {
+      "q": "The gallery held a ............... competition among artists every year.",
+      "options": [
+        "recognition",
+        "national",
+        "sculpture",
+        "artworks"
+      ],
+      "a": "national",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Traffic jam makes people feel ............... .",
+      "options": [
+        "happy",
+        "curious",
+        "stressed",
+        "scary"
+      ],
+      "a": "stressed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Your identity is ............... you are.",
+      "options": [
+        "where",
+        "when",
+        "who",
+        "whose"
+      ],
+      "a": "who",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When someone chooses to post or share something online this is ............... footprints.",
+      "options": [
+        "passive",
+        "active",
+        "negative",
+        "neutral"
+      ],
+      "a": "active",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means a special beauty or attraction.",
+      "options": [
+        "Peace",
+        "Hiking",
+        "Memory",
+        "Charm"
+      ],
+      "a": "Charm",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "He was born ............... Tanta.",
+      "options": [
+        "into",
+        "in",
+        "on",
+        "for"
+      ],
+      "a": "in",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The prefix “mono” in the word “monorail” means ............... .",
+      "options": [
+        "two",
+        "one",
+        "three",
+        "four"
+      ],
+      "a": "one",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You can visit the Blue ............... in Iceland.",
+      "options": [
+        "trail",
+        "painting",
+        "Lagoon",
+        "city"
+      ],
+      "a": "Lagoon",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I always include ............... in my big installations.",
+      "options": [
+        "interactive",
+        "sculpt",
+        "elements",
+        "awards"
+      ],
+      "a": "elements",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... engineer uses both biology and engineering to solve medical problems.",
+      "options": [
+        "robotics",
+        "biomedical",
+        "relative",
+        "hearing"
+      ],
+      "a": "biomedical",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "All parents should ............... their children to study hard.",
+      "options": [
+        "encourage",
+        "discourage",
+        "disconnect",
+        "ignore"
+      ],
+      "a": "encourage",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The train disappeared into a ............... .",
+      "options": [
+        "river",
+        "sea",
+        "tunnel",
+        "bridge"
+      ],
+      "a": "tunnel",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Our teacher ............... that there would be an English task next Monday.",
+      "options": [
+        "told",
+        "advertised",
+        "announced",
+        "asked"
+      ],
+      "a": "announced",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "It is very important to think carefully before you share something online as what you share adds to your ............... .",
+      "options": [
+        "online identity",
+        "offline identity",
+        "work identity",
+        "cultural identity"
+      ],
+      "a": "online identity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Support” and “encourage” are “...............”.",
+      "options": [
+        "opposites",
+        "antonyms",
+        "synonyms",
+        "adverbs"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I still have unforgettable ............... about my last visit to Luxor.",
+      "options": [
+        "memories",
+        "glaciers",
+        "destinations",
+        "mountains"
+      ],
+      "a": "memories",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A famous sculptor received ............... for his pieces of artistic work which were displayed in the gallery.",
+      "options": [
+        "punishment",
+        "bad treatment",
+        "recognition",
+        "threat"
+      ],
+      "a": "recognition",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My brother ’s favorite hobby is ............... old stories.",
+      "options": [
+        "collecting",
+        "cooperating",
+        "cutting",
+        "cancelling"
+      ],
+      "a": "collecting",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "His work is full of creativity and ............... .",
+      "options": [
+        "boring",
+        "active",
+        "imagination",
+        "perfect"
+      ],
+      "a": "imagination",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We add the suffix “...............” to get the noun from the verb “create”.",
+      "options": [
+        "-ous",
+        "-ment",
+        "-or",
+        "-ly"
+      ],
+      "a": "-or",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means too anxious and tired to be able to relax.",
+      "options": [
+        "Happy",
+        "Pleased",
+        "Stressed",
+        "Shy"
+      ],
+      "a": "Stressed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dubai has become a famous ............... city.",
+      "options": [
+        "painting",
+        "hiking",
+        "trading",
+        "wedding"
+      ],
+      "a": "trading",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Winning the gold medal was a big ............... for our team.",
+      "options": [
+        "example",
+        "achievement",
+        "community",
+        "determination"
+      ],
+      "a": "achievement",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The company ............... that they would open a new office next year.",
+      "options": [
+        "guessed",
+        "whispered",
+        "announced",
+        "hid"
+      ],
+      "a": "announced",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can use the prefix “...............” to give the opposite of the word \"comfortable\".",
+      "options": [
+        "in-",
+        "im-",
+        "un-",
+        "dis-"
+      ],
+      "a": "un-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Aswan is a special place full of ............... and culture.",
+      "options": [
+        "amazing",
+        "charm",
+        "exciting",
+        "surprising"
+      ],
+      "a": "charm",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Teachers ............... their students kindly.",
+      "options": [
+        "treat",
+        "shoot",
+        "dislike",
+        "refuse"
+      ],
+      "a": "treat",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We get the noun from the verb “move” by adding ............... .",
+      "options": [
+        "-ment",
+        "-ion",
+        "-less",
+        "-ness"
+      ],
+      "a": "-ment",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "He told me about his amazing ............... after climbing the mountains.",
+      "options": [
+        "paintings",
+        "adventures",
+        "statues",
+        "mummies"
+      ],
+      "a": "adventures",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Facing challenges helps us ............... stronger and more confident.",
+      "options": [
+        "give up",
+        "feel",
+        "grow",
+        "make"
+      ],
+      "a": "grow",
+      "tag": "Vocabulary"
+    }
+  ],
+  "16": [
+    {
+      "q": "A: What’s your ............... of Ahmed? B: I think he is kind and friendly.",
+      "options": [
+        "opinion",
+        "color",
+        "music",
+        "sport"
+      ],
+      "a": "opinion",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The policemen are working hard to find a ............... that leads to the criminal.",
+      "options": [
+        "clue",
+        "clay",
+        "coin",
+        "cast"
+      ],
+      "a": "clue",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a person who makes figures from stone, etc.",
+      "options": [
+        "sculptor",
+        "farmer",
+        "vet",
+        "pilot"
+      ],
+      "a": "sculptor",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “famous” has the same meaning as “...............”.",
+      "options": [
+        "strong",
+        "well known",
+        "healthy",
+        "fit"
+      ],
+      "a": "well known",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "After practicing a lot, she felt ............... about giving her presentation.",
+      "options": [
+        "nervous",
+        "confused",
+        "shy",
+        "confident"
+      ],
+      "a": "confident",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The ............... has the body of a lion and the head of a king.",
+      "options": [
+        "pyramid",
+        "mummy",
+        "man",
+        "Sphinx"
+      ],
+      "a": "Sphinx",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of the word “protect” is “...............”.",
+      "options": [
+        "destroy",
+        "spoil",
+        "save",
+        "pollute"
+      ],
+      "a": "save",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Ahmed felt ............... when his friends didn’t invite him to the party.",
+      "options": [
+        "included",
+        "involved",
+        "accepted",
+        "left out"
+      ],
+      "a": "left out",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The Pyramids in Giza were one of the ancient seven ............... .",
+      "options": [
+        "cities",
+        "countries",
+        "mountains",
+        "wonders"
+      ],
+      "a": "wonders",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The teacher gave an important ............... about protecting the environment.",
+      "options": [
+        "letter",
+        "speech",
+        "story",
+        "song"
+      ],
+      "a": "speech",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To get the noun from the verb “invent”, we add the suffix “...............”.",
+      "options": [
+        "-ly",
+        "-ion",
+        "-less",
+        "-ful"
+      ],
+      "a": "-ion",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Smartphones can be ............... when you use them too much.",
+      "options": [
+        "healthy",
+        "unhealthy",
+        "useful",
+        "helpful"
+      ],
+      "a": "unhealthy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To get the nationality from the word “Egypt”, we add the suffix “...............”.",
+      "options": [
+        "-ian",
+        "-ment",
+        "-ily",
+        "-ing"
+      ],
+      "a": "-ian",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Always” can give the same meaning as “...............”.",
+      "options": [
+        "whenever",
+        "whatever",
+        "forever",
+        "whoever"
+      ],
+      "a": "forever",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When I was in Europe, I saw ............... plants I have never seen before.",
+      "options": [
+        "ugly",
+        "safe",
+        "strange",
+        "quiet"
+      ],
+      "a": "strange",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should put the phone ............... during meals.",
+      "options": [
+        "in",
+        "into",
+        "away",
+        "near"
+      ],
+      "a": "away",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I gave a short ............... to my class about facing problems.",
+      "options": [
+        "bravery",
+        "speech",
+        "strength",
+        "power"
+      ],
+      "a": "speech",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "This visit really made me think about art in a new ............... .",
+      "options": [
+        "way",
+        "actress",
+        "material",
+        "original"
+      ],
+      "a": "way",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You can enjoy the ............... in Al Fayoum, and the beautiful weather.",
+      "options": [
+        "stadium",
+        "highway",
+        "bridge",
+        "waterfall"
+      ],
+      "a": "waterfall",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Which is your favorite ............... on social media?",
+      "options": [
+        "pavement",
+        "sidewalk",
+        "platform",
+        "application"
+      ],
+      "a": "platform",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Ahmed Idris was a brave ............... in the Egyptian Army.",
+      "options": [
+        "astronaut",
+        "farmer",
+        "soldier",
+        "player"
+      ],
+      "a": "soldier",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Be ............... when you use the internet.",
+      "options": [
+        "careful",
+        "careless",
+        "lazy",
+        "bad"
+      ],
+      "a": "careful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The clever students ............... a plan for the school project.",
+      "options": [
+        "make",
+        "throw",
+        "point",
+        "neglect"
+      ],
+      "a": "make",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "President Abdel Fattah El-Sisi ............... Ahmed Idris for his great role.",
+      "options": [
+        "honored",
+        "refused",
+        "ignored",
+        "left"
+      ],
+      "a": "honored",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I felt discouraged because I ............... a mistake.",
+      "options": [
+        "did",
+        "made",
+        "ate",
+        "drank"
+      ],
+      "a": "made",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can ............... into pairs and explore the city.",
+      "options": [
+        "cut",
+        "split",
+        "dream",
+        "believe"
+      ],
+      "a": "split",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "As the exam day ..............., most students feel increasingly stressed.",
+      "options": [
+        "comes closer",
+        "goes closer",
+        "leaves closer",
+        "stays closer"
+      ],
+      "a": "comes closer",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I use my phone to ............... with people around the world.",
+      "options": [
+        "describe",
+        "chat",
+        "change",
+        "send"
+      ],
+      "a": "chat",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Rodyna can ............... her thoughts through writing stories.",
+      "options": [
+        "finish",
+        "paint",
+        "damage",
+        "express"
+      ],
+      "a": "express",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "How did you keep ............... ?",
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "went"
+      ],
+      "a": "going",
+      "tag": "Vocabulary"
+    }
+  ],
+  "17": [
+    {
+      "q": "The story about how the pharaohs built the pyramids is still ............... .",
+      "options": [
+        "known",
+        "curious",
+        "mysterious",
+        "famous"
+      ],
+      "a": "mysterious",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "They want to collect ............... stones from the beach.",
+      "options": [
+        "shiny",
+        "ugly",
+        "bad",
+        "noisy"
+      ],
+      "a": "shiny",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should avoid mixing with people who ............... our backs.",
+      "options": [
+        "laugh before",
+        "laugh behind",
+        "laugh beside",
+        "laugh at"
+      ],
+      "a": "laugh behind",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Try to find a ............... between studying and using technology.",
+      "options": [
+        "trend",
+        "habit",
+        "balance",
+        "blog"
+      ],
+      "a": "balance",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Children have strong ............... to create stories.",
+      "options": [
+        "imagination",
+        "bag",
+        "pencil",
+        "picture"
+      ],
+      "a": "imagination",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Petra, Jordan was once a very rich ............... city.",
+      "options": [
+        "trade",
+        "trades",
+        "trading",
+        "trader"
+      ],
+      "a": "trading",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We have to work hard to finish the project before the ............... .",
+      "options": [
+        "feedback",
+        "deadline",
+        "enemy",
+        "secret"
+      ],
+      "a": "deadline",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If a friend feels disappointed, we should show ............... .",
+      "options": [
+        "laughing",
+        "hatred",
+        "empathy",
+        "anger"
+      ],
+      "a": "empathy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I always ............... social media in the evening.",
+      "options": [
+        "build",
+        "check",
+        "feel",
+        "hate"
+      ],
+      "a": "check",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I will ............... more research.",
+      "options": [
+        "eat",
+        "sleep",
+        "do",
+        "make"
+      ],
+      "a": "do",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... challenges helps us grow.",
+      "options": [
+        "Eating",
+        "Drinking",
+        "Facing",
+        "Washing"
+      ],
+      "a": "Facing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Their ............... allows them to invent new things.",
+      "options": [
+        "model",
+        "laziness",
+        "routine",
+        "creativity"
+      ],
+      "a": "creativity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... something means to make it better or more effective.",
+      "options": [
+        "improve",
+        "cut",
+        "damage",
+        "harm"
+      ],
+      "a": "improve",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I think using ............... and memes can be funnier than words in chatting.",
+      "options": [
+        "emojis",
+        "tools",
+        "devices",
+        "keyboards"
+      ],
+      "a": "emojis",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... is a hot spring from the Earth's heat.",
+      "options": [
+        "Geology",
+        "Geography",
+        "Geologist",
+        "Geothermal"
+      ],
+      "a": "Geothermal",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We use the suffix ............... to change the verb “differ” to a noun.",
+      "options": [
+        "-ment",
+        "-ence",
+        "-ion",
+        "-tion"
+      ],
+      "a": "-ence",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The painting was so ............... that everyone loved it.",
+      "options": [
+        "amazing",
+        "boring",
+        "bad",
+        "terrible"
+      ],
+      "a": "amazing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I had a sense of ............... . It was so calm and quiet inside.",
+      "options": [
+        "history",
+        "art",
+        "peace",
+        "piece"
+      ],
+      "a": "peace",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Take a deep ............... and try to relax.",
+      "options": [
+        "skill",
+        "mistake",
+        "breath",
+        "obstacle"
+      ],
+      "a": "breath",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Today, we are talking to Saja, a 14-...............-old student.",
+      "options": [
+        "year",
+        "years",
+        "year’s",
+        "years’"
+      ],
+      "a": "year",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My parents always encourage me to ............... and never give up.",
+      "options": [
+        "persevere",
+        "protect",
+        "prevent",
+        "pretend"
+      ],
+      "a": "persevere",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If we brainstorm together, we might come ............... with a great idea.",
+      "options": [
+        "in",
+        "up",
+        "on",
+        "for"
+      ],
+      "a": "up",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The prefix “...............” changes the word “forgettable” into the antonym.",
+      "options": [
+        "dis-",
+        "re-",
+        "un-",
+        "im-"
+      ],
+      "a": "un-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The gallery was full of ............... artwork.",
+      "options": [
+        "creative",
+        "success",
+        "determination",
+        "joy"
+      ],
+      "a": "creative",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Omar felt ............... before the exam because he studied very well.",
+      "options": [
+        "weak",
+        "confident",
+        "sad",
+        "nervous"
+      ],
+      "a": "confident",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is like an online journal or website where someone writes regularly about a topic.",
+      "options": [
+        "vase",
+        "blog",
+        "desk",
+        "chair"
+      ],
+      "a": "blog",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Pollution has a bad impact ............... our health.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "out"
+      ],
+      "a": "on",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Soha was ............... when she lost her bag.",
+      "options": [
+        "upset",
+        "happy",
+        "excited",
+        "cheerful"
+      ],
+      "a": "upset",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Your ............... footprint includes posts you choose to share.",
+      "options": [
+        "passive",
+        "active",
+        "negative",
+        "weak"
+      ],
+      "a": "active",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I love how the artist used bright red and blue to make her painting ............... .",
+      "options": [
+        "bad",
+        "terrible",
+        "sad",
+        "colorful"
+      ],
+      "a": "colorful",
+      "tag": "Vocabulary"
+    }
+  ],
+  "18": [
+    {
+      "q": "The antonym of the word “popular” is ............... .",
+      "options": [
+        "nearby",
+        "known",
+        "various",
+        "unknown"
+      ],
+      "a": "unknown",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a person who writes a blog.",
+      "options": [
+        "dentist",
+        "blogger",
+        "thief",
+        "farmer"
+      ],
+      "a": "blogger",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Playing sports is a fantastic way to stay ............... .",
+      "options": [
+        "lazy",
+        "unhealthy",
+        "active",
+        "crazy"
+      ],
+      "a": "active",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a person whose age is between 13 and 19 years old.",
+      "options": [
+        "teenager",
+        "farmer",
+        "nurse",
+        "teacher"
+      ],
+      "a": "teenager",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A “...............” is a piece of jewelry worn around the neck.",
+      "options": [
+        "necklace",
+        "ring",
+        "watch",
+        "shoe"
+      ],
+      "a": "necklace",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "True heroes don’t give ............... when they face problems.",
+      "options": [
+        "in",
+        "for",
+        "of",
+        "up"
+      ],
+      "a": "up",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The special ability to make new and original things or ideas is called ............... .",
+      "options": [
+        "connecting",
+        "creativity",
+        "traveling",
+        "artwork"
+      ],
+      "a": "creativity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “active” is the antonym of “...............”.",
+      "options": [
+        "careful",
+        "lazy",
+        "nice",
+        "clever"
+      ],
+      "a": "lazy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Don't give up, ............... trying.",
+      "options": [
+        "stop",
+        "make",
+        "do",
+        "keep"
+      ],
+      "a": "keep",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The sculptor used various ............... including wood, stone, and metal to create his artwork.",
+      "options": [
+        "materials",
+        "messages",
+        "styles",
+        "symbols"
+      ],
+      "a": "materials",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is someone who grows up using technology.",
+      "options": [
+        "digital native",
+        "trend",
+        "emoji",
+        "screen time"
+      ],
+      "a": "digital native",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The museum is full of ............... treasures from the country's past.",
+      "options": [
+        "modern",
+        "historical",
+        "curious",
+        "organized"
+      ],
+      "a": "historical",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "It was a big challenge, but I’m ............... I did it.",
+      "options": [
+        "discouraged",
+        "disappointed",
+        "busy",
+        "glad"
+      ],
+      "a": "glad",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Amazing” and “impressive” are ............... .",
+      "options": [
+        "opposites",
+        "synonyms",
+        "antonyms",
+        "verbs"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is a popular new idea or style.",
+      "options": [
+        "digital native",
+        "trend",
+        "emoji",
+        "screen time"
+      ],
+      "a": "trend",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We watched several traditional ............... during the festival.",
+      "options": [
+        "souvenirs",
+        "ceremonies",
+        "landmarks",
+        "treasures"
+      ],
+      "a": "ceremonies",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Everything we do online leaves a ............... .",
+      "options": [
+        "shadow",
+        "footprint",
+        "passwords",
+        "line"
+      ],
+      "a": "footprint",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To get the adverb from the adjective “safe”, we add the suffix “...............”.",
+      "options": [
+        "-er",
+        "-ment",
+        "-ly",
+        "-ive"
+      ],
+      "a": "-ly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Amina Rizk was a famous Egyptian ............... known for her strong role in the theater.",
+      "options": [
+        "engineer",
+        "actress",
+        "waiter",
+        "journalist"
+      ],
+      "a": "actress",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix \" -ed\" turns the verb \"discourage\" into a/an ............... .",
+      "options": [
+        "noun",
+        "adjective",
+        "adverb",
+        "preposition"
+      ],
+      "a": "adjective",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The citadel was built in 1176 to protect Egypt from ............... .",
+      "options": [
+        "continents",
+        "attacks",
+        "history",
+        "treasures"
+      ],
+      "a": "attacks",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The film was so ............... that I couldn't watch it alone at night.",
+      "options": [
+        "nice",
+        "boring",
+        "scary",
+        "funny"
+      ],
+      "a": "scary",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... can be a painter, a musician, a writer or even an actor.",
+      "options": [
+        "lesson",
+        "section",
+        "symbol",
+        "artist"
+      ],
+      "a": "artist",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is a small icon or image to show feelings online.",
+      "options": [
+        "digital native",
+        "trend",
+        "emoji",
+        "screen time"
+      ],
+      "a": "emoji",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The ............... is huge and it has beautifully carved statues of ancient Egyptian kings.",
+      "options": [
+        "temple",
+        "Nile",
+        "artist",
+        "sunset"
+      ],
+      "a": "temple",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of “upset” is “...............”.",
+      "options": [
+        "sad",
+        "glad",
+        "pleased",
+        "excited"
+      ],
+      "a": "sad",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Our digital lives are important, and we need to stay ............... .",
+      "options": [
+        "noisy",
+        "tired",
+        "hungry",
+        "secure"
+      ],
+      "a": "secure",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Failure” is the antonym of “...............”.",
+      "options": [
+        "code",
+        "deadline",
+        "feedback",
+        "victory"
+      ],
+      "a": "victory",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... is the amount of time spent using a device.",
+      "options": [
+        "Digital native",
+        "Trend",
+        "Emoji",
+        "Screen time"
+      ],
+      "a": "Screen time",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The ability to create new ideas and pictures in your mind is called ............... .",
+      "options": [
+        "tool",
+        "message",
+        "imagination",
+        "article"
+      ],
+      "a": "imagination",
+      "tag": "Vocabulary"
+    }
+  ],
+  "19": [
+    {
+      "q": "“...............” means very surprising or making you have a feeling of admiration.",
+      "options": [
+        "Local",
+        "Historical",
+        "Impressive",
+        "Curious"
+      ],
+      "a": "Impressive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Don’t give up.” The opposite of “give up” is “...............”.",
+      "options": [
+        "replay",
+        "continue",
+        "stop",
+        "quit"
+      ],
+      "a": "continue",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To get the noun from the verb “suggest”, we add the suffix “...............”.",
+      "options": [
+        "-ment",
+        "-ion",
+        "-ive",
+        "-al"
+      ],
+      "a": "-ion",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a type of artwork made by shaping materials like stone, clay, or metal.",
+      "options": [
+        "painting",
+        "sculpture",
+        "gallery",
+        "symbol"
+      ],
+      "a": "sculpture",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I use strong ............... so that nobody can enter my account.",
+      "options": [
+        "pens",
+        "shoes",
+        "passwords",
+        "games"
+      ],
+      "a": "passwords",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of the word “manage” is ............... .",
+      "options": [
+        "leave",
+        "control",
+        "compete",
+        "help"
+      ],
+      "a": "control",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means relating to the past.",
+      "options": [
+        "Traditional",
+        "Historical",
+        "Impressive",
+        "Local"
+      ],
+      "a": "Historical",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Without the latest updates, your device can be at ............... .",
+      "options": [
+        "party",
+        "lunch",
+        "holiday",
+        "risk"
+      ],
+      "a": "risk",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The prefix \"re -\" in the verb \"reread\" means to do ............... .",
+      "options": [
+        "again",
+        "once",
+        "twice",
+        "times"
+      ],
+      "a": "again",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “agree” is “...............”.",
+      "options": [
+        "accept",
+        "connect",
+        "refuse",
+        "read"
+      ],
+      "a": "refuse",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I faced many challenges, but I stayed strong and ............... .",
+      "options": [
+        "determine",
+        "determination",
+        "determined",
+        "determines"
+      ],
+      "a": "determined",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The Great Pyramids are an ............... example of ancient architecture and continue to amaze visitors.",
+      "options": [
+        "hidden",
+        "curious",
+        "impressive",
+        "biomedical"
+      ],
+      "a": "impressive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... is to make something new, like a drawing or painting.",
+      "options": [
+        "create",
+        "throw",
+        "damage",
+        "cut"
+      ],
+      "a": "create",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We add the suffix “...............” to form the noun from the verb “compete”.",
+      "options": [
+        "-an",
+        "-ive",
+        "-ly",
+        "-tion"
+      ],
+      "a": "-tion",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Don't share your ............... online, like your phone number or address.",
+      "options": [
+        "personal data",
+        "party",
+        "lunch",
+        "toy"
+      ],
+      "a": "personal data",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The exhibition was amazing. The synonym of “amazing” is “...............”.",
+      "options": [
+        "ordinary",
+        "wonderful",
+        "original",
+        "ugly"
+      ],
+      "a": "wonderful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Creative” and “imaginative” are ............... .",
+      "options": [
+        "antonyms",
+        "different",
+        "opposites",
+        "synonyms"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The film was impressive. The antonym of “impressive” is “...............”.",
+      "options": [
+        "amazing",
+        "lovely",
+        "ordinary",
+        "unusual"
+      ],
+      "a": "ordinary",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Working together to come up with new ideas means ............... .",
+      "options": [
+        "collecting",
+        "brainstorming",
+        "painting",
+        "trying"
+      ],
+      "a": "brainstorming",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When I make a mistake during a presentation, I feel ............... .",
+      "options": [
+        "happy",
+        "encouraged",
+        "discouraged",
+        "glad"
+      ],
+      "a": "discouraged",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can use the expression \"In my opinion\" to explain our ideas ............... when talking to others.",
+      "options": [
+        "cleanly",
+        "carelessly",
+        "clearly",
+        "rudely"
+      ],
+      "a": "clearly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If someone tries to ............... your computer, they want to get in without permission.",
+      "options": [
+        "fix",
+        "hack",
+        "write",
+        "clean"
+      ],
+      "a": "hack",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of “huge” is “...............”.",
+      "options": [
+        "international",
+        "foreign",
+        "native",
+        "enormous"
+      ],
+      "a": "enormous",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To turn the verb “act” into a noun, we add the suffix “...............”.",
+      "options": [
+        "-ment",
+        "-ian",
+        "-or",
+        "-er"
+      ],
+      "a": "-or",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Glad” and “pleased” are ............... .",
+      "options": [
+        "synonyms",
+        "antonyms",
+        "opposites",
+        "nouns"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If you ............... feedback, it would help improve your design.",
+      "options": [
+        "built",
+        "received",
+        "work",
+        "come"
+      ],
+      "a": "received",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I sometimes feel nervous when I have to ............... a speech to my class.",
+      "options": [
+        "take",
+        "give",
+        "escape",
+        "ignore"
+      ],
+      "a": "give",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should put our mobiles ............... during meals and before bedtime.",
+      "options": [
+        "in",
+        "away",
+        "out",
+        "for"
+      ],
+      "a": "away",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Our teacher asked our class to do a new project, so we ............... more research online.",
+      "options": [
+        "make",
+        "take",
+        "solve",
+        "do"
+      ],
+      "a": "do",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To get the noun from the verb “build”, we add the suffix “...............”.",
+      "options": [
+        "-ly",
+        "-ing",
+        "-ed",
+        "-cal"
+      ],
+      "a": "-ing",
+      "tag": "Vocabulary"
+    }
+  ],
+  "20": [
+    {
+      "q": "The antonym of the word “beautiful” is “...............”.",
+      "options": [
+        "historical",
+        "impressive",
+        "lovely",
+        "ugly"
+      ],
+      "a": "ugly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I check my ............... settings regularly.",
+      "options": [
+        "privacy",
+        "music",
+        "game",
+        "picture"
+      ],
+      "a": "privacy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of “rich” is ............... .",
+      "options": [
+        "weak",
+        "strong",
+        "wealthy",
+        "poor"
+      ],
+      "a": "poor",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Spending too much time on digital devices can be ............... .",
+      "options": [
+        "untidy",
+        "unhappy",
+        "unhealthy",
+        "unclear"
+      ],
+      "a": "unhealthy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Facing an obstacle can surprise us, but we can ............... it with hard work and determination.",
+      "options": [
+        "get into",
+        "get up",
+        "get off",
+        "get through"
+      ],
+      "a": "get through",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The prefix we add to “credible” to get its opposite is “...............”.",
+      "options": [
+        "dis-",
+        "im-",
+        "in-",
+        "un-"
+      ],
+      "a": "in-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Last year, my father's Facebook account was ............... as his password was very simple.",
+      "options": [
+        "hacked",
+        "healed",
+        "hooked",
+        "hoped"
+      ],
+      "a": "hacked",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should learn how to find a ............... between our screen time and family life.",
+      "options": [
+        "solution",
+        "balance",
+        "jobs",
+        "connect"
+      ],
+      "a": "balance",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To come up with new ideas means ............... .",
+      "options": [
+        "respect",
+        "collaboration",
+        "museum",
+        "creativity"
+      ],
+      "a": "creativity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Your invention should have a useful ............... on your community.",
+      "options": [
+        "problem",
+        "impact",
+        "presentation",
+        "prototype"
+      ],
+      "a": "impact",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A blog is an online journal or ............... where someone writes regularly about a certain topic.",
+      "options": [
+        "app",
+        "emoji",
+        "trend",
+        "website"
+      ],
+      "a": "website",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If I don't set my privacy settings ............... , all my photos online will be seen by others.",
+      "options": [
+        "proper",
+        "properly",
+        "probable",
+        "wrongly"
+      ],
+      "a": "properly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Facing challenges in life teaches us to be braver and more ............... .",
+      "options": [
+        "confident",
+        "careless",
+        "frightened",
+        "lazy"
+      ],
+      "a": "confident",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Did you buy any ............... for your mother when you were in London?",
+      "options": [
+        "memories",
+        "treasures",
+        "mummies",
+        "souvenirs"
+      ],
+      "a": "souvenirs",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Every piece of any artwork should be ............... .",
+      "options": [
+        "original",
+        "imagination",
+        "materials",
+        "boring"
+      ],
+      "a": "original",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Our school principal ............... that the school fair would be next month.",
+      "options": [
+        "announced",
+        "ate",
+        "drank",
+        "washed"
+      ],
+      "a": "announced",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Salah El Din's ............... was built to protect Cairo.",
+      "options": [
+        "school",
+        "hospital",
+        "Citadel",
+        "waterfall"
+      ],
+      "a": "Citadel",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If you didn't come up with a design, you may miss the ............... .",
+      "options": [
+        "plane",
+        "presentation",
+        "invention",
+        "deadline"
+      ],
+      "a": "deadline",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Don't put yourself ............... risk by trying extreme sports.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "of"
+      ],
+      "a": "at",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “...............” is “agree”.",
+      "options": [
+        "limit",
+        "refuse",
+        "help",
+        "miss"
+      ],
+      "a": "refuse",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of “national” is ............... .",
+      "options": [
+        "local",
+        "private",
+        "international",
+        "collaboration"
+      ],
+      "a": "international",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The prefix “im-” in the word “impolite” means “...............”.",
+      "options": [
+        "well",
+        "again",
+        "self",
+        "not"
+      ],
+      "a": "not",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should all ............... going, even if we face challenges.",
+      "options": [
+        "keep",
+        "do",
+        "read",
+        "write"
+      ],
+      "a": "keep",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To stay safe online, you shouldn't ............... your full name or address.",
+      "options": [
+        "take",
+        "share",
+        "read",
+        "see"
+      ],
+      "a": "share",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Some people are afraid of sharks' ............... when they go swimming in the sea.",
+      "options": [
+        "stones",
+        "attacks",
+        "rocks",
+        "mummies"
+      ],
+      "a": "attacks",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Many African countries export raw ............... .",
+      "options": [
+        "jobs",
+        "hobbies",
+        "materials",
+        "activities"
+      ],
+      "a": "materials",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Polite” and “respectful” are ............... .",
+      "options": [
+        "opposite",
+        "antonyms",
+        "verbs",
+        "synonyms"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is someone who creates new ideas, products, or ways of doing things.",
+      "options": [
+        "innovator",
+        "scientist",
+        "teacher",
+        "doctor"
+      ],
+      "a": "innovator",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The tourists go around the world to explore different traditions and ............... .",
+      "options": [
+        "cultures",
+        "souvenirs",
+        "objects",
+        "perfumes"
+      ],
+      "a": "cultures",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of “victory” is ............... .",
+      "options": [
+        "value",
+        "trust",
+        "loss",
+        "support"
+      ],
+      "a": "loss",
+      "tag": "Vocabulary"
+    }
+  ],
+  "21": [
+    {
+      "q": "You should ............... sure that you don't post your personal details online.",
+      "options": [
+        "do",
+        "have",
+        "try",
+        "make"
+      ],
+      "a": "make",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Students can ............... research during library classes.",
+      "options": [
+        "do",
+        "stay",
+        "say",
+        "pretend"
+      ],
+      "a": "do",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "This painting is meaningful. It really makes ............... .",
+      "options": [
+        "battle",
+        "sense",
+        "role",
+        "prototype"
+      ],
+      "a": "sense",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “...............” changes the noun “tradition” into an adjective.",
+      "options": [
+        "-less",
+        "-ful",
+        "-al",
+        "-ed"
+      ],
+      "a": "-al",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I didn't answer the test because it was complex. This means the test was ............... .",
+      "options": [
+        "easy",
+        "hard",
+        "simple",
+        "careless"
+      ],
+      "a": "hard",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Traveling makes you see famous ............... and hear new languages.",
+      "options": [
+        "houses",
+        "landmarks",
+        "trips",
+        "homes"
+      ],
+      "a": "landmarks",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I often get stressed when I ............... a speech.",
+      "options": [
+        "give",
+        "confuse",
+        "block",
+        "escape"
+      ],
+      "a": "give",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Many people in Egypt work in ............... . They grow crops.",
+      "options": [
+        "tourism",
+        "education",
+        "agriculture",
+        "industry"
+      ],
+      "a": "agriculture",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is particular form of something that is different from others of the same type.",
+      "options": [
+        "list",
+        "step",
+        "thought",
+        "version"
+      ],
+      "a": "version",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A young innovator must be ............... and try new things without being afraid.",
+      "options": [
+        "creative",
+        "boring",
+        "angry",
+        "lazy"
+      ],
+      "a": "creative",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The Sphinx is a/an ............... example of ancient Egyptian greatness.",
+      "options": [
+        "medical",
+        "agricultural",
+        "impressive",
+        "ordinary"
+      ],
+      "a": "impressive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... are objects made by shaping materials like stone, wood, etc.",
+      "options": [
+        "Performances",
+        "Exhibitions",
+        "Sculptures",
+        "Emotions"
+      ],
+      "a": "Sculptures",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Ali is brave when he faces challenges. His ............... is amazing.",
+      "options": [
+        "sadness",
+        "courage",
+        "laziness",
+        "greed"
+      ],
+      "a": "courage",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “quiet” is ............... .",
+      "options": [
+        "respectful",
+        "peaceful",
+        "noisy",
+        "active"
+      ],
+      "a": "noisy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “complex” is the synonym of “...............”.",
+      "options": [
+        "difficult",
+        "different",
+        "safe",
+        "dangerous"
+      ],
+      "a": "difficult",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word ............... is related to using technology.",
+      "options": [
+        "digital",
+        "national",
+        "rural",
+        "solar"
+      ],
+      "a": "digital",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Every small action from us can ............... a big difference in the community.",
+      "options": [
+        "share",
+        "do",
+        "make",
+        "turn"
+      ],
+      "a": "make",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a passage built under the ground or through a mountain.",
+      "options": [
+        "line",
+        "highway",
+        "flyover",
+        "tunnel"
+      ],
+      "a": "tunnel",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of the word “public” is “...............”.",
+      "options": [
+        "common",
+        "pleased",
+        "private",
+        "unknown"
+      ],
+      "a": "common",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “-ful” turns the verb “help” into a/an “...............”.",
+      "options": [
+        "adverb",
+        "adjective",
+        "noun",
+        "pronoun"
+      ],
+      "a": "adjective",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should leave active footprints online. The opposite of “active” is ............... .",
+      "options": [
+        "lazy",
+        "passive",
+        "late",
+        "early"
+      ],
+      "a": "passive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To get the noun of the verb “build”, we add the suffix “...............”.",
+      "options": [
+        "-ly",
+        "-ing",
+        "-ed",
+        "-ment"
+      ],
+      "a": "-ing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means to be part of something.",
+      "options": [
+        "Support",
+        "Include",
+        "Exclude",
+        "Have"
+      ],
+      "a": "Include",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To change the verb “agree” into a noun, we add the suffix “...............”",
+      "options": [
+        "-ist",
+        "-er",
+        "-tion",
+        "-ment"
+      ],
+      "a": "-ment",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “victory” is ............... .",
+      "options": [
+        "innovation",
+        "loss",
+        "control",
+        "success"
+      ],
+      "a": "loss",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To turn the adjective “creative” into a noun, we add the suffix “...............”.",
+      "options": [
+        "-ity",
+        "-ly",
+        "-y",
+        "-ment"
+      ],
+      "a": "-ity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The words “blocked” and “closed” are ............... .",
+      "options": [
+        "antonyms",
+        "synonyms",
+        "verbs",
+        "nouns"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Adel is polite. The word “...............” has the same meaning as polite.",
+      "options": [
+        "amazing",
+        "ancient",
+        "respectful",
+        "huge"
+      ],
+      "a": "respectful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... is the amount of time spent using a device.",
+      "options": [
+        "Digital native",
+        "Trend",
+        "Emoji",
+        "Screen time"
+      ],
+      "a": "Screen time",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Winning the gold medal was a big ............... for our team.",
+      "options": [
+        "example",
+        "achievement",
+        "community",
+        "determination"
+      ],
+      "a": "achievement",
+      "tag": "Vocabulary"
+    }
+  ]
+};
+
+// ============================================================
+//  App
+// ============================================================
+let currentModel = 1;
+let studentName = '';
+let quiz = [];              // questions of the current attempt (after shuffling)
+let wrongAnswersLog = [];
+let skillStats = {};
+const SKILL_ORDER = ['Vocabulary', 'Grammar', 'Reading', 'Phonics'];
+const skillKeys = () => SKILL_ORDER.filter(k => skillStats[k]).concat(Object.keys(skillStats).filter(k => SKILL_ORDER.indexOf(k) < 0));
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+function showScreen(id) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  $(id).classList.add('active');
+  window.scrollTo(0, 0);
+}
+
+window.onload = () => {
+  const tabs = $('model-tabs');
+  for (let i = 1; i <= 21; i++) {
+    const b = document.createElement('button');
+    b.className = 'tab-btn';
+    b.innerText = `Module ${i}`;
+    b.onclick = () => startApp(i);
+    tabs.appendChild(b);
+  }
+  if (TEACHER_PHONE) {
+    $('teacher-phone-group').style.display = 'none';
+  } else {
+    try { $('teacherPhone').value = localStorage.getItem('teacherPhone') || ''; } catch (e) { /* storage not available */ }
+  }
+};
+
+function startApp(id) {
+  const n = $('studentName');
+  if (!n.value.trim()) {
+    alert('Please enter your name first!\nمن فضلك اكتب اسمك يا بطل');
+    n.focus();
+    return;
+  }
+  studentName = n.value.trim();
+  loadModel(id);
+  showScreen('quiz-screen');
+}
+
+function updateProgress() {
+  const done = document.querySelectorAll('#quiz-content input[type=radio]:checked').length;
+  $('progress-bar').style.width = `${done / quiz.length * 100}%`;
+}
+
+function loadModel(id) {
+  currentModel = id;
+  const base = allModels[String(id)].map(x => ({
+    q: x.q, a: x.a, tag: x.tag,
+    options: SHUFFLE_OPTIONS ? shuffle(x.options) : x.options.slice()
+  }));
+  quiz = SHUFFLE_QUESTIONS ? shuffle(base) : base;
+
+  $('model-title').innerText = `📝 Prep 2 - Final Revision - Module ${id}`;
+  $('question-counter').innerText = `${quiz.length} multiple-choice questions`;
+  $('progress-bar').style.width = '0%';
+
+  const c = $('quiz-content');
+  c.innerHTML = '';
+  quiz.forEach((x, i) => {
+    const card = document.createElement('div');
+    card.className = 'question-card';
+
+    const readingMatch = x.tag === 'Reading' ? x.q.match(/^Read:\s*[“\"]([\s\S]*?)[”\"]\s*(.*)$/) : null;
+    if (readingMatch) {
+      const passage = document.createElement('div');
+      passage.className = 'reading-passage';
+      passage.innerText = `📖 ${readingMatch[1]}`;
+      card.appendChild(passage);
+      const q = document.createElement('div');
+      q.className = 'reading-question';
+      q.innerText = `${i + 1}. ${readingMatch[2]}`;
+      card.appendChild(q);
+    } else {
+      const q = document.createElement('div');
+      q.className = 'question-text';
+      q.innerText = `${i + 1}. ${x.q}`;
+      card.appendChild(q);
+    }
+
+    const g = document.createElement('div');
+    g.className = 'options-grid';
+    x.options.forEach(o => {
+      const l = document.createElement('label');
+      l.className = 'option-label';
+      const r = document.createElement('input');
+      r.type = 'radio';
+      r.name = `q${i}`;
+      r.value = o;
+      r.onchange = () => {
+        g.querySelectorAll('.option-label').forEach(el => el.classList.remove('selected'));
+        l.classList.add('selected');
+        updateProgress();
+      };
+      l.appendChild(r);
+      l.appendChild(document.createTextNode(o));
+      g.appendChild(l);
+    });
+    card.appendChild(g);
+    c.appendChild(card);
+  });
+}
+
+function submitQuiz() {
+  const answered = quiz.filter((_, i) => document.querySelector(`input[name=q${i}]:checked`)).length;
+  const ok = answered < quiz.length
+    ? confirm(`You answered ${answered} of ${quiz.length}. Finish anyway?`)
+    : confirm('Are you sure you want to finish the quiz?');
+  if (ok) gradeQuiz();
+}
+
+function gradeQuiz() {
+  let score = 0;
+  wrongAnswersLog = [];
+  skillStats = {};
+  quiz.forEach((x, i) => {
+    if (!skillStats[x.tag]) skillStats[x.tag] = { correct: 0, total: 0 };
+    const st = skillStats[x.tag];
+    st.total++;
+    const sel = document.querySelector(`input[name=q${i}]:checked`);
+    if (sel && sel.value === x.a) {
+      score++;
+      st.correct++;
+    } else {
+      wrongAnswersLog.push({ n: i + 1, q: x.q, user: sel ? sel.value : 'No Answer', correct: x.a, tag: x.tag });
+    }
+  });
+  showResults(score, quiz.length);
+}
+
+function showResults(score, total) {
+  showScreen('result-screen');
+
+  const s = $('score-display');
+  s.innerText = `${score}/${total}`;
+  const noAnswer = wrongAnswersLog.filter(x => x.user === 'No Answer').length;
+  $('result-summary').innerText = `Answered: ${total - noAnswer}/${total} | Mistakes: ${wrongAnswersLog.length}`;
+
+  // per-skill chips
+  $('skills-box').innerHTML = skillKeys().map(k => {
+    const st = skillStats[k];
+    const p = st.correct / st.total;
+    const cls = p >= 0.8 ? 'good' : p >= 0.5 ? 'mid' : 'low';
+    return `<div class="skill-chip ${cls}">${esc(k)}<small>${st.correct}/${st.total}</small></div>`;
+  }).join('');
+
+  // mistakes review
+  const box = $('mistakes-section');
+  if (wrongAnswersLog.length) {
+    box.innerHTML = '<div class="mistakes-title" lang="ar" dir="rtl">مراجعة الأخطاء</div>' +
+      wrongAnswersLog.map(x => {
+        const user = x.user === 'No Answer' ? 'لم تجب' : x.user;
+        return `<div class="mistake-item">
+          <div class="mistake-q">${x.n}. ${esc(x.q)}</div>
+          <div class="wrong-answer" lang="ar" dir="rtl">❌ إجابتك: <bdi>${esc(user)}</bdi></div>
+          <div class="correct-answer" lang="ar" dir="rtl">✅ الإجابة الصحيحة: <bdi>${esc(x.correct)}</bdi></div>
+        </div>`;
+      }).join('');
+  } else {
+    box.innerHTML = '<div class="mistakes-title" lang="ar" dir="rtl" style="color:#168f62">ممتاز! لا توجد أخطاء 🎉</div>';
+  }
+
+  // encouragement (Arabic, name isolated so it never scrambles the sentence)
+  const p = score / total * 100;
+  const m = $('encouragement-msg');
+  const nm = `<bdi>${esc(studentName)}</bdi>`;
+  m.lang = 'ar'; m.dir = 'rtl';
+  if (p === 100)      { s.style.background = '#2ed573'; m.innerHTML = `ممتاز يا ${nm}! 🏆`; }
+  else if (p >= 80)   { s.style.background = '#1e90ff'; m.innerHTML = `رائع يا ${nm}! 💪`; }
+  else if (p >= 50)   { s.style.background = '#ffa502'; m.innerHTML = `جيد يا ${nm}، راجع أخطاءك 👍`; }
+  else                { s.style.background = '#ff4757'; m.innerHTML = `لا تيأس يا ${nm}، حاول مرة أخرى ❤️`; }
+}
+
+function retryModule() {
+  loadModel(currentModel);
+  showScreen('quiz-screen');
+}
+
+function backToModules() {
+  showScreen('welcome-screen');   // the student name stays filled in
+}
+
+// ---------- WhatsApp report ----------
+function normalizePhone(v) {
+  let d = String(v).replace(/\D/g, '');
+  if (d.indexOf('0020') === 0) d = d.slice(4);                          // 0020 1xx...
+  else if (d.indexOf('20') === 0 && d.length >= 12) d = d.slice(2);     // +20 1xx...
+  if (d.charAt(0) === '0') d = d.slice(1);                              // 01xx...
+  return (d.length === 10 && d.charAt(0) === '1') ? '20' + d : null;
+}
+
+function getTeacherPhone() {
+  const input = TEACHER_PHONE || $('teacherPhone').value;
+  const phone = normalizePhone(input);
+  if (!phone) {
+    alert('Please enter a valid Egyptian mobile number, e.g. 01xxxxxxxxx\nمن فضلك اكتب رقم موبايل مصري صحيح');
+    return null;
+  }
+  if (!TEACHER_PHONE) {
+    try { localStorage.setItem('teacherPhone', $('teacherPhone').value.trim()); } catch (e) { /* ignore */ }
+  }
+  return phone;
+}
+
+// For reading questions, drop the passage and keep only the question itself
+function shortQuestion(q) {
+  const i = q.lastIndexOf('”');
+  return (q.indexOf('Read:') === 0 && i > -1) ? q.slice(i + 1).trim() : q;
+}
+
+function sendWhatsApp() {
+  const phone = getTeacherPhone();
+  if (!phone) return;
+
+  const skills = skillKeys().map(k => `${k} ${skillStats[k].correct}/${skillStats[k].total}`).join(' | ');
+  let msg = `*Final Revision - Prep 2*\n--------------------\n` +
+            `👤 *Student:* ${studentName}\n` +
+            `📝 *Module:* ${currentModel}\n` +
+            `📊 *Score:* ${$('score-display').innerText}\n` +
+            `🧩 *Skills:* ${skills}\n`;
+
+  if (wrongAnswersLog.length) {
+    msg += `\n*Mistakes (${wrongAnswersLog.length}):*\n`;
+    wrongAnswersLog.slice(0, MAX_MISTAKES_IN_REPORT).forEach(x => {
+      msg += `• [${x.tag}] ${shortQuestion(x.q)} → ${x.user} ✗ (correct: ${x.correct})\n`;
+    });
+    if (wrongAnswersLog.length > MAX_MISTAKES_IN_REPORT) {
+      msg += `… and ${wrongAnswersLog.length - MAX_MISTAKES_IN_REPORT} more\n`;
+    }
+  } else {
+    msg += '🎉 *Perfect score!*';
+  }
+
+  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`, '_blank');
+}
+
+</script>
+</body>
+</html>

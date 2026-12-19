@@ -1,0 +1,6347 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Final Revision | Prep 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Fredoka:wght@400;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#ff9f43;--secondary:#00b894;--accent:#54a0ff;--dark:#222f3e;--bg:#f7f1e3;--danger:#ff6b6b}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Nunito','Cairo',sans-serif}body{background:var(--bg);background-image:radial-gradient(#00d2d3 1px,transparent 1px);background-size:20px 20px;color:var(--dark);min-height:100vh;display:flex;flex-direction:column;align-items:center}header{background:#fff;width:100%;padding:20px;text-align:center;box-shadow:0 4px 15px #0001;border-bottom:5px solid var(--primary)}h1{color:#00a8a8;font-family:Fredoka,sans-serif;font-size:2.2rem;text-shadow:2px 2px 0 #222f3e;margin-bottom:5px}h2{color:var(--primary);font-size:1.1rem}.container{width:95%;max-width:850px;margin:20px auto;background:white;border-radius:20px;box-shadow:0 10px 25px #0001;padding:20px;border:3px solid #00d2d3;flex:1}.screen{display:none;animation:fadeIn .4s ease-in-out}.screen.active{display:block}.input-group{margin:20px 0;text-align:center}label{display:block;font-size:1.2rem;margin-bottom:10px;font-weight:bold}input[type=text],input[type=number]{width:80%;padding:14px;font-size:1.1rem;border:3px solid #00d2d3;border-radius:50px;outline:none;text-align:center;background:#f9f9f9}input:focus{border-color:var(--primary);box-shadow:0 0 15px #ff9f434d}.btn{background:var(--primary);color:white;border:0;padding:14px 34px;font-size:1.1rem;border-radius:50px;cursor:pointer;font-weight:bold;box-shadow:0 5px 0 #e58e26;transition:.2s;margin-top:18px;width:100%;max-width:300px}.btn:active{transform:translateY(5px);box-shadow:none}.btn-blue{background:var(--accent);box-shadow:0 5px 0 #2e86de}.btn-whatsapp{background:#25d366;box-shadow:0 5px 0 #128c7e}.nav-tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px;padding-top:15px;border-top:2px dashed #eee}.tab-btn{background:#f1f2f6;border:2px solid #dfe4ea;padding:12px 20px;border-radius:15px;cursor:pointer;font-weight:bold;font-size:1.05rem;color:#747d8c;min-width:120px}.tab-btn:hover{background:#fff;border-color:var(--primary);color:var(--primary);transform:translateY(-2px)}.question-card{background:#fff;border:2px solid #f1f2f6;border-left:5px solid var(--accent);padding:18px;margin-bottom:16px;border-radius:15px}.question-text{font-size:1.12rem;font-weight:700;margin-bottom:13px;line-height:1.5}.reading-passage{background:#eef7ff;border:2px solid #b9ddff;border-radius:12px;padding:12px 14px;margin-bottom:12px;color:#24527a;font-size:1rem;line-height:1.65;font-weight:600}.reading-question{background:#fff8e8;border-left:4px solid #ff9f43;border-radius:8px;padding:10px 12px;margin-bottom:13px;color:#9a5b00;font-size:1.08rem;font-weight:700;line-height:1.5}.options-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.option-label{display:flex;align-items:center;background:#f8f9fa;padding:11px;border-radius:10px;border:2px solid #eee;cursor:pointer;font-size:1rem}.option-label:hover{border-color:var(--accent);background:#eef5ff}input[type=radio]{margin-right:10px;width:19px;height:19px;accent-color:var(--primary)}.progress{background:#eee;border-radius:20px;height:12px;margin:10px 0 20px;overflow:hidden}.progress-bar{height:100%;background:var(--secondary);width:0;transition:.3s}.score-circle{width:160px;height:160px;border-radius:50%;background:var(--secondary);color:#fff;display:flex;justify-content:center;align-items:center;font-size:3rem;font-weight:bold;margin:20px auto;border:6px solid #fff;box-shadow:0 0 0 6px var(--secondary)}.message{text-align:center;font-size:1.35rem;color:var(--primary);margin-bottom:25px;font-weight:bold}.report-section{background:#f1f2f6;padding:20px;border-radius:15px;margin-top:20px;text-align:center}.summary{text-align:center;font-weight:bold;color:#555;margin-bottom:8px}.mistakes-section{margin:15px 0;padding:15px;background:#fff5f5;border:2px solid #ffd0d0;border-radius:15px}.mistakes-title{color:#d63031;text-align:center;font-weight:bold;margin-bottom:10px;font-family:Cairo}.mistake-item{padding:9px 0;border-bottom:1px solid #ffdede;line-height:1.5}.mistake-item:last-child{border-bottom:0}.mistake-q{font-weight:bold}.wrong-answer{color:#d63031}.correct-answer{color:#168f62}footer{padding:20px;font-size:1rem;color:#666;text-align:center;font-weight:bold;background:#fff;width:100%;margin-top:20px;border-top:1px solid #eee}.heart{color:red}@keyframes fadeIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}@media(max-width:600px){.options-grid{grid-template-columns:1fr}h1{font-size:1.8rem}.score-circle{width:130px;height:130px;font-size:2.5rem}.container{width:100%;border:none;border-radius:0}.tab-btn{width:45%}}
+
+/* ---- additions ---- */
+input[type=tel]{width:80%;padding:14px;font-size:1.1rem;border:3px solid #00d2d3;border-radius:50px;outline:none;text-align:center;background:#f9f9f9}
+.option-label:focus-within{border-color:var(--accent);background:#eef5ff}
+.option-label.selected{border-color:var(--primary);background:#fff4e6}
+.skills-title{text-align:center;font-family:Cairo,sans-serif;font-weight:bold;color:#555;margin:16px 0 8px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:18px}
+.skill-chip{border:2px solid #dfe4ea;background:#f1f2f6;border-radius:14px;padding:8px 16px;min-width:120px;text-align:center;font-weight:bold}
+.skill-chip small{display:block;font-size:1.05rem;margin-top:2px}
+.skill-chip.good{border-color:#2ed573;background:#eafaf1;color:#168f62}
+.skill-chip.mid{border-color:#ffa502;background:#fff6e5;color:#b36b00}
+.skill-chip.low{border-color:#ff6b6b;background:#fff0f0;color:#d63031}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:15px}
+.actions .btn{margin-top:0}
+.mistake-item bdi{font-weight:bold}
+@media(prefers-reduced-motion:reduce){.screen{animation:none}.btn,.tab-btn,.progress-bar{transition:none}}
+
+/* ---- additions ---- */
+.options-grid label:last-child:nth-child(odd){grid-column:1/-1}
+/* ---- contact bar ---- */
+.contact-bar{width:100%;background:var(--dark);color:#fff;border-bottom:4px solid var(--primary);padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;align-items:center;font-family:'Cairo','Nunito',sans-serif}
+.contact-bar .cb-name{font-family:Fredoka,'Cairo',sans-serif;font-weight:600;font-size:1.05rem;letter-spacing:.3px}
+.contact-bar .cb-links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.contact-bar a{color:#fff;text-decoration:none;font-weight:bold;font-size:.95rem;padding:6px 16px;border-radius:50px;background:rgba(255,255,255,.14);transition:.2s}
+.contact-bar a:hover{transform:translateY(-2px)}
+.contact-bar a.wa{background:#25d366}
+.contact-bar a.call{background:var(--accent)}
+</style>
+</head>
+<body>
+<div class="contact-bar">
+  <span class="cb-name">Mrs. Wessam Ragab</span>
+  <span class="cb-links">
+    <a class="call" href="tel:+201225878491">📞 01225878491</a>
+    <a class="wa" href="https://wa.me/201225878491" target="_blank" rel="noopener" lang="ar" dir="rtl">💬 تواصل عبر الواتس</a>
+  </span>
+</div>
+
+<header><h1>Final Revision - Prep 1</h1><h2>Vocabulary</h2></header>
+<div class="container">
+
+<section id="welcome-screen" class="screen active">
+  <div class="input-group">
+    <div style="font-size:3rem;margin-bottom:10px">👋</div>
+    <h3 lang="ar" dir="rtl" style="margin-bottom:20px;font-family:Cairo">أهلاً بك يا بطل!</h3>
+    <label for="studentName">Enter Student Name:</label>
+    <input type="text" id="studentName" placeholder="e.g., Ahmed Ali" autocomplete="off">
+  </div>
+  <p lang="ar" dir="rtl" style="text-align:center;color:var(--dark);font-weight:bold;font-family:Cairo;font-size:1.15rem">اختر الموديول لتبدأ الاختبار</p>
+  <div class="nav-tabs" id="model-tabs"></div>
+</section>
+
+<section id="quiz-screen" class="screen">
+  <div style="text-align:center;margin-bottom:15px">
+    <h3 id="model-title" style="color:var(--primary)"></h3>
+    <div id="question-counter" class="summary"></div>
+  </div>
+  <div class="progress"><div id="progress-bar" class="progress-bar"></div></div>
+  <div id="quiz-content"></div>
+  <div style="text-align:center;padding-bottom:20px"><button class="btn" onclick="submitQuiz()">Submit Answers ✅</button></div>
+</section>
+
+<section id="result-screen" class="screen">
+  <div class="score-circle" id="score-display">0/30</div>
+  <div class="message" id="encouragement-msg"></div>
+  <div class="summary" id="result-summary"></div>
+  <div class="skills-title" lang="ar" dir="rtl">مستواك في كل مهارة</div>
+  <div class="skills" id="skills-box"></div>
+  <div id="mistakes-section" class="mistakes-section"></div>
+  <div class="report-section">
+    <h3 lang="ar" dir="rtl" style="margin-bottom:15px;font-family:Cairo">أرسل التقرير للمستر</h3>
+    <div id="teacher-phone-group">
+      <label for="teacherPhone" style="font-size:1rem">Teacher's WhatsApp Number:</label>
+      <input type="tel" id="teacherPhone" placeholder="01xxxxxxxxx" inputmode="numeric" autocomplete="off">
+    </div>
+    <button class="btn btn-whatsapp" onclick="sendWhatsApp()">Send via WhatsApp 💬</button>
+  </div>
+  <div class="actions">
+    <button class="btn" onclick="retryModule()">Retry This Module 🔁</button>
+    <button class="btn btn-blue" onclick="backToModules()">Try Another Module 🔄</button>
+  </div>
+</section>
+
+</div>
+<footer>Made with Love by Mrs. Wessam Ragab <span class="heart">❤</span></footer>
+
+<script>
+// ============================================================
+//  Settings (تقدر تعدلهم بسهولة)
+// ============================================================
+// Put the teacher's number here (e.g. '01012345678') to hide the phone box from students.
+// Leave it empty '' and the student types it once (it is remembered on that device).
+const TEACHER_PHONE = '01225878491';
+const SHUFFLE_QUESTIONS = true;   // random question order every attempt
+const SHUFFLE_OPTIONS   = true;   // random answer order every attempt
+const MAX_MISTAKES_IN_REPORT = 10;
+
+// ============================================================
+//  Questions  (tag = Vocabulary | Grammar | Reading)
+// ============================================================
+const allModels = {
+  "1": [
+    {
+      "q": "Youssef was excited ............... his birthday.",
+      "options": [
+        "on",
+        "in",
+        "about",
+        "of"
+      ],
+      "a": "about",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The ............... is a darker screen setting to protect your eyes in low light.",
+      "options": [
+        "evening",
+        "night mode",
+        "afternoon",
+        "morning mode"
+      ],
+      "a": "night mode",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means something related to sight and seeing.",
+      "options": [
+        "Colorful",
+        "Kinesthetic",
+        "Auditory",
+        "Visual"
+      ],
+      "a": "Visual",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I want to find a good ............... after I graduate.",
+      "options": [
+        "skill",
+        "reality",
+        "job",
+        "designer"
+      ],
+      "a": "job",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Samira Moussa was a true ............... who still inspires people today.",
+      "options": [
+        "zero",
+        "hero",
+        "peace",
+        "champion"
+      ],
+      "a": "hero",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Students can make posters about ............... places clean.",
+      "options": [
+        "working",
+        "keeping",
+        "forgetting",
+        "doing"
+      ],
+      "a": "keeping",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Youssef ............... his friends to the party.",
+      "options": [
+        "said",
+        "told",
+        "invited",
+        "ate"
+      ],
+      "a": "invited",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "What should people do to ............... their goals in the future?",
+      "options": [
+        "score",
+        "achieve",
+        "break",
+        "lose"
+      ],
+      "a": "achieve",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means something related to hearing things.",
+      "options": [
+        "Colorful",
+        "Kinesthetic",
+        "Auditory",
+        "Visual"
+      ],
+      "a": "Auditory",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Samira was ............... and always wanted to help her community.",
+      "options": [
+        "cruel",
+        "unkind",
+        "greedy",
+        "kind"
+      ],
+      "a": "kind",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My ............... is to become a doctor and help people.",
+      "options": [
+        "opportunity",
+        "workshop",
+        "dream",
+        "path"
+      ],
+      "a": "dream",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is a page on the internet that gives information or lets you do things online.",
+      "options": [
+        "tablet",
+        "app",
+        "website",
+        "radio station"
+      ],
+      "a": "website",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Youssef ............... a responsible and polite decision.",
+      "options": [
+        "did",
+        "made",
+        "painted",
+        "drew"
+      ],
+      "a": "made",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We need to ............... our next steps carefully.",
+      "options": [
+        "lose",
+        "dream",
+        "plan",
+        "forget"
+      ],
+      "a": "plan",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a portable computer.",
+      "options": [
+        "laptop",
+        "website",
+        "smartboard",
+        "screen"
+      ],
+      "a": "laptop",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "People can show respect by working together ............... .",
+      "options": [
+        "violently",
+        "kindly",
+        "coldly",
+        "carelessly"
+      ],
+      "a": "kindly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Her ............... in science made her a symbol of hope for many Egyptian girls.",
+      "options": [
+        "achievement",
+        "agreement",
+        "statement",
+        "equipment"
+      ],
+      "a": "achievement",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means something related to hands-on activities and physical involvement.",
+      "options": [
+        "Visual",
+        "Auditory",
+        "Kinesthetic",
+        "Colorful"
+      ],
+      "a": "Kinesthetic",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Youssef encouraged the boys ............... be more responsible in the future.",
+      "options": [
+        "at",
+        "in",
+        "to",
+        "of"
+      ],
+      "a": "to",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Samira died in a car ............... .",
+      "options": [
+        "achievement",
+        "discovery",
+        "accident",
+        "victory"
+      ],
+      "a": "accident",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "He has the ............... to travel abroad one day.",
+      "options": [
+        "passion",
+        "profession",
+        "path",
+        "effort"
+      ],
+      "a": "passion",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is an electronic book you can read on a screen instead of on paper.",
+      "options": [
+        "notebook",
+        "pencil",
+        "pen",
+        "ebook"
+      ],
+      "a": "ebook",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We need a skillful ............... for our project.",
+      "options": [
+        "plan",
+        "opportunity",
+        "designer",
+        "path"
+      ],
+      "a": "designer",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The party was a success, and Youssef felt ............... .",
+      "options": [
+        "sad",
+        "angry",
+        "proud",
+        "tired"
+      ],
+      "a": "proud",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... is to arrange or put things in a particular order or a neat way.",
+      "options": [
+        "learn",
+        "understand",
+        "organize",
+        "succeed"
+      ],
+      "a": "organize",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My mother takes ............... of the family.",
+      "options": [
+        "car",
+        "care",
+        "cup",
+        "drop"
+      ],
+      "a": "care",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is an interactive board used in classrooms for teaching lessons.",
+      "options": [
+        "whiteboard",
+        "tablet",
+        "smartboard",
+        "blackboard"
+      ],
+      "a": "smartboard",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Giving someone support to do something is to ............... them.",
+      "options": [
+        "leave",
+        "encourage",
+        "discourage",
+        "stop"
+      ],
+      "a": "encourage",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a visual tool used to organize information.",
+      "options": [
+        "student",
+        "school",
+        "mind map",
+        "car"
+      ],
+      "a": "mind map",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "This workshop is a great ............... to learn about different careers.",
+      "options": [
+        "ability",
+        "opportunity",
+        "reality",
+        "competition"
+      ],
+      "a": "opportunity",
+      "tag": "Vocabulary"
+    }
+  ],
+  "2": [
+    {
+      "q": "A/An ............... is a flat surface on which pictures or words are shown.",
+      "options": [
+        "ebook",
+        "screen",
+        "smartboard",
+        "blackboard"
+      ],
+      "a": "screen",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Omar is very ............... , he always finishes his homework on time.",
+      "options": [
+        "negative",
+        "careless",
+        "harmful",
+        "responsible"
+      ],
+      "a": "responsible",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Ahmed El-Mansy was a/an ............... in the Egyptian army.",
+      "options": [
+        "farmer",
+        "teacher",
+        "officer",
+        "nurse"
+      ],
+      "a": "officer",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "He studied chemistry at Ain Shams ............... .",
+      "options": [
+        "University",
+        "Square",
+        "School",
+        "Playground"
+      ],
+      "a": "University",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Every action has a ............... , so think before you act.",
+      "options": [
+        "cause",
+        "consequence",
+        "problem",
+        "success"
+      ],
+      "a": "consequence",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... are special methods or ways of doing something.",
+      "options": [
+        "Brushes",
+        "Watches",
+        "Schools",
+        "Techniques"
+      ],
+      "a": "Techniques",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Ahmed El-Mansy fought ............... and protected our country.",
+      "options": [
+        "friends",
+        "partners",
+        "terrorists",
+        "tourists"
+      ],
+      "a": "terrorists",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Don’t wait. Take this ............... now.",
+      "options": [
+        "game",
+        "test",
+        "opportunity",
+        "exam"
+      ],
+      "a": "opportunity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... is the time you spend using devices like phones or computers.",
+      "options": [
+        "TV time",
+        "Screen time",
+        "Net time",
+        "Spare time"
+      ],
+      "a": "Screen time",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "It is good to ............... your skills.",
+      "options": [
+        "damage",
+        "hurt",
+        "throw",
+        "develop"
+      ],
+      "a": "develop",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "He made a good ............... to study before the test.",
+      "options": [
+        "consequence",
+        "goal",
+        "decision",
+        "experience"
+      ],
+      "a": "decision",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means achieving what you wanted to do.",
+      "options": [
+        "Successful",
+        "Helpful",
+        "Kind",
+        "Fast"
+      ],
+      "a": "Successful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The soldier defended the ............... bravely and didn’t give up during the attack.",
+      "options": [
+        "courage",
+        "camp",
+        "bravery",
+        "care"
+      ],
+      "a": "camp",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of “consequence” is ............... .",
+      "options": [
+        "result",
+        "cause",
+        "care",
+        "decision"
+      ],
+      "a": "result",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Something ............... means using computer technology or electronic devices.",
+      "options": [
+        "digital",
+        "normal",
+        "original",
+        "usual"
+      ],
+      "a": "digital",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Teachers should teach students to be young ............... who can change the world by making good choices.",
+      "options": [
+        "leaders",
+        "players",
+        "children",
+        "mechanics"
+      ],
+      "a": "leaders",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means trying hard to do something.",
+      "options": [
+        "Effort",
+        "Talent",
+        "Develop",
+        "Opportunity"
+      ],
+      "a": "Effort",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My uncle is my role model. He ............... me to respect others and help my community.",
+      "options": [
+        "does",
+        "takes",
+        "inspires",
+        "discourages"
+      ],
+      "a": "inspires",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... is to make something better.",
+      "options": [
+        "eat",
+        "watch",
+        "improve",
+        "breathe"
+      ],
+      "a": "improve",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... are online platforms where people connect and share content.",
+      "options": [
+        "Keyboards",
+        "Printers",
+        "Social media",
+        "Ebooks"
+      ],
+      "a": "Social media",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Samira Moussa was a/an ............... of hope for many Egyptian girls.",
+      "options": [
+        "age",
+        "temple",
+        "symbol",
+        "ruler"
+      ],
+      "a": "symbol",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I try to stay ............... even when things are difficult.",
+      "options": [
+        "negative",
+        "sad",
+        "positive",
+        "asleep"
+      ],
+      "a": "positive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is a person who does great things for others.",
+      "options": [
+        "school",
+        "selfish",
+        "spirit",
+        "hero"
+      ],
+      "a": "hero",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Your ............... is something you want to achieve.",
+      "options": [
+        "tool",
+        "goal",
+        "gift",
+        "wall"
+      ],
+      "a": "goal",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” means doing something often at the same times.",
+      "options": [
+        "Successfully",
+        "Regularly",
+        "Poorly",
+        "Rarely"
+      ],
+      "a": "Regularly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a natural skill or ability.",
+      "options": [
+        "courage",
+        "talent",
+        "cousin",
+        "teacher"
+      ],
+      "a": "talent",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Amazing” and “...............” have the same meaning.",
+      "options": [
+        "local",
+        "digital",
+        "fantastic",
+        "dark"
+      ],
+      "a": "fantastic",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My ............... is to become a graphic designer.",
+      "options": [
+        "path",
+        "dream",
+        "workshop",
+        "opportunity"
+      ],
+      "a": "dream",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... is to motivate or encourage.",
+      "options": [
+        "inspire",
+        "stay",
+        "touch",
+        "watch"
+      ],
+      "a": "inspire",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Regular exercise has many health ............... .",
+      "options": [
+        "benefits",
+        "negatives",
+        "disadvantages",
+        "problems"
+      ],
+      "a": "benefits",
+      "tag": "Vocabulary"
+    }
+  ],
+  "3": [
+    {
+      "q": "Before you buy a new phone, you should ............... all the different models.",
+      "options": [
+        "evaluate",
+        "behave",
+        "encourage",
+        "respect"
+      ],
+      "a": "evaluate",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... learners learn best by seeing information.",
+      "options": [
+        "Colorful",
+        "Kinesthetic",
+        "Auditory",
+        "Visual"
+      ],
+      "a": "Visual",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I enjoy ............... and using technology.",
+      "options": [
+        "draw",
+        "draws",
+        "drew",
+        "drawing"
+      ],
+      "a": "drawing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We use the phrase “All in all” ............... of our text.",
+      "options": [
+        "in the middle",
+        "in the conclusion",
+        "at the beginning",
+        "in the introduction"
+      ],
+      "a": "in the conclusion",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "What ............... devices do you use when you go online?",
+      "options": [
+        "handmade",
+        "plastic",
+        "digital",
+        "wooden"
+      ],
+      "a": "digital",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means friendly and caring.",
+      "options": [
+        "Kind",
+        "Thin",
+        "Sad",
+        "Bad"
+      ],
+      "a": "Kind",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... learners like to read books, look at pictures, and use colorful notes.",
+      "options": [
+        "Visual",
+        "Auditory",
+        "Colorful",
+        "Kinesthetic"
+      ],
+      "a": "Visual",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Egypt has ............... the first hybrid bus in Aswan.",
+      "options": [
+        "closed",
+        "launched",
+        "damaged",
+        "painted"
+      ],
+      "a": "launched",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is a choice you can make.",
+      "options": [
+        "permission",
+        "decision",
+        "deduction",
+        "courage"
+      ],
+      "a": "decision",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means not giving up easily.",
+      "options": [
+        "Fat",
+        "Slow",
+        "Fast",
+        "Determined"
+      ],
+      "a": "Determined",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I have a special ............... for drawing.",
+      "options": [
+        "talent",
+        "play",
+        "dreams",
+        "needs"
+      ],
+      "a": "talent",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The words “interested” and “bored” are ............... .",
+      "options": [
+        "synonyms",
+        "antonyms",
+        "prefixes",
+        "suffixes"
+      ],
+      "a": "antonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... learners often make maps and charts to organize information.",
+      "options": [
+        "Kinesthetic",
+        "Visual",
+        "Auditory",
+        "Colorful"
+      ],
+      "a": "Visual",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means success in reaching a goal.",
+      "options": [
+        "Poverty",
+        "Treatment",
+        "Courage",
+        "Achievement"
+      ],
+      "a": "Achievement",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I always use the “...............” so the screen doesn't hurt my eyes.",
+      "options": [
+        "night moon",
+        "night mode",
+        "night calm",
+        "night owl"
+      ],
+      "a": "night mode",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means to act with care and think of others.",
+      "options": [
+        "Terrible",
+        "Responsible",
+        "Bad",
+        "Sad"
+      ],
+      "a": "Responsible",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... gives his time and effort to help others for free.",
+      "options": [
+        "gardener",
+        "volunteer",
+        "plumber",
+        "doctor"
+      ],
+      "a": "volunteer",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... learners learn best by hearing information.",
+      "options": [
+        "Colorful",
+        "Auditory",
+        "Visual",
+        "Kinesthetic"
+      ],
+      "a": "Auditory",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To form the adjective from the verb “disappoint”, we add the suffix “...............”.",
+      "options": [
+        "-er",
+        "-ed",
+        "-ly",
+        "-ment"
+      ],
+      "a": "-ed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... is to feel admiration for someone.",
+      "options": [
+        "respect",
+        "spell",
+        "write",
+        "read"
+      ],
+      "a": "respect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” and “real” have the same meaning.",
+      "options": [
+        "Lazy",
+        "Bored",
+        "True",
+        "Helpful"
+      ],
+      "a": "True",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means not caring about your actions.",
+      "options": [
+        "Responsible",
+        "Positive",
+        "Polite",
+        "Careless"
+      ],
+      "a": "Careless",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My favorite ............... has lots of useful information for students.",
+      "options": [
+        "website",
+        "car",
+        "park",
+        "pavement"
+      ],
+      "a": "website",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We add the prefix ............... to get the opposite of the word “fair”.",
+      "options": [
+        "in-",
+        "dis-",
+        "mis-",
+        "un-"
+      ],
+      "a": "un-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means a good or helpful result.",
+      "options": [
+        "Awful",
+        "Terrible",
+        "Positive",
+        "Negative"
+      ],
+      "a": "Positive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... learners like to listen to music while studying.",
+      "options": [
+        "Kinesthetic",
+        "Visual",
+        "Auditory",
+        "Colorful"
+      ],
+      "a": "Auditory",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “-er” changes the verb “design” into a/an “...............”.",
+      "options": [
+        "adjective",
+        "noun",
+        "adverb",
+        "verb"
+      ],
+      "a": "noun",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is someone you admire and try to be like.",
+      "options": [
+        "bank",
+        "school",
+        "role model",
+        "university"
+      ],
+      "a": "role model",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We use ............... devices like tablets and smartboards at school.",
+      "options": [
+        "digital",
+        "heavy",
+        "old",
+        "ancient"
+      ],
+      "a": "digital",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My brother has the ............... to study abroad one day.",
+      "options": [
+        "patient",
+        "passion",
+        "passionate",
+        "pretend"
+      ],
+      "a": "passion",
+      "tag": "Vocabulary"
+    }
+  ],
+  "4": [
+    {
+      "q": "To ............... is to think carefully before deciding.",
+      "options": [
+        "meet",
+        "evaluate",
+        "stay",
+        "store"
+      ],
+      "a": "evaluate",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I usually use my tablet to ............... for news every morning.",
+      "options": [
+        "find",
+        "get",
+        "see",
+        "search"
+      ],
+      "a": "search",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We are going to have a new project so we need a skillful ............... .",
+      "options": [
+        "design",
+        "designs",
+        "designer",
+        "designing"
+      ],
+      "a": "designer",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... learners often repeat information out loud to remember it.",
+      "options": [
+        "Colorful",
+        "Kinesthetic",
+        "Visual",
+        "Auditory"
+      ],
+      "a": "Auditory",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Who is your ............... model in life?",
+      "options": [
+        "roll",
+        "rule",
+        "rail",
+        "role"
+      ],
+      "a": "role",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Our oceans are in danger, and we must act now to protect them. “In danger” means ............... .",
+      "options": [
+        "safe",
+        "very good",
+        "not safe",
+        "clean"
+      ],
+      "a": "not safe",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... means to be useful to someone.",
+      "options": [
+        "benefit",
+        "star",
+        "moon",
+        "sky"
+      ],
+      "a": "benefit",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... learners learn best by moving and touching.",
+      "options": [
+        "Auditory",
+        "Visual",
+        "Kinesthetic",
+        "Colorful"
+      ],
+      "a": "Kinesthetic",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Your dream ............... will become a reality if you start planning now.",
+      "options": [
+        "profession",
+        "professional",
+        "professionals",
+        "profile"
+      ],
+      "a": "profession",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Patients feel better after taking the ............... regularly.",
+      "options": [
+        "knowledge",
+        "accidents",
+        "treatment",
+        "researches"
+      ],
+      "a": "treatment",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Too much ............... can hurt your eyes and make you tired.",
+      "options": [
+        "bedtime",
+        "spare time",
+        "free time",
+        "screen time"
+      ],
+      "a": "screen time",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My mother is my ............... because she works hard and always encourages her students.",
+      "options": [
+        "role model",
+        "achievement",
+        "thinker",
+        "medal"
+      ],
+      "a": "role model",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... means something you want to achieve.",
+      "options": [
+        "opinion",
+        "problem",
+        "goal",
+        "situation"
+      ],
+      "a": "goal",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My teacher said I have a real talent, and that gave me more ............... .",
+      "options": [
+        "patience",
+        "confidence",
+        "bravery",
+        "kindness"
+      ],
+      "a": "confidence",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We must ............... our oceans.",
+      "options": [
+        "waste",
+        "destroy",
+        "damage",
+        "protect"
+      ],
+      "a": "protect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Some students spend many hours on ............... like Facebook instead of studying.",
+      "options": [
+        "online games",
+        "school",
+        "social media",
+        "TV news"
+      ],
+      "a": "social media",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... learners like to do experiments and build models.",
+      "options": [
+        "Colorful",
+        "Kinesthetic",
+        "Visual",
+        "Auditory"
+      ],
+      "a": "Kinesthetic",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means bad or harmful.",
+      "options": [
+        "Positive",
+        "Negative",
+        "Tall",
+        "Fast"
+      ],
+      "a": "Negative",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... learners often use their hands to help them think.",
+      "options": [
+        "Auditory",
+        "Visual",
+        "Kinesthetic",
+        "Colorful"
+      ],
+      "a": "Kinesthetic",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. El-Baz helped the Apollo ............... select safe landing sites on the moon.",
+      "options": [
+        "astronauts",
+        "astronomers",
+        "pilots",
+        "drivers"
+      ],
+      "a": "astronauts",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We all ............... Malak for working hard and never giving up on her goals.",
+      "options": [
+        "admire",
+        "determine",
+        "agree",
+        "appear"
+      ],
+      "a": "admire",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. El-Baz studied ............... at Ain Shams University in Egypt.",
+      "options": [
+        "medicine",
+        "physics",
+        "geology",
+        "engineering"
+      ],
+      "a": "geology",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should use your phone ............... so you don't waste your time.",
+      "options": [
+        "wisely",
+        "loudly",
+        "widely",
+        "badly"
+      ],
+      "a": "wisely",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is the result or effect of an action.",
+      "options": [
+        "consequence",
+        "stomach",
+        "ear",
+        "eye"
+      ],
+      "a": "consequence",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Understanding your learning ............... helps you study better.",
+      "options": [
+        "style",
+        "smile",
+        "stop",
+        "drop"
+      ],
+      "a": "style",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Winning the gold medal was a big ............... for our team.",
+      "options": [
+        "example",
+        "achievement",
+        "heart",
+        "community"
+      ],
+      "a": "achievement",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Close” and “...............” have the same meaning.",
+      "options": [
+        "smart",
+        "near",
+        "careless",
+        "useful"
+      ],
+      "a": "near",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To achieve our goals, we need time, ............... , and support from others.",
+      "options": [
+        "effect",
+        "stress",
+        "engines",
+        "effort"
+      ],
+      "a": "effort",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... uses electricity and fuel to help protect the environment.",
+      "options": [
+        "sports car",
+        "train",
+        "hybrid bus",
+        "bicycle"
+      ],
+      "a": "hybrid bus",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should ............... every skill we need to succeed.",
+      "options": [
+        "raise",
+        "develop",
+        "reduce",
+        "neglect"
+      ],
+      "a": "develop",
+      "tag": "Vocabulary"
+    }
+  ],
+  "5": [
+    {
+      "q": "You shouldn't disappoint your children. You should encourage and ............... them.",
+      "options": [
+        "hurt",
+        "kill",
+        "inspire",
+        "discover"
+      ],
+      "a": "inspire",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of the word “reduce” is “...............”.",
+      "options": [
+        "increase",
+        "rise",
+        "decrease",
+        "meet"
+      ],
+      "a": "decrease",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I learn best when my study space is ............... .",
+      "options": [
+        "physical",
+        "messy",
+        "organized",
+        "boring"
+      ],
+      "a": "organized",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We must ............... now to protect oceans.",
+      "options": [
+        "drop",
+        "drink",
+        "act",
+        "eat"
+      ],
+      "a": "act",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To give the opposite of the word \"comfortable\", we add the prefix “...............”.",
+      "options": [
+        "im-",
+        "un-",
+        "dis-",
+        "mis-"
+      ],
+      "a": "un-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Brave” and “...............” have the same meaning.",
+      "options": [
+        "kind",
+        "courageous",
+        "known",
+        "cowardly"
+      ],
+      "a": "courageous",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I respect my father as he never gives ............... , even when things are very hard.",
+      "options": [
+        "out",
+        "at",
+        "up",
+        "on"
+      ],
+      "a": "up",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "His ............... is to study medicine when he leaves school.",
+      "options": [
+        "intention",
+        "extension",
+        "competition",
+        "participation"
+      ],
+      "a": "intention",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “...............” gives the adjective from the noun \"care\".",
+      "options": [
+        "-less",
+        "-ness",
+        "-able",
+        "-ist"
+      ],
+      "a": "-less",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We mustn’t throw ............... into the sea.",
+      "options": [
+        "rubbish",
+        "water",
+        "fish",
+        "whale"
+      ],
+      "a": "rubbish",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I learn best when I ............... activities with my hands.",
+      "options": [
+        "do",
+        "make",
+        "have",
+        "forget"
+      ],
+      "a": "do",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We add the suffix “...............” to form the adjective from the word “digit”.",
+      "options": [
+        "-ment",
+        "-ance",
+        "-al",
+        "-ion"
+      ],
+      "a": "-al",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “...............” forms the noun of the verb “treat”.",
+      "options": [
+        "-ous",
+        "-ment",
+        "-tion",
+        "-ness"
+      ],
+      "a": "-ment",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My teacher said that I have a real ............... , and that gave me more confidence.",
+      "options": [
+        "talent",
+        "place",
+        "step",
+        "hero"
+      ],
+      "a": "talent",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should think about the ............... and negative sides of your choices.",
+      "options": [
+        "careless",
+        "responsible",
+        "positive",
+        "difficult"
+      ],
+      "a": "positive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When I study, I need to take short ............... to move my body.",
+      "options": [
+        "distractions",
+        "breaks",
+        "expressions",
+        "methods"
+      ],
+      "a": "breaks",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We add the suffix “...............” to form the adjective from the word “help”.",
+      "options": [
+        "-ness",
+        "-ful",
+        "-ing",
+        "-ed"
+      ],
+      "a": "-ful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should think well before taking a ............... .",
+      "options": [
+        "decision",
+        "success",
+        "party",
+        "birthday"
+      ],
+      "a": "decision",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. El-Baz helped the astronauts ............... safe landing sites on the moon.",
+      "options": [
+        "leave",
+        "select",
+        "neglect",
+        "destroy"
+      ],
+      "a": "select",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My father is the most ............... person in my life.",
+      "options": [
+        "inspire",
+        "inspires",
+        "inspiring",
+        "inspired"
+      ],
+      "a": "inspiring",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If you want to succeed, you need to ............... your next steps carefully.",
+      "options": [
+        "plant",
+        "walk",
+        "plan",
+        "leave"
+      ],
+      "a": "plan",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Throwing rubbish into the sea has a terrible ............... on sea life.",
+      "options": [
+        "family",
+        "impact",
+        "team",
+        "friend"
+      ],
+      "a": "impact",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... is one of the qualities a scientist needs to help their community.",
+      "options": [
+        "Determination",
+        "Determine",
+        "Determines",
+        "Determined"
+      ],
+      "a": "Determination",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of the word “educate” is “...............”.",
+      "options": [
+        "increase",
+        "protect",
+        "decrease",
+        "teach"
+      ],
+      "a": "teach",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should ............... your time to succeed.",
+      "options": [
+        "dry",
+        "organize",
+        "develop",
+        "waste"
+      ],
+      "a": "organize",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Hassan isn't messy. He is very clean and “...............”.",
+      "options": [
+        "general",
+        "noisy",
+        "neat",
+        "plain"
+      ],
+      "a": "neat",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My father encouraged me to be ............... .",
+      "options": [
+        "negative",
+        "uncomfortable",
+        "responsible",
+        "careless"
+      ],
+      "a": "responsible",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If you visit our website, you are going to discover a whole world of ............... with us.",
+      "options": [
+        "hardships",
+        "struggles",
+        "opportunities",
+        "problems"
+      ],
+      "a": "opportunities",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Negative means bad or ............... .",
+      "options": [
+        "comfortable",
+        "harmful",
+        "positive",
+        "hopeful"
+      ],
+      "a": "harmful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Eating while looking at something on my ............... is a bad habit.",
+      "options": [
+        "oven",
+        "table",
+        "screen",
+        "school"
+      ],
+      "a": "screen",
+      "tag": "Vocabulary"
+    }
+  ],
+  "6": [
+    {
+      "q": "Dr. Samira Moussa showed a great love for science ............... an early age.",
+      "options": [
+        "for",
+        "from",
+        "on",
+        "of"
+      ],
+      "a": "from",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should develop our ............... to get a good job.",
+      "options": [
+        "skins",
+        "skills",
+        "scales",
+        "scenes"
+      ],
+      "a": "skills",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Oceans ............... people from other cultures.",
+      "options": [
+        "connect",
+        "disconnect",
+        "distract",
+        "destroy"
+      ],
+      "a": "connect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is the opposite of “noisy”.",
+      "options": [
+        "Lazy",
+        "Happy",
+        "Colorful",
+        "Quiet"
+      ],
+      "a": "Quiet",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Samira’s achievement in science made her a symbol of ............... for many Egyptian girls.",
+      "options": [
+        "happiness",
+        "hope",
+        "sadness",
+        "failure"
+      ],
+      "a": "hope",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "In the evening, I sometimes play online ............... with my friend.",
+      "options": [
+        "tablets",
+        "games",
+        "boards",
+        "books"
+      ],
+      "a": "games",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Something you want to achieve is your ............... .",
+      "options": [
+        "tool",
+        "goal",
+        "gift",
+        "wall"
+      ],
+      "a": "goal",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "All our choices have ............... .",
+      "options": [
+        "benefits",
+        "consequences",
+        "mistakes",
+        "problems"
+      ],
+      "a": "consequences",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... , my grandfather died in a car accident last year.",
+      "options": [
+        "Sad",
+        "Sadness",
+        "Sadly",
+        "Sadder"
+      ],
+      "a": "Sadly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “...............” changes the verb “distract” into a noun.",
+      "options": [
+        "-ment",
+        "-ion",
+        "-able",
+        "-er"
+      ],
+      "a": "-ion",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... bad choices means we don’t think carefully.",
+      "options": [
+        "Doing",
+        "Making",
+        "Behaving",
+        "Finishing"
+      ],
+      "a": "Making",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Last week, I had the ............... to visit the museum.",
+      "options": [
+        "books",
+        "career",
+        "path",
+        "opportunity"
+      ],
+      "a": "opportunity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My sister has a great ............... for drawing beautiful pictures.",
+      "options": [
+        "challenge",
+        "talent",
+        "problem",
+        "promise"
+      ],
+      "a": "talent",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Our teachers show us amazing videos about planets and animals using the ............... in our class.",
+      "options": [
+        "ebook",
+        "book",
+        "smartboard",
+        "website"
+      ],
+      "a": "smartboard",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I respect my mother as she never gives ............... in any situation.",
+      "options": [
+        "up",
+        "of",
+        "out",
+        "on"
+      ],
+      "a": "up",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should ............... the consequences before we decide.",
+      "options": [
+        "take",
+        "think",
+        "evaluate",
+        "want"
+      ],
+      "a": "evaluate",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My parents want me to ............... my screen time because it affects my sleep.",
+      "options": [
+        "increase",
+        "higher",
+        "reduce",
+        "repeat"
+      ],
+      "a": "reduce",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "She has a great ............... for music; she can play the piano beautifully.",
+      "options": [
+        "talent",
+        "plan",
+        "goal",
+        "path"
+      ],
+      "a": "talent",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can ............... in beach clean-ups to help save the oceans.",
+      "options": [
+        "avoid",
+        "ignore",
+        "refuse",
+        "participate"
+      ],
+      "a": "participate",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can form the adjective from the verb “enjoy” by adding the suffix “...............”.",
+      "options": [
+        "-able",
+        "-er",
+        "-tion",
+        "-est"
+      ],
+      "a": "-able",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "What are the ............... of eating healthy food?",
+      "options": [
+        "benefits",
+        "mistakes",
+        "problems",
+        "dangers"
+      ],
+      "a": "benefits",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Visual learners often make maps and charts to ............... information.",
+      "options": [
+        "choose",
+        "organize",
+        "know",
+        "take"
+      ],
+      "a": "organize",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Digital devices are great, but I think we need to ............... them with outdoor activities.",
+      "options": [
+        "play",
+        "balance",
+        "spend",
+        "decrease"
+      ],
+      "a": "balance",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The words “inspire” and “encourage” are ............... .",
+      "options": [
+        "synonyms",
+        "adverbs",
+        "antonyms",
+        "adjectives"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "His ............... is to become a famous doctor.",
+      "options": [
+        "designer",
+        "competition",
+        "ambition",
+        "rule"
+      ],
+      "a": "ambition",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Omar wishes to find a profession that ............... his talent.",
+      "options": [
+        "speaks",
+        "watches",
+        "sees",
+        "matches"
+      ],
+      "a": "matches",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Auditory learners like to listen to music, discuss topics, and hear ............... .",
+      "options": [
+        "experiments",
+        "sites",
+        "explanations",
+        "models"
+      ],
+      "a": "explanations",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Don’t be ............... when you cross the street.",
+      "options": [
+        "careful",
+        "smart",
+        "fair",
+        "careless"
+      ],
+      "a": "careless",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The hybrid bus ............... on both electricity and diesel.",
+      "options": [
+        "plays",
+        "runs",
+        "walks",
+        "does"
+      ],
+      "a": "runs",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should ............... waste at home and at school.",
+      "options": [
+        "increase",
+        "reduce",
+        "sleep",
+        "stay"
+      ],
+      "a": "reduce",
+      "tag": "Vocabulary"
+    }
+  ],
+  "7": [
+    {
+      "q": "I respect my father as he never gives ............... even when things are hard.",
+      "options": [
+        "up",
+        "on",
+        "out",
+        "at"
+      ],
+      "a": "up",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Ahmed El-Mansy worked for the Egyptian army. This means he was a ............... .",
+      "options": [
+        "teacher",
+        "soldier",
+        "dentist",
+        "pilot"
+      ],
+      "a": "soldier",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Omar wants to study ............... at university. He wants to be a doctor.",
+      "options": [
+        "medicine",
+        "art",
+        "engineering",
+        "education"
+      ],
+      "a": "medicine",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The hybrid bus helps ............... pollution and protect the environment.",
+      "options": [
+        "low",
+        "reduce",
+        "increase",
+        "worsen"
+      ],
+      "a": "reduce",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My father explained the results of my bad actions. The synonym of “results” is ............... .",
+      "options": [
+        "causes",
+        "sources",
+        "consequences",
+        "contributions"
+      ],
+      "a": "consequences",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When you know how you learn best, you can choose the right ............... for yourself.",
+      "options": [
+        "map",
+        "chart",
+        "method",
+        "note"
+      ],
+      "a": "method",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Working hard helps Omar ............... his goals.",
+      "options": [
+        "forget",
+        "read",
+        "learn",
+        "achieve"
+      ],
+      "a": "achieve",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Digital devices have a positive impact on us. The antonym of positive is ............... .",
+      "options": [
+        "fair",
+        "good",
+        "useful",
+        "negative"
+      ],
+      "a": "negative",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Winning the first prize was a big ............... for our team.",
+      "options": [
+        "community",
+        "example",
+        "achievement",
+        "treatment"
+      ],
+      "a": "achievement",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can protect the oceans for future ............... .",
+      "options": [
+        "generations",
+        "schools",
+        "banks",
+        "hotels"
+      ],
+      "a": "generations",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Can you remind me of the deadline of the interview? The word “remind” here is a/an ............... .",
+      "options": [
+        "verb",
+        "adverb",
+        "adjective",
+        "noun"
+      ],
+      "a": "verb",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... is to reach something you worked for.",
+      "options": [
+        "read",
+        "achieve",
+        "meet",
+        "stay"
+      ],
+      "a": "achieve",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "People who learn by doing activities prefer ............... learning.",
+      "options": [
+        "kinesthetic",
+        "distant",
+        "visual",
+        "auditory"
+      ],
+      "a": "kinesthetic",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We form the noun from the adjective “kind” by adding the suffix “...............”.",
+      "options": [
+        "-ful",
+        "-ment",
+        "-ness",
+        "-ion"
+      ],
+      "a": "-ness",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means a strong hope for something.",
+      "options": [
+        "Test",
+        "Exercise",
+        "Art",
+        "Wish"
+      ],
+      "a": "Wish",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Responsible is the antonym of ............... .",
+      "options": [
+        "careful",
+        "wise",
+        "careless",
+        "important"
+      ],
+      "a": "careless",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Our teacher showed us amazing videos about animals. The word “amazing” here is a/an ............... .",
+      "options": [
+        "verb",
+        "noun",
+        "adjective",
+        "adverb"
+      ],
+      "a": "adjective",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should ............... your time before exams.",
+      "options": [
+        "develop",
+        "waste",
+        "organize",
+        "think"
+      ],
+      "a": "organize",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should think well before ............... a decision.",
+      "options": [
+        "taking",
+        "meeting",
+        "selling",
+        "baking"
+      ],
+      "a": "taking",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We mustn’t use plastic bottles. Instead, we can use ............... items to help protect the oceans.",
+      "options": [
+        "awful",
+        "reusable",
+        "terrible",
+        "bad"
+      ],
+      "a": "reusable",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a natural ability you have.",
+      "options": [
+        "success",
+        "dream",
+        "wish",
+        "talent"
+      ],
+      "a": "talent",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Samira Moussa was a great scientist who made a big ............... in physics.",
+      "options": [
+        "achievement",
+        "website",
+        "problem",
+        "community"
+      ],
+      "a": "achievement",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of the word “consequences” is ............... .",
+      "options": [
+        "requests",
+        "choices",
+        "causes",
+        "results"
+      ],
+      "a": "results",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a place for higher study.",
+      "options": [
+        "store",
+        "university",
+        "mall",
+        "kindergarten"
+      ],
+      "a": "university",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "What technology do you use every day? The word “technology” here is a/an ............... .",
+      "options": [
+        "verb",
+        "adverb",
+        "adjective",
+        "noun"
+      ],
+      "a": "noun",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When you get enough sleep, you stay ............... .",
+      "options": [
+        "distracted",
+        "focused",
+        "lazy",
+        "careless"
+      ],
+      "a": "focused",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of the word “brave” is ............... .",
+      "options": [
+        "careful",
+        "courageous",
+        "messy",
+        "noisy"
+      ],
+      "a": "courageous",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... story makes you laugh.",
+      "options": [
+        "sad",
+        "short",
+        "funny",
+        "terrible"
+      ],
+      "a": "funny",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Learning at school or university is called ............... .",
+      "options": [
+        "success",
+        "university",
+        "education",
+        "vacation"
+      ],
+      "a": "education",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I often read my ............... on my tablet.",
+      "options": [
+        "books",
+        "photos",
+        "images",
+        "ebooks"
+      ],
+      "a": "ebooks",
+      "tag": "Vocabulary"
+    }
+  ],
+  "8": [
+    {
+      "q": "My father is the person who helps me all the time. he is my ............... model.",
+      "options": [
+        "Rule",
+        "Roll",
+        "Role",
+        "Real"
+      ],
+      "a": "Role",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I want to study hard so that I can ............... my dream.",
+      "options": [
+        "lose",
+        "career",
+        "reach",
+        "fail"
+      ],
+      "a": "reach",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A good citizen always thinks about their ............... before making a decision.",
+      "options": [
+        "gift",
+        "mistake",
+        "consequence",
+        "talent"
+      ],
+      "a": "consequence",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Mind maps are visual tools used to ............... information.",
+      "options": [
+        "forget",
+        "organize",
+        "lose",
+        "hide"
+      ],
+      "a": "organize",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is the synonym of the word “decision”.",
+      "options": [
+        "Risk",
+        "Cause",
+        "Choice",
+        "Question"
+      ],
+      "a": "Choice",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Gamal Hemdan got his PhD from a ............... in England.",
+      "options": [
+        "university",
+        "school",
+        "hotel",
+        "bank"
+      ],
+      "a": "university",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You need to train regularly to get the ............... of teamwork and communication.",
+      "options": [
+        "matches",
+        "skills",
+        "game",
+        "career"
+      ],
+      "a": "skills",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I want to ............... my digital day with you.",
+      "options": [
+        "draw",
+        "share",
+        "listen",
+        "watch"
+      ],
+      "a": "share",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... your score, you should study hard.",
+      "options": [
+        "distract",
+        "sleep",
+        "improve",
+        "move"
+      ],
+      "a": "improve",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "What is a synonym of consequence?",
+      "options": [
+        "Cause",
+        "Result",
+        "Rule",
+        "Source"
+      ],
+      "a": "Result",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My future ............... is to become a doctor one day.",
+      "options": [
+        "skills",
+        "dream",
+        "reach",
+        "matches"
+      ],
+      "a": "dream",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "He chose painting because it ............... his talent.",
+      "options": [
+        "catches",
+        "matches",
+        "thinks",
+        "loses"
+      ],
+      "a": "matches",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Hemdan won many ............... , including the State Appreciation Award in 1986.",
+      "options": [
+        "awards",
+        "titles",
+        "books",
+        "rewards"
+      ],
+      "a": "awards",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Good study habits are important for ............... .",
+      "options": [
+        "success",
+        "sadness",
+        "farming",
+        "playing"
+      ],
+      "a": "success",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “useful” is “...............”.",
+      "options": [
+        "useless",
+        "helpful",
+        "correct",
+        "quiet"
+      ],
+      "a": "useless",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "What is a synonym of decision?",
+      "options": [
+        "Choice",
+        "Question",
+        "Risk",
+        "Cause"
+      ],
+      "a": "Choice",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Nowadays, students should ............... a big impact on their community.",
+      "options": [
+        "do",
+        "create",
+        "make",
+        "reach"
+      ],
+      "a": "make",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Too much screen time might ............... your eyes.",
+      "options": [
+        "explore",
+        "receive",
+        "affect",
+        "save"
+      ],
+      "a": "affect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "After school, I will go to ............... .",
+      "options": [
+        "university",
+        "tree",
+        "watch",
+        "dress"
+      ],
+      "a": "university",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Oceans show the beauty of ............... around the world.",
+      "options": [
+        "disability",
+        "disconnection",
+        "diversity",
+        "disagreement"
+      ],
+      "a": "diversity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Hemdan was not only a scientist, but also a deep ............... .",
+      "options": [
+        "player",
+        "trader",
+        "thinker",
+        "sinker"
+      ],
+      "a": "thinker",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “neat” is the opposite of ............... .",
+      "options": [
+        "organized",
+        "messy",
+        "arranged",
+        "tidy"
+      ],
+      "a": "messy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Doctors look ............... patients.",
+      "options": [
+        "at",
+        "of",
+        "after",
+        "in"
+      ],
+      "a": "after",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The children promised to use the ............... they learned in their life.",
+      "options": [
+        "money",
+        "pounds",
+        "values",
+        "cats"
+      ],
+      "a": "values",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Mr. Nader is a wise man. What is an antonym of wise?",
+      "options": [
+        "Foolish",
+        "Sensible",
+        "Lazy",
+        "Clever"
+      ],
+      "a": "Foolish",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Students should ............... their screen time.",
+      "options": [
+        "ignore",
+        "balance",
+        "extend",
+        "forget"
+      ],
+      "a": "balance",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "His project has a positive impact on us. What is an antonym of positive?",
+      "options": [
+        "Helpful",
+        "Negative",
+        "Fair",
+        "Careful"
+      ],
+      "a": "Negative",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I will work hard to ............... my goals.",
+      "options": [
+        "eat",
+        "jump",
+        "achieve",
+        "drop"
+      ],
+      "a": "achieve",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Learning a new language is always a ............... , but it's very useful.",
+      "options": [
+        "challenge",
+        "gift",
+        "promise",
+        "mistake"
+      ],
+      "a": "challenge",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Gamal Hemdan was a famous Egyptian ............... and writer.",
+      "options": [
+        "mechanic",
+        "geographer",
+        "dentist",
+        "farmer"
+      ],
+      "a": "geographer",
+      "tag": "Vocabulary"
+    }
+  ],
+  "9": [
+    {
+      "q": "How can Omar ............... his dream?",
+      "options": [
+        "arrive",
+        "reach",
+        "speak",
+        "listen"
+      ],
+      "a": "reach",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of the word “protect” is ............... .",
+      "options": [
+        "teach",
+        "connect",
+        "learn",
+        "harm"
+      ],
+      "a": "harm",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of “increase” is ............... .",
+      "options": [
+        "redo",
+        "repeat",
+        "reduce",
+        "reuse"
+      ],
+      "a": "reduce",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should be responsible for your decisions. What is an antonym of responsible?",
+      "options": [
+        "Careful",
+        "Smart",
+        "Careless",
+        "Important"
+      ],
+      "a": "Careless",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I prefer using ............... mode to protect my eyes in low light.",
+      "options": [
+        "morning",
+        "night",
+        "evening",
+        "mid-night"
+      ],
+      "a": "night",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “visual” means someone who learns best by ............... .",
+      "options": [
+        "watching",
+        "running",
+        "listening",
+        "reading aloud"
+      ],
+      "a": "watching",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Social media is a great ............... to bring people together.",
+      "options": [
+        "machine",
+        "tool",
+        "road",
+        "street"
+      ],
+      "a": "tool",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I need training in hospitals so that I can learn how to look after ............... .",
+      "options": [
+        "goals",
+        "patients",
+        "talents",
+        "medicine"
+      ],
+      "a": "patients",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Learning in groups has more ............... than learning alone.",
+      "options": [
+        "benefits",
+        "trees",
+        "dresses",
+        "skirts"
+      ],
+      "a": "benefits",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is someone who is good at sports.",
+      "options": [
+        "teacher",
+        "farmer",
+        "athlete",
+        "nurse"
+      ],
+      "a": "athlete",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Gamal Hemdan wrote about ............... land.",
+      "options": [
+        "Egypts’",
+        "Egypt’s",
+        "Egypts",
+        "Egypt"
+      ],
+      "a": "Egypt’s",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "She has a great cooking ............... . Her food is delicious.",
+      "options": [
+        "skill",
+        "problem",
+        "study",
+        "training"
+      ],
+      "a": "skill",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Digital ............... help students to achieve their daily tasks.",
+      "options": [
+        "hooks",
+        "devices",
+        "clicks",
+        "games"
+      ],
+      "a": "devices",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I wish ............... a profession that makes me happy.",
+      "options": [
+        "to find",
+        "find",
+        "finding",
+        "found"
+      ],
+      "a": "to find",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I took ............... in a race yesterday.",
+      "options": [
+        "park",
+        "part",
+        "art",
+        "heart"
+      ],
+      "a": "part",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Being a global citizen means ............... about others and helping the environment.",
+      "options": [
+        "eating",
+        "caring",
+        "sleeping",
+        "watching"
+      ],
+      "a": "caring",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When students work in large or small groups, they ............... opinions.",
+      "options": [
+        "share",
+        "clean",
+        "sweep",
+        "sleep"
+      ],
+      "a": "share",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Today we are talking to Adam about a wise decision he had to ............... .",
+      "options": [
+        "make",
+        "wake",
+        "do",
+        "drive"
+      ],
+      "a": "make",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I should work very hard to make my dreams ............... true.",
+      "options": [
+        "come",
+        "find",
+        "go",
+        "feel"
+      ],
+      "a": "come",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Hemdan ............... many awards.",
+      "options": [
+        "studied",
+        "won",
+        "read",
+        "ate"
+      ],
+      "a": "won",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Try to ............... the amount of plastic you use.",
+      "options": [
+        "respect",
+        "reduce",
+        "enjoy",
+        "prefer"
+      ],
+      "a": "reduce",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Tarek is a famous ............... . He is interested in geography.",
+      "options": [
+        "geologist",
+        "actor",
+        "geographer",
+        "dentist"
+      ],
+      "a": "geographer",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a person who teaches and trains an athlete.",
+      "options": [
+        "farmer",
+        "dentist",
+        "coach",
+        "doctor"
+      ],
+      "a": "coach",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Training will help you have the skills you need for success in your ............... .",
+      "options": [
+        "education",
+        "profession",
+        "learning",
+        "studying"
+      ],
+      "a": "profession",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Teamwork helps students ............... their skills and be confident.",
+      "options": [
+        "develop",
+        "hurt",
+        "damage",
+        "destroy"
+      ],
+      "a": "develop",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Teamwork helps students communicate ............... others.",
+      "options": [
+        "to",
+        "with",
+        "of",
+        "at"
+      ],
+      "a": "with",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I often use my ............... to search for news.",
+      "options": [
+        "fridge",
+        "oven",
+        "tablet",
+        "bed"
+      ],
+      "a": "tablet",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I asked my father ............... advice.",
+      "options": [
+        "at",
+        "for",
+        "of",
+        "in"
+      ],
+      "a": "for",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Hemdan believed Egypt’s location makes it ............... .",
+      "options": [
+        "locked",
+        "unknown",
+        "powerful",
+        "soft"
+      ],
+      "a": "powerful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Students and teachers picked ............... trash and planted flowers.",
+      "options": [
+        "at",
+        "up",
+        "of",
+        "in"
+      ],
+      "a": "up",
+      "tag": "Vocabulary"
+    }
+  ],
+  "10": [
+    {
+      "q": "Our dreams will ............... true when we exert more efforts.",
+      "options": [
+        "raise",
+        "come",
+        "leave",
+        "travel"
+      ],
+      "a": "come",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “useless” is the opposite of “...............”.",
+      "options": [
+        "useful",
+        "essential",
+        "necessary",
+        "use"
+      ],
+      "a": "useful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We must choose the profession that ............... our abilities and talents.",
+      "options": [
+        "leaves",
+        "gives",
+        "matches",
+        "contacts"
+      ],
+      "a": "matches",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is someone who visits another country for fun.",
+      "options": [
+        "student",
+        "tourist",
+        "teacher",
+        "worker"
+      ],
+      "a": "tourist",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can turn the word “injure” into a noun by adding the suffix ............... .",
+      "options": [
+        "-er",
+        "-y",
+        "-or",
+        "-ist"
+      ],
+      "a": "-y",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “reduce” is “...............”.",
+      "options": [
+        "open",
+        "increase",
+        "support",
+        "decrease"
+      ],
+      "a": "increase",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Teamwork teaches students ............... and leadership.",
+      "options": [
+        "stomach",
+        "heart",
+        "breath",
+        "cooperation"
+      ],
+      "a": "cooperation",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When the machine didn’t work perfectly, some members of the team felt ............... .",
+      "options": [
+        "happy",
+        "proud",
+        "discouraged",
+        "shy"
+      ],
+      "a": "discouraged",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Karim made a mistake, but no one ............... him. Instead, they helped him to fix it.",
+      "options": [
+        "blamed",
+        "solved",
+        "passed",
+        "hit"
+      ],
+      "a": "blamed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “afraid” is “...............”.",
+      "options": [
+        "weak",
+        "brave",
+        "scared",
+        "special"
+      ],
+      "a": "brave",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I want to keep ............... more to help the environment and people in need.",
+      "options": [
+        "do",
+        "did",
+        "does",
+        "doing"
+      ],
+      "a": "doing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of the word “young” is ............... .",
+      "options": [
+        "old",
+        "fast",
+        "fat",
+        "thin"
+      ],
+      "a": "old",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Teamwork helps students to be ............... thinkers.",
+      "options": [
+        "creative",
+        "sad",
+        "terrible",
+        "bad"
+      ],
+      "a": "creative",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The words “...............” and \"strong\" have the same meaning.",
+      "options": [
+        "sad",
+        "powerful",
+        "rich",
+        "lazy"
+      ],
+      "a": "powerful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To change the word “use” into an adjective, we add the suffix “...............”.",
+      "options": [
+        "-ive",
+        "-ful",
+        "-al",
+        "-ous"
+      ],
+      "a": "-ful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can turn the word “quick” into an adverb by adding the suffix ............... .",
+      "options": [
+        "-y",
+        "-er",
+        "-ly",
+        "-or"
+      ],
+      "a": "-ly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "E-books are easy to read. The letter \"e\" in e-books refers to ............... .",
+      "options": [
+        "electricity",
+        "electric",
+        "electronic",
+        "element"
+      ],
+      "a": "electronic",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Respect, ............... , courage and determination are the values we learned from the story.",
+      "options": [
+        "individual",
+        "teamwork",
+        "double work",
+        "pair work"
+      ],
+      "a": "teamwork",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Learning with others helps students to ............... new friends.",
+      "options": [
+        "make",
+        "awake",
+        "sleep",
+        "do"
+      ],
+      "a": "make",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We use the prefix ............... to get the opposite of the word “regular”.",
+      "options": [
+        "ir-",
+        "il-",
+        "dis-",
+        "un-"
+      ],
+      "a": "ir-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Let’s ............... a better world for the future.",
+      "options": [
+        "build",
+        "built",
+        "building",
+        "builds"
+      ],
+      "a": "build",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The children were proud ............... what they built - not just the machine, but the friendship they shared.",
+      "options": [
+        "in",
+        "at",
+        "of",
+        "for"
+      ],
+      "a": "of",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can turn the word “care” into an adjective by adding the suffix ............... .",
+      "options": [
+        "-er",
+        "-ful",
+        "-or",
+        "-ir"
+      ],
+      "a": "-ful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The noun from the verb “agree” is ............... .",
+      "options": [
+        "agreed",
+        "agreement",
+        "agree less",
+        "agrees"
+      ],
+      "a": "agreement",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I use the ............... to write my assignments.",
+      "options": [
+        "keyboard",
+        "printer",
+        "mouse",
+        "webcam"
+      ],
+      "a": "keyboard",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Doctors need training in hospitals so they can learn how to look ............... patients.",
+      "options": [
+        "up",
+        "after",
+        "for",
+        "into"
+      ],
+      "a": "after",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We ............... experiments in the science lab.",
+      "options": [
+        "drink",
+        "leave",
+        "make",
+        "do"
+      ],
+      "a": "do",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of the word “quickly” is ............... .",
+      "options": [
+        "slowly",
+        "fast",
+        "carefully",
+        "carelessly"
+      ],
+      "a": "fast",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My dream to be a doctor has finally come ............... .",
+      "options": [
+        "right",
+        "out",
+        "true",
+        "early"
+      ],
+      "a": "true",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I use the ............... to move around the screen and click on things.",
+      "options": [
+        "webcam",
+        "mouse",
+        "printer",
+        "keyboard"
+      ],
+      "a": "mouse",
+      "tag": "Vocabulary"
+    }
+  ],
+  "11": [
+    {
+      "q": "Respect means we listen and ............... for each other.",
+      "options": [
+        "sleep",
+        "take",
+        "care",
+        "say"
+      ],
+      "a": "care",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "His project has a positive ............... on us.",
+      "options": [
+        "athlete",
+        "impact",
+        "interview",
+        "pipe"
+      ],
+      "a": "impact",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The prefix “...............” can form the antonym of the word “responsible”.",
+      "options": [
+        "im-",
+        "ir-",
+        "dis-",
+        "un-"
+      ],
+      "a": "ir-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “apps” most likely means ............... .",
+      "options": [
+        "tools and devices",
+        "food and drinks",
+        "advertisements",
+        "computer programs"
+      ],
+      "a": "computer programs",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My dream ............... is to become a vet.",
+      "options": [
+        "car",
+        "job",
+        "pet",
+        "van"
+      ],
+      "a": "job",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When I watch videos or listen to music, I use my ............... or speakers.",
+      "options": [
+        "webcams",
+        "headphones",
+        "printers",
+        "keyboards"
+      ],
+      "a": "headphones",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Small action can ............... a big difference.",
+      "options": [
+        "jump",
+        "write",
+        "make",
+        "do"
+      ],
+      "a": "make",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Gamal Hemdan ............... the State Appreciation Award in 1986.",
+      "options": [
+        "won",
+        "lost",
+        "destroyed",
+        "forgot"
+      ],
+      "a": "won",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is a doctor who treats animals.",
+      "options": [
+        "teacher",
+        "vet",
+        "nurse",
+        "engineer"
+      ],
+      "a": "vet",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is a word with the same meaning.",
+      "options": [
+        "noun",
+        "synonym",
+        "adverb",
+        "antonym"
+      ],
+      "a": "synonym",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Determination means not giving up, even when things are ............... .",
+      "options": [
+        "easy",
+        "clear",
+        "simple",
+        "hard"
+      ],
+      "a": "hard",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I have a strong ............... to become a doctor.",
+      "options": [
+        "ambition",
+        "succeed",
+        "future",
+        "positive"
+      ],
+      "a": "ambition",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If I want to make a video call with my friends online, I use the ............... .",
+      "options": [
+        "webcam",
+        "mouse",
+        "printer",
+        "keyboard"
+      ],
+      "a": "webcam",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Let's ............... together.",
+      "options": [
+        "sing",
+        "sang",
+        "sings",
+        "singing"
+      ],
+      "a": "sing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is a word with an opposite meaning.",
+      "options": [
+        "noun",
+        "adjective",
+        "adverb",
+        "antonym"
+      ],
+      "a": "antonym",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "She has a special ............... for music.",
+      "options": [
+        "succeed",
+        "positive",
+        "talent",
+        "work"
+      ],
+      "a": "talent",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The children ............... every problem by working together.",
+      "options": [
+        "showed",
+        "had",
+        "made",
+        "solved"
+      ],
+      "a": "solved",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... citizen must show respect, take responsibility, and help others.",
+      "options": [
+        "global",
+        "giant",
+        "fast",
+        "slow"
+      ],
+      "a": "global",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Last year, Adam ............... a problem before a big race.",
+      "options": [
+        "took",
+        "faced",
+        "made",
+        "recovered"
+      ],
+      "a": "faced",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I always ............... my lessons before an exam.",
+      "options": [
+        "try",
+        "review",
+        "find",
+        "avoid"
+      ],
+      "a": "review",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Sometimes, I have to record a presentation for class, so I use the ............... .",
+      "options": [
+        "webcam",
+        "mouse",
+        "microphone",
+        "printer"
+      ],
+      "a": "microphone",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "It’s important to make a good ............... for your future.",
+      "options": [
+        "succeed",
+        "positive",
+        "plan",
+        "negative"
+      ],
+      "a": "plan",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We ............... posters to teach people about recycling.",
+      "options": [
+        "slept",
+        "ate",
+        "made",
+        "shouted"
+      ],
+      "a": "made",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should always show ............... - doing the right thing even when no one was watching.",
+      "options": [
+        "change",
+        "cunning",
+        "curiosity",
+        "honesty"
+      ],
+      "a": "honesty",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You will ............... if you work hard and stay focused.",
+      "options": [
+        "fail",
+        "positive",
+        "succeed",
+        "eat"
+      ],
+      "a": "succeed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Teachers have a strong ............... skill to organize work in classrooms.",
+      "options": [
+        "science",
+        "digital",
+        "art",
+        "leadership"
+      ],
+      "a": "leadership",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "At school, my teacher uses a ............... to show us pictures, videos, and notes.",
+      "options": [
+        "webcam",
+        "smartboard",
+        "microphone",
+        "printer"
+      ],
+      "a": "smartboard",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Climbing the mountain without a guide is a big ............... .",
+      "options": [
+        "consequence",
+        "risk",
+        "honesty",
+        "influence"
+      ],
+      "a": "risk",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Respect, teamwork, courage and determination are the ............... we learned from the story.",
+      "options": [
+        "words",
+        "nouns",
+        "values",
+        "puzzles"
+      ],
+      "a": "values",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A vet is a doctor who ............... animals.",
+      "options": [
+        "treats",
+        "eats",
+        "raises",
+        "hates"
+      ],
+      "a": "treats",
+      "tag": "Vocabulary"
+    }
+  ],
+  "12": [
+    {
+      "q": "To ............... is not to listen or give attention to someone or something.",
+      "options": [
+        "injure",
+        "remind",
+        "invent",
+        "ignore"
+      ],
+      "a": "ignore",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To think ............... means to think in a new and unusual way.",
+      "options": [
+        "loudly",
+        "quietly",
+        "creatively",
+        "simply"
+      ],
+      "a": "creatively",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I print my homework using the ............... .",
+      "options": [
+        "smartboard",
+        "printer",
+        "microphone",
+        "webcam"
+      ],
+      "a": "printer",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... treats sick animals.",
+      "options": [
+        "dentist",
+        "surgeon",
+        "scientist",
+        "vet"
+      ],
+      "a": "vet",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The prefix “...............” gives the opposite of “like”.",
+      "options": [
+        "in-",
+        "dis-",
+        "ir-",
+        "im-"
+      ],
+      "a": "dis-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I forgot my ............... , so I couldn't listen to music.",
+      "options": [
+        "printer",
+        "smartboard",
+        "board",
+        "headphones"
+      ],
+      "a": "headphones",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Mustafa didn't succeed in the exam. He ............... it.",
+      "options": [
+        "refused",
+        "passed",
+        "accepted",
+        "failed"
+      ],
+      "a": "failed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Wise” and “sensible” are ............... in meaning.",
+      "options": [
+        "synonyms",
+        "opposites",
+        "prefixes",
+        "suffixes"
+      ],
+      "a": "synonyms",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... is a duty or something you must do.",
+      "options": [
+        "Global",
+        "Responsibility",
+        "Instruction",
+        "Care"
+      ],
+      "a": "Responsibility",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... for sick animals is a good side in working as a vet.",
+      "options": [
+        "Cares",
+        "Caring",
+        "Cared",
+        "Cure"
+      ],
+      "a": "Caring",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can get the opposite of the word “regular” by adding the prefix ............... .",
+      "options": [
+        "dis-",
+        "il-",
+        "ir-",
+        "im-"
+      ],
+      "a": "ir-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Cause” and “...............” have the same meaning.",
+      "options": [
+        "result",
+        "reason",
+        "post",
+        "article"
+      ],
+      "a": "reason",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Helping animals makes a ............... to them and their owners.",
+      "options": [
+        "different",
+        "differs",
+        "difference",
+        "differently"
+      ],
+      "a": "difference",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Zahraa was late ............... school yesterday. Her teacher was so angry.",
+      "options": [
+        "at",
+        "for",
+        "in",
+        "to"
+      ],
+      "a": "for",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “...............” changes the noun \"leader\" into another noun.",
+      "options": [
+        "-ment",
+        "-ship",
+        "-ive",
+        "-er"
+      ],
+      "a": "-ship",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... are a set of instructions people must follow.",
+      "options": [
+        "Rules",
+        "Effects",
+        "Dreams",
+        "Goals"
+      ],
+      "a": "Rules",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of the word “famous” is ............... .",
+      "options": [
+        "unknown",
+        "infamous",
+        "unfamous",
+        "well-known"
+      ],
+      "a": "well-known",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You can make a ............... map to show your future dreams.",
+      "options": [
+        "mind",
+        "road",
+        "traffic",
+        "tourist"
+      ],
+      "a": "mind",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Responsible” has the same meaning as “...............”.",
+      "options": [
+        "reliable",
+        "careless",
+        "lazy",
+        "angry"
+      ],
+      "a": "reliable",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is used for writing and typing words and sentences on the computer.",
+      "options": [
+        "plane",
+        "keyboard",
+        "bus",
+        "car"
+      ],
+      "a": "keyboard",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You will succeed if you work hard and stay ............... .",
+      "options": [
+        "focus",
+        "focused",
+        "focuses",
+        "focusing"
+      ],
+      "a": "focused",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “-ion” changes the verb “communicate” into a/an “...............”.",
+      "options": [
+        "noun",
+        "verb",
+        "adjective",
+        "adverb"
+      ],
+      "a": "noun",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Ghoniem worked hard to help people with kidney ............... .",
+      "options": [
+        "heroes",
+        "achievements",
+        "diseases",
+        "facts"
+      ],
+      "a": "diseases",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A good decision has a positive ............... on your life.",
+      "options": [
+        "problem",
+        "question",
+        "risk",
+        "impact"
+      ],
+      "a": "impact",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The children were proud ............... what they built.",
+      "options": [
+        "in",
+        "at",
+        "of",
+        "for"
+      ],
+      "a": "of",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a group of words that may share a common root word.",
+      "options": [
+        "notebook",
+        "workbook",
+        "word family",
+        "book"
+      ],
+      "a": "word family",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Learning with others has many ............... .",
+      "options": [
+        "apps",
+        "benefits",
+        "breaks",
+        "mistakes"
+      ],
+      "a": "benefits",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is a difficult task that tests your ability and strength.",
+      "options": [
+        "difference",
+        "achievement",
+        "team",
+        "challenge"
+      ],
+      "a": "challenge",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... is to show care or honor for someone or something.",
+      "options": [
+        "drink",
+        "water",
+        "affect",
+        "respect"
+      ],
+      "a": "respect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If you rest, you will ............... quickly.",
+      "options": [
+        "help",
+        "face",
+        "train",
+        "recover"
+      ],
+      "a": "recover",
+      "tag": "Vocabulary"
+    }
+  ],
+  "13": [
+    {
+      "q": "“Teach” and “...............” have the same meaning.",
+      "options": [
+        "find",
+        "learn",
+        "educate",
+        "predict"
+      ],
+      "a": "educate",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Teamwork helps students to be ............... .",
+      "options": [
+        "invisible",
+        "difficult",
+        "creative",
+        "distracted"
+      ],
+      "a": "creative",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... skills helped me a lot to win the swimming race.",
+      "options": [
+        "Foolish",
+        "Careless",
+        "Negative",
+        "Problem-solving"
+      ],
+      "a": "Problem-solving",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is someone who leads a team.",
+      "options": [
+        "leader",
+        "doctor",
+        "student",
+        "patient"
+      ],
+      "a": "leader",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Achieve” and “...............” are synonyms.",
+      "options": [
+        "succeed",
+        "fail",
+        "lose",
+        "throw"
+      ],
+      "a": "succeed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can change the verb “create” into an adjective by adding the suffix “...............”.",
+      "options": [
+        "-ment",
+        "-ness",
+        "-ive",
+        "-tion"
+      ],
+      "a": "-ive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To form the noun of the verb “assign”, we add the suffix “...............”.",
+      "options": [
+        "-tion",
+        "-ous",
+        "-er",
+        "-ment"
+      ],
+      "a": "-ment",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... help sick animals get better.",
+      "options": [
+        "Vets",
+        "Engineers",
+        "Chemists",
+        "Sailors"
+      ],
+      "a": "Vets",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My coach has a great ............... on me.",
+      "options": [
+        "risk",
+        "choice",
+        "result",
+        "influence"
+      ],
+      "a": "influence",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You need to develop your skills to be ............... .",
+      "options": [
+        "confident",
+        "enjoyable",
+        "alone",
+        "free"
+      ],
+      "a": "confident",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To succeed in dealing with difficult problems means to ............... them.",
+      "options": [
+        "cause",
+        "overcome",
+        "start",
+        "create"
+      ],
+      "a": "overcome",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... is to do something helpful without being paid.",
+      "options": [
+        "volunteer",
+        "stop",
+        "wear",
+        "clean"
+      ],
+      "a": "volunteer",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "He always makes new art works which are amazing. He is really ............... .",
+      "options": [
+        "busy",
+        "creative",
+        "free",
+        "nervous"
+      ],
+      "a": "creative",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can change the verb “record” into a noun by adding the suffix “...............”.",
+      "options": [
+        "-ment",
+        "-er",
+        "-able",
+        "-ive"
+      ],
+      "a": "-er",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Ghoniem developed new ............... for kidney transplants.",
+      "options": [
+        "rest",
+        "methods",
+        "Olympics",
+        "leader"
+      ],
+      "a": "methods",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... makes learning easier.",
+      "options": [
+        "Cleaning",
+        "Painting",
+        "Cooperation",
+        "Drawing"
+      ],
+      "a": "Cooperation",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... on what’s important for your future.",
+      "options": [
+        "Face",
+        "Behave",
+        "Focus",
+        "Evaluate"
+      ],
+      "a": "Focus",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Before taking a risk, you should take a ............... decision.",
+      "options": [
+        "easy",
+        "angry",
+        "wise",
+        "poor"
+      ],
+      "a": "wise",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I read a ............... about Dr. Ghoniem’s life.",
+      "options": [
+        "biography",
+        "geography",
+        "recipe",
+        "meal"
+      ],
+      "a": "biography",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... is the effect something has on others.",
+      "options": [
+        "Income",
+        "Impact",
+        "Instruction",
+        "Kindness"
+      ],
+      "a": "Impact",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "As global citizens, we must follow each rule and ............... .",
+      "options": [
+        "tree",
+        "law",
+        "car",
+        "watch"
+      ],
+      "a": "law",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "He always does his homework ............... the computer.",
+      "options": [
+        "at",
+        "of",
+        "in",
+        "on"
+      ],
+      "a": "on",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Teamwork helps my friend to be ............... .",
+      "options": [
+        "unhappy",
+        "uncomfortable",
+        "shy",
+        "confident"
+      ],
+      "a": "confident",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We must ............... our planet.",
+      "options": [
+        "eat",
+        "destroy",
+        "protect",
+        "damage"
+      ],
+      "a": "protect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word ............... means something good or hopeful.",
+      "options": [
+        "negative",
+        "positive",
+        "careless",
+        "foolish"
+      ],
+      "a": "positive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Ghoniem ............... young doctors to become better doctors.",
+      "options": [
+        "inspires",
+        "kills",
+        "discourages",
+        "stops"
+      ],
+      "a": "inspires",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We must keep our school ............... .",
+      "options": [
+        "ugly",
+        "bad",
+        "dirty",
+        "clean"
+      ],
+      "a": "clean",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You can find ............... to your problems together.",
+      "options": [
+        "smartphones",
+        "solutions",
+        "benefits",
+        "tools"
+      ],
+      "a": "solutions",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "In kindergarten, children loved ............... new things.",
+      "options": [
+        "discovering",
+        "sending",
+        "paying",
+        "looking"
+      ],
+      "a": "discovering",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We must ............... water and electricity.",
+      "options": [
+        "hurt",
+        "save",
+        "damage",
+        "spoil"
+      ],
+      "a": "save",
+      "tag": "Vocabulary"
+    }
+  ],
+  "14": [
+    {
+      "q": "A ............... is a device used for printing texts or images on paper.",
+      "options": [
+        "keyboard",
+        "printer",
+        "mouse",
+        "webcam"
+      ],
+      "a": "printer",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of the word impact is ............... .",
+      "options": [
+        "danger",
+        "influence",
+        "source",
+        "risk"
+      ],
+      "a": "influence",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If you work hard and believe ............... yourself, you will reach your goals.",
+      "options": [
+        "of",
+        "in",
+        "at",
+        "on"
+      ],
+      "a": "in",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Ghoniem is a ............... to many people.",
+      "options": [
+        "killer",
+        "hero",
+        "tree",
+        "liar"
+      ],
+      "a": "hero",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “quiet” means ............... .",
+      "options": [
+        "fat",
+        "short",
+        "calm",
+        "noisy"
+      ],
+      "a": "calm",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "True heroes can make their community stronger and ............... .",
+      "options": [
+        "weaker",
+        "healthier",
+        "worse",
+        "fatter"
+      ],
+      "a": "healthier",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We mustn’t ............... rubbish on the ground.",
+      "options": [
+        "throw",
+        "eat",
+        "save",
+        "drink"
+      ],
+      "a": "throw",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We should face our ............... together.",
+      "options": [
+        "results",
+        "rules",
+        "questions",
+        "problems"
+      ],
+      "a": "problems",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "It is important to ............... your skills.",
+      "options": [
+        "throw",
+        "hurt",
+        "develop",
+        "damage"
+      ],
+      "a": "develop",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a device that produces sound from a computer, phone, or music player.",
+      "options": [
+        "keyboard",
+        "printer",
+        "mouse",
+        "speaker"
+      ],
+      "a": "speaker",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I ............... my foot during training.",
+      "options": [
+        "wanted",
+        "avoided",
+        "decided",
+        "injured"
+      ],
+      "a": "injured",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We also must ............... students to volunteer to help others in need.",
+      "options": [
+        "encourage",
+        "wash",
+        "read",
+        "watch"
+      ],
+      "a": "encourage",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A true hero can make a big ............... in their community.",
+      "options": [
+        "question",
+        "problem",
+        "difficult",
+        "difference"
+      ],
+      "a": "difference",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Being a good global citizen means ............... respect to everyone.",
+      "options": [
+        "showing",
+        "drinking",
+        "jumping",
+        "watering"
+      ],
+      "a": "showing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To have an unusual way of thinking is to think ............... .",
+      "options": [
+        "traditionally",
+        "creatively",
+        "carelessly",
+        "hard"
+      ],
+      "a": "creatively",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... skills help us to make smart decisions.",
+      "options": [
+        "Careless",
+        "Problem-solving",
+        "Negative",
+        "Foolish"
+      ],
+      "a": "Problem-solving",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of “quiet” is ............... .",
+      "options": [
+        "noisy",
+        "short",
+        "fat",
+        "thin"
+      ],
+      "a": "noisy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a device used to type letters, numbers, and commands into a computer.",
+      "options": [
+        "webcam",
+        "keyboard",
+        "printer",
+        "mouse"
+      ],
+      "a": "keyboard",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is the people living in one particular area.",
+      "options": [
+        "community",
+        "café",
+        "dentist",
+        "teacher"
+      ],
+      "a": "community",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "It is important to ............... different cultures, languages, and traditions.",
+      "options": [
+        "learn",
+        "teach",
+        "respect",
+        "wash"
+      ],
+      "a": "respect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can’t ............... up now. We have lots of things to do.",
+      "options": [
+        "feel",
+        "take",
+        "give",
+        "recover"
+      ],
+      "a": "give",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Working hard helps Ali ............... his goals.",
+      "options": [
+        "achieve",
+        "learn",
+        "read",
+        "forget"
+      ],
+      "a": "achieve",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We must remember that even small actions can ............... a big difference.",
+      "options": [
+        "make",
+        "bake",
+        "watch",
+        "wash"
+      ],
+      "a": "make",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... is a person who is admired for having done something very brave.",
+      "options": [
+        "woman",
+        "girl",
+        "boy",
+        "hero"
+      ],
+      "a": "hero",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The teacher was ............... our performance during the experiment.",
+      "options": [
+        "doing",
+        "seeing",
+        "monitoring",
+        "ignoring"
+      ],
+      "a": "monitoring",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We must help others and take ............... of the environment.",
+      "options": [
+        "car",
+        "care",
+        "cat",
+        "cup"
+      ],
+      "a": "care",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is the opposite of the word “succeed”.",
+      "options": [
+        "Feel",
+        "Full",
+        "Fail",
+        "Fill"
+      ],
+      "a": "Fail",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You need strong internet if you want to ............... a video call.",
+      "options": [
+        "do",
+        "make",
+        "design",
+        "treat"
+      ],
+      "a": "make",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My teacher is always ............... with us.",
+      "options": [
+        "lazy",
+        "important",
+        "fair",
+        "unfair"
+      ],
+      "a": "fair",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To “...............” is to look after or save.",
+      "options": [
+        "appear",
+        "detect",
+        "protect",
+        "fair"
+      ],
+      "a": "protect",
+      "tag": "Vocabulary"
+    }
+  ],
+  "15": [
+    {
+      "q": "Being a global citizen means caring about others and helping the ............... .",
+      "options": [
+        "park",
+        "community",
+        "project",
+        "company"
+      ],
+      "a": "community",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “important” is the opposite of “...............”.",
+      "options": [
+        "useful",
+        "essential",
+        "necessary",
+        "useless"
+      ],
+      "a": "useless",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I was sad because my opinions were ............... .",
+      "options": [
+        "ignored",
+        "wanted",
+        "reminded",
+        "finished"
+      ],
+      "a": "ignored",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “...............” means courageous and not afraid.",
+      "options": [
+        "brave",
+        "fit",
+        "small",
+        "fast"
+      ],
+      "a": "brave",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... is to help someone feel strong or hopeful.",
+      "options": [
+        "run",
+        "inspire",
+        "tell",
+        "say"
+      ],
+      "a": "inspire",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... my English, I use learning styles when I study at home and at school.",
+      "options": [
+        "vote",
+        "improve",
+        "jump",
+        "dream"
+      ],
+      "a": "improve",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The “...............” means the world around us, like land, air, and water.",
+      "options": [
+        "difference",
+        "responsibility",
+        "environment",
+        "community"
+      ],
+      "a": "environment",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We use the prefix ............... to get the opposite of the word “correct”.",
+      "options": [
+        "ir-",
+        "dis-",
+        "un-",
+        "in-"
+      ],
+      "a": "in-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Let’s make ............... choices and think carefully.",
+      "options": [
+        "bad",
+        "negative",
+        "wise",
+        "careless"
+      ],
+      "a": "wise",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... is to help people do good things.",
+      "options": [
+        "encourage",
+        "watch",
+        "write",
+        "read"
+      ],
+      "a": "encourage",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When you write a social media post, ............... with a catchy intro.",
+      "options": [
+        "end",
+        "finish",
+        "start",
+        "continue"
+      ],
+      "a": "start",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A/An ............... is something important you did after hard work.",
+      "options": [
+        "health",
+        "breath",
+        "weakness",
+        "achievement"
+      ],
+      "a": "achievement",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I was very sad because she ............... my opinions on the project.",
+      "options": [
+        "talked",
+        "ignored",
+        "stopped",
+        "decided"
+      ],
+      "a": "ignored",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "In English class, I try to ............... at the front to see the board clearly.",
+      "options": [
+        "set",
+        "sit",
+        "get",
+        "record"
+      ],
+      "a": "sit",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When I get up, I always ............... my phone.",
+      "options": [
+        "wash",
+        "check",
+        "eat",
+        "drink"
+      ],
+      "a": "check",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ............... means being fair to people from different countries and cultures.",
+      "options": [
+        "global citizen",
+        "tourist",
+        "farmer",
+        "teacher"
+      ],
+      "a": "global citizen",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... is to think someone is great or special.",
+      "options": [
+        "read",
+        "dislike",
+        "admire",
+        "hate"
+      ],
+      "a": "admire",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means not to treat people in an equal way.",
+      "options": [
+        "Slow",
+        "Fast",
+        "Short",
+        "Unfair"
+      ],
+      "a": "Unfair",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Plan how to ............... a better learner.",
+      "options": [
+        "record",
+        "share",
+        "become",
+        "take"
+      ],
+      "a": "become",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I read messages from my friends and ............... to them.",
+      "options": [
+        "reply",
+        "jump",
+        "stay",
+        "remain"
+      ],
+      "a": "reply",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The machine ............... a lot of noise.",
+      "options": [
+        "behaves",
+        "faces",
+        "needs",
+        "creates"
+      ],
+      "a": "creates",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Ahmed doesn't feel ill today; he's ............... .",
+      "options": [
+        "lazy",
+        "healthy",
+        "little",
+        "kind"
+      ],
+      "a": "healthy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... is to give your time to help others without being paid.",
+      "options": [
+        "volunteer",
+        "stay",
+        "play",
+        "jump"
+      ],
+      "a": "volunteer",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I always ............... to my friends in English.",
+      "options": [
+        "take",
+        "stick",
+        "talk",
+        "draw"
+      ],
+      "a": "talk",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You can ............... a poster you are making into two parts.",
+      "options": [
+        "complete",
+        "divide",
+        "fill",
+        "add"
+      ],
+      "a": "divide",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I try to be ............... with my children.",
+      "options": [
+        "lazy",
+        "sad",
+        "fair",
+        "foolish"
+      ],
+      "a": "fair",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I use my tablet to search ............... the latest news.",
+      "options": [
+        "on",
+        "in",
+        "for",
+        "at"
+      ],
+      "a": "for",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means doing your duty and take care of something.",
+      "options": [
+        "Responsibility",
+        "Courage",
+        "Bravery",
+        "Poverty"
+      ],
+      "a": "Responsibility",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A global citizen must ............... responsibility and support others.",
+      "options": [
+        "leave",
+        "take",
+        "win",
+        "find"
+      ],
+      "a": "take",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The words “love” and “...............” have the same meaning.",
+      "options": [
+        "like",
+        "hate",
+        "dislike",
+        "develop"
+      ],
+      "a": "like",
+      "tag": "Vocabulary"
+    }
+  ],
+  "16": [
+    {
+      "q": "Omar wanted to take the ............... and finish quickly.",
+      "options": [
+        "result",
+        "consequence",
+        "machine",
+        "lead"
+      ],
+      "a": "lead",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We always use computers in the ............... class.",
+      "options": [
+        "AI",
+        "ICT",
+        "BC",
+        "BE"
+      ],
+      "a": "ICT",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can get the noun from the verb “mark” by adding the suffix “...............”.",
+      "options": [
+        "-es",
+        "-er",
+        "-ly",
+        "-ive"
+      ],
+      "a": "-er",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We like to draw ............... to remind us.",
+      "options": [
+        "communication",
+        "journal",
+        "diagrams",
+        "advice"
+      ],
+      "a": "diagrams",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "She doesn't encourage her little children; she ............... them.",
+      "options": [
+        "takes care of",
+        "discourages",
+        "plays",
+        "supports"
+      ],
+      "a": "discourages",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... water is a bad habit, you should save it.",
+      "options": [
+        "Keeping",
+        "Wasting",
+        "Drinking",
+        "Boiling"
+      ],
+      "a": "Wasting",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Destroy” is the opposite of the word “...............”.",
+      "options": [
+        "build",
+        "explain",
+        "like",
+        "ignore"
+      ],
+      "a": "build",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "He broke his leg and the doctor said it may take a week to ............... .",
+      "options": [
+        "make",
+        "recover",
+        "talk",
+        "ignore"
+      ],
+      "a": "recover",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... is exchanging information through speaking, writing, or using other signals.",
+      "options": [
+        "Leadership",
+        "Distraction",
+        "Communication",
+        "Dictation"
+      ],
+      "a": "Communication",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I sometimes ............... online games with my friends.",
+      "options": [
+        "stay",
+        "play",
+        "wash",
+        "drop"
+      ],
+      "a": "play",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should ............... the language to speak well.",
+      "options": [
+        "take",
+        "listen",
+        "practice",
+        "organize"
+      ],
+      "a": "practice",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can get the adjective from the noun “care” by adding the suffix “...............”.",
+      "options": [
+        "-ness",
+        "-ity",
+        "-ful",
+        "-or"
+      ],
+      "a": "-ful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Good teachers use their ............... to guide their students.",
+      "options": [
+        "affect",
+        "create",
+        "influence",
+        "lead"
+      ],
+      "a": "influence",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“...............” is the opposite of the word “global”.",
+      "options": [
+        "Universal",
+        "Local",
+        "Peaceful",
+        "Lazy"
+      ],
+      "a": "Local",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of “big” is ............... .",
+      "options": [
+        "short",
+        "fast",
+        "small",
+        "weak"
+      ],
+      "a": "small",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... a difference is a quality of inspiring persons.",
+      "options": [
+        "Doing",
+        "Making",
+        "Taking",
+        "Approving"
+      ],
+      "a": "Making",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I never read ebooks on my tablet. I think they are ............... .",
+      "options": [
+        "boring",
+        "good",
+        "fantastic",
+        "beautiful"
+      ],
+      "a": "boring",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If you drive too fast, you take a big ............... .",
+      "options": [
+        "cause",
+        "risk",
+        "impact",
+        "result"
+      ],
+      "a": "risk",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... help me organize and memorize information.",
+      "options": [
+        "Styles",
+        "Pronunciation",
+        "Vocabulary",
+        "Mind maps"
+      ],
+      "a": "Mind maps",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Being a global citizen means being ............... to people from different countries and cultures.",
+      "options": [
+        "fair",
+        "unfair",
+        "unkind",
+        "unlike"
+      ],
+      "a": "fair",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When we write about our role models, we should write 3-4 ............... or good qualities they have.",
+      "options": [
+        "strong",
+        "strengths",
+        "strings",
+        "stop"
+      ],
+      "a": "strengths",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My morning ............... starts with checking my phone.",
+      "options": [
+        "test",
+        "routine",
+        "study",
+        "exam"
+      ],
+      "a": "routine",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can ............... new ideas to solve problems.",
+      "options": [
+        "play",
+        "leave",
+        "create",
+        "move"
+      ],
+      "a": "create",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... the Earth, we must save water and electricity.",
+      "options": [
+        "spoil",
+        "destroy",
+        "protect",
+        "waste"
+      ],
+      "a": "protect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The prefix “...............” can form the antonym of the word “honest”.",
+      "options": [
+        "un-",
+        "im-",
+        "ir-",
+        "dis-"
+      ],
+      "a": "dis-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I always ............... ideas with my friends to help each other.",
+      "options": [
+        "practice",
+        "try",
+        "help",
+        "share"
+      ],
+      "a": "share",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. Ghoniem worked hard to help people with ............... diseases.",
+      "options": [
+        "kidney",
+        "heart",
+        "stomach",
+        "lung"
+      ],
+      "a": "kidney",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The question was easy. It’s ............... .",
+      "options": [
+        "complex",
+        "difficult",
+        "simple",
+        "daily"
+      ],
+      "a": "simple",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Climbing the tree is a very big ............... , Omar.",
+      "options": [
+        "result",
+        "advice",
+        "risk",
+        "choice"
+      ],
+      "a": "risk",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Showing respect to everyone and working together in ............... is a quality of a global citizen.",
+      "options": [
+        "pace",
+        "peace",
+        "piece",
+        "path"
+      ],
+      "a": "peace",
+      "tag": "Vocabulary"
+    }
+  ],
+  "17": [
+    {
+      "q": "Dr. Ghoniem developed new methods for kidney ............... .",
+      "options": [
+        "translations",
+        "transforms",
+        "transplants",
+        "transfers"
+      ],
+      "a": "transplants",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “easy” has the same meaning as “...............”.",
+      "options": [
+        "smart",
+        "simple",
+        "skillful",
+        "difficult"
+      ],
+      "a": "simple",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "In our schools, students should be young leaders who can change the world by ............... good choices.",
+      "options": [
+        "doing",
+        "looking",
+        "making",
+        "throwing"
+      ],
+      "a": "making",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can ............... our emails with a phrase like: Write back soon!",
+      "options": [
+        "start",
+        "end",
+        "pause",
+        "continue"
+      ],
+      "a": "end",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You can record your pronunciation to ............... your language.",
+      "options": [
+        "organize",
+        "improve",
+        "remind",
+        "see"
+      ],
+      "a": "improve",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "It is important to be fair and not show ............... to anyone.",
+      "options": [
+        "culture",
+        "respect",
+        "diversity",
+        "unfairness"
+      ],
+      "a": "unfairness",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You should be kind and ............... when you sit in a roundtable.",
+      "options": [
+        "respect",
+        "respected",
+        "respectful",
+        "respects"
+      ],
+      "a": "respectful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Global ............... means helping others and taking care of the environment.",
+      "options": [
+        "friendship",
+        "hardship",
+        "citizenship",
+        "championship"
+      ],
+      "a": "citizenship",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I use ............... styles when I study at school.",
+      "options": [
+        "learning",
+        "studying",
+        "recording",
+        "practicing"
+      ],
+      "a": "learning",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "One person can ............... a big difference when they care about and love their work.",
+      "options": [
+        "make",
+        "do",
+        "take",
+        "leave"
+      ],
+      "a": "make",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We add the suffix “...............” to the word “care” to change it into an “adjective”.",
+      "options": [
+        "-ity",
+        "-ly",
+        "-ness",
+        "-ful"
+      ],
+      "a": "-ful",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "It’s our ............... to do voluntary work to help the environment.",
+      "options": [
+        "responsibility",
+        "capability",
+        "capacity",
+        "ability"
+      ],
+      "a": "responsibility",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Pollution has a very dangerous ............... on the environment.",
+      "options": [
+        "impact",
+        "gloves",
+        "respect",
+        "rules"
+      ],
+      "a": "impact",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The antonym of the word “waste” is ............... .",
+      "options": [
+        "save",
+        "find",
+        "destroy",
+        "follow"
+      ],
+      "a": "save",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Everyone can ............... to a better planet.",
+      "options": [
+        "salute",
+        "contribute",
+        "pollute",
+        "commute"
+      ],
+      "a": "contribute",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Students work together to design an ............... poster that teaches others how to stay safe online.",
+      "options": [
+        "eye-catching",
+        "eye-catcher",
+        "eye-caught",
+        "eye-catch"
+      ],
+      "a": "eye-catching",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We all ............... Adel as he works hard and never gives up on his study.",
+      "options": [
+        "disappear",
+        "hate",
+        "admire",
+        "leave"
+      ],
+      "a": "admire",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “...............” means a choice you make.",
+      "options": [
+        "decision",
+        "consequence",
+        "problem",
+        "emotion"
+      ],
+      "a": "decision",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... means to give your time to help others without being paid.",
+      "options": [
+        "encourage",
+        "increase",
+        "entertain",
+        "volunteer"
+      ],
+      "a": "volunteer",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix “...............” changes the verb enjoy into an adjective.",
+      "options": [
+        "-er",
+        "-ive",
+        "-able",
+        "-ion"
+      ],
+      "a": "-able",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of “difficult” is ............... .",
+      "options": [
+        "hard",
+        "complex",
+        "easy",
+        "happy"
+      ],
+      "a": "easy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Egyptian people mustn’t ............... rubbish in the streets.",
+      "options": [
+        "do",
+        "look",
+        "make",
+        "throw"
+      ],
+      "a": "throw",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We use the prefix ............... to get the opposite of the word “tidy”.",
+      "options": [
+        "ir-",
+        "dis-",
+        "il-",
+        "un-"
+      ],
+      "a": "un-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “Save” can be the antonym of the word ............... .",
+      "options": [
+        "keep",
+        "remain",
+        "waste",
+        "protect"
+      ],
+      "a": "waste",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The prefix “...............” can form the antonym of the word “kind”.",
+      "options": [
+        "un-",
+        "im-",
+        "ir-",
+        "dis-"
+      ],
+      "a": "un-",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "After school, I often go ............... searching for the information for my homework.",
+      "options": [
+        "offline",
+        "online",
+        "inline",
+        "in a line"
+      ],
+      "a": "online",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... is the result of an action.",
+      "options": [
+        "Cause",
+        "Disease",
+        "Consequence",
+        "Illness"
+      ],
+      "a": "Consequence",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I am writing this email to tell you about my ............... day.",
+      "options": [
+        "digit",
+        "digital",
+        "digits",
+        "digestible"
+      ],
+      "a": "digital",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You can make something better by ............... it.",
+      "options": [
+        "improving",
+        "cutting",
+        "helping",
+        "feeding"
+      ],
+      "a": "improving",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can collect clothes to give to people ............... need.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "a": "in",
+      "tag": "Vocabulary"
+    }
+  ],
+  "18": [
+    {
+      "q": "Roqia spends a lot of time ............... video games.",
+      "options": [
+        "play",
+        "plays",
+        "played",
+        "playing"
+      ],
+      "a": "playing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To be keen to learn or know more about something means ............... .",
+      "options": [
+        "thin",
+        "fat",
+        "fast",
+        "curious"
+      ],
+      "a": "curious",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word “succeed” is the opposite of “...............”.",
+      "options": [
+        "feel",
+        "full",
+        "fill",
+        "fail"
+      ],
+      "a": "fail",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A speaker is a device that ............... .",
+      "options": [
+        "types letters",
+        "prints paper",
+        "takes photos",
+        "produces sound"
+      ],
+      "a": "produces sound",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "In our schools, we should teach students that even ............... actions can make a big difference.",
+      "options": [
+        "small",
+        "big",
+        "major",
+        "giant"
+      ],
+      "a": "small",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Every decision has a ............... , so you should think carefully.",
+      "options": [
+        "impact",
+        "consequence",
+        "injury",
+        "side"
+      ],
+      "a": "consequence",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means to move the head up and down to show agreement.",
+      "options": [
+        "Nod",
+        "Offer",
+        "Support",
+        "Disagree"
+      ],
+      "a": "Nod",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "It’s our responsibility as students to ............... care of the environment.",
+      "options": [
+        "take",
+        "leave",
+        "throw",
+        "read"
+      ],
+      "a": "take",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "“Quiet” and “...............” have the same meaning.",
+      "options": [
+        "hard",
+        "calm",
+        "dangerous",
+        "easy"
+      ],
+      "a": "calm",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The suffix ............... can form the noun from the verb \"treat\".",
+      "options": [
+        "-ment",
+        "-able",
+        "-ily",
+        "-ness"
+      ],
+      "a": "-ment",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If you think carefully before you decide, you will ............... problems.",
+      "options": [
+        "affect",
+        "avoid",
+        "join",
+        "encourage"
+      ],
+      "a": "avoid",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The word ............... means the chance of something bad happening.",
+      "options": [
+        "disease",
+        "cause",
+        "risk",
+        "consequence"
+      ],
+      "a": "risk",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Treating someone ............... means not to treat them in an equal way.",
+      "options": [
+        "unfairly",
+        "friendly",
+        "kindly",
+        "fairly"
+      ],
+      "a": "unfairly",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can get the noun from the verb “speak” by adding the suffix “...............”.",
+      "options": [
+        "-ion",
+        "-er",
+        "-ment",
+        "-ly"
+      ],
+      "a": "-er",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "When you get enough sleep, you stay ............... .",
+      "options": [
+        "distracted",
+        "focused",
+        "lazy",
+        "careless"
+      ],
+      "a": "focused",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To have an unusual way of thinking is to think ............... .",
+      "options": [
+        "traditionally",
+        "creatively",
+        "carelessly",
+        "hard"
+      ],
+      "a": "creatively",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I forgot my ............... , so I couldn't listen to music.",
+      "options": [
+        "printer",
+        "smartboard",
+        "board",
+        "headphones"
+      ],
+      "a": "headphones",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The question was easy. It’s ............... .",
+      "options": [
+        "complex",
+        "difficult",
+        "simple",
+        "daily"
+      ],
+      "a": "simple",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Dr. El-Baz studied ............... at Ain Shams University in Egypt.",
+      "options": [
+        "medicine",
+        "physics",
+        "geology",
+        "engineering"
+      ],
+      "a": "geology",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Teamwork helps students communicate ............... others.",
+      "options": [
+        "to",
+        "with",
+        "of",
+        "at"
+      ],
+      "a": "with",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... is the result of an action.",
+      "options": [
+        "Cause",
+        "Disease",
+        "Consequence",
+        "Illness"
+      ],
+      "a": "Consequence",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I use the ............... to move around the screen and click on things.",
+      "options": [
+        "webcam",
+        "mouse",
+        "printer",
+        "keyboard"
+      ],
+      "a": "mouse",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means bad or harmful.",
+      "options": [
+        "Positive",
+        "Negative",
+        "Tall",
+        "Fast"
+      ],
+      "a": "Negative",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I took ............... in a race yesterday.",
+      "options": [
+        "park",
+        "part",
+        "art",
+        "heart"
+      ],
+      "a": "part",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can protect the oceans for future ............... .",
+      "options": [
+        "generations",
+        "schools",
+        "banks",
+        "hotels"
+      ],
+      "a": "generations",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To ............... my English, I use learning styles when I study at home and at school.",
+      "options": [
+        "vote",
+        "improve",
+        "jump",
+        "dream"
+      ],
+      "a": "improve",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... means success in reaching a goal.",
+      "options": [
+        "Poverty",
+        "Treatment",
+        "Courage",
+        "Achievement"
+      ],
+      "a": "Achievement",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Training will help you have the skills you need for success in your ............... .",
+      "options": [
+        "education",
+        "profession",
+        "learning",
+        "studying"
+      ],
+      "a": "profession",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The synonym of the word “consequences” is ............... .",
+      "options": [
+        "requests",
+        "choices",
+        "causes",
+        "results"
+      ],
+      "a": "results",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "............... are online platforms where people connect and share content.",
+      "options": [
+        "Keyboards",
+        "Printers",
+        "Social media",
+        "Ebooks"
+      ],
+      "a": "Social media",
+      "tag": "Vocabulary"
+    }
+  ]
+};
+
+// ============================================================
+//  App
+// ============================================================
+let currentModel = 1;
+let studentName = '';
+let quiz = [];              // questions of the current attempt (after shuffling)
+let wrongAnswersLog = [];
+let skillStats = {};
+const SKILL_ORDER = ['Vocabulary', 'Grammar', 'Reading', 'Phonics'];
+const skillKeys = () => SKILL_ORDER.filter(k => skillStats[k]).concat(Object.keys(skillStats).filter(k => SKILL_ORDER.indexOf(k) < 0));
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+function showScreen(id) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  $(id).classList.add('active');
+  window.scrollTo(0, 0);
+}
+
+window.onload = () => {
+  const tabs = $('model-tabs');
+  for (let i = 1; i <= 18; i++) {
+    const b = document.createElement('button');
+    b.className = 'tab-btn';
+    b.innerText = `Module ${i}`;
+    b.onclick = () => startApp(i);
+    tabs.appendChild(b);
+  }
+  if (TEACHER_PHONE) {
+    $('teacher-phone-group').style.display = 'none';
+  } else {
+    try { $('teacherPhone').value = localStorage.getItem('teacherPhone') || ''; } catch (e) { /* storage not available */ }
+  }
+};
+
+function startApp(id) {
+  const n = $('studentName');
+  if (!n.value.trim()) {
+    alert('Please enter your name first!\nمن فضلك اكتب اسمك يا بطل');
+    n.focus();
+    return;
+  }
+  studentName = n.value.trim();
+  loadModel(id);
+  showScreen('quiz-screen');
+}
+
+function updateProgress() {
+  const done = document.querySelectorAll('#quiz-content input[type=radio]:checked').length;
+  $('progress-bar').style.width = `${done / quiz.length * 100}%`;
+}
+
+function loadModel(id) {
+  currentModel = id;
+  const base = allModels[String(id)].map(x => ({
+    q: x.q, a: x.a, tag: x.tag,
+    options: SHUFFLE_OPTIONS ? shuffle(x.options) : x.options.slice()
+  }));
+  quiz = SHUFFLE_QUESTIONS ? shuffle(base) : base;
+
+  $('model-title').innerText = `📝 Prep 1 - Final Revision - Module ${id}`;
+  $('question-counter').innerText = `${quiz.length} multiple-choice questions`;
+  $('progress-bar').style.width = '0%';
+
+  const c = $('quiz-content');
+  c.innerHTML = '';
+  quiz.forEach((x, i) => {
+    const card = document.createElement('div');
+    card.className = 'question-card';
+
+    const readingMatch = x.tag === 'Reading' ? x.q.match(/^Read:\s*[“\"]([\s\S]*?)[”\"]\s*(.*)$/) : null;
+    if (readingMatch) {
+      const passage = document.createElement('div');
+      passage.className = 'reading-passage';
+      passage.innerText = `📖 ${readingMatch[1]}`;
+      card.appendChild(passage);
+      const q = document.createElement('div');
+      q.className = 'reading-question';
+      q.innerText = `${i + 1}. ${readingMatch[2]}`;
+      card.appendChild(q);
+    } else {
+      const q = document.createElement('div');
+      q.className = 'question-text';
+      q.innerText = `${i + 1}. ${x.q}`;
+      card.appendChild(q);
+    }
+
+    const g = document.createElement('div');
+    g.className = 'options-grid';
+    x.options.forEach(o => {
+      const l = document.createElement('label');
+      l.className = 'option-label';
+      const r = document.createElement('input');
+      r.type = 'radio';
+      r.name = `q${i}`;
+      r.value = o;
+      r.onchange = () => {
+        g.querySelectorAll('.option-label').forEach(el => el.classList.remove('selected'));
+        l.classList.add('selected');
+        updateProgress();
+      };
+      l.appendChild(r);
+      l.appendChild(document.createTextNode(o));
+      g.appendChild(l);
+    });
+    card.appendChild(g);
+    c.appendChild(card);
+  });
+}
+
+function submitQuiz() {
+  const answered = quiz.filter((_, i) => document.querySelector(`input[name=q${i}]:checked`)).length;
+  const ok = answered < quiz.length
+    ? confirm(`You answered ${answered} of ${quiz.length}. Finish anyway?`)
+    : confirm('Are you sure you want to finish the quiz?');
+  if (ok) gradeQuiz();
+}
+
+function gradeQuiz() {
+  let score = 0;
+  wrongAnswersLog = [];
+  skillStats = {};
+  quiz.forEach((x, i) => {
+    if (!skillStats[x.tag]) skillStats[x.tag] = { correct: 0, total: 0 };
+    const st = skillStats[x.tag];
+    st.total++;
+    const sel = document.querySelector(`input[name=q${i}]:checked`);
+    if (sel && sel.value === x.a) {
+      score++;
+      st.correct++;
+    } else {
+      wrongAnswersLog.push({ n: i + 1, q: x.q, user: sel ? sel.value : 'No Answer', correct: x.a, tag: x.tag });
+    }
+  });
+  showResults(score, quiz.length);
+}
+
+function showResults(score, total) {
+  showScreen('result-screen');
+
+  const s = $('score-display');
+  s.innerText = `${score}/${total}`;
+  const noAnswer = wrongAnswersLog.filter(x => x.user === 'No Answer').length;
+  $('result-summary').innerText = `Answered: ${total - noAnswer}/${total} | Mistakes: ${wrongAnswersLog.length}`;
+
+  // per-skill chips
+  $('skills-box').innerHTML = skillKeys().map(k => {
+    const st = skillStats[k];
+    const p = st.correct / st.total;
+    const cls = p >= 0.8 ? 'good' : p >= 0.5 ? 'mid' : 'low';
+    return `<div class="skill-chip ${cls}">${esc(k)}<small>${st.correct}/${st.total}</small></div>`;
+  }).join('');
+
+  // mistakes review
+  const box = $('mistakes-section');
+  if (wrongAnswersLog.length) {
+    box.innerHTML = '<div class="mistakes-title" lang="ar" dir="rtl">مراجعة الأخطاء</div>' +
+      wrongAnswersLog.map(x => {
+        const user = x.user === 'No Answer' ? 'لم تجب' : x.user;
+        return `<div class="mistake-item">
+          <div class="mistake-q">${x.n}. ${esc(x.q)}</div>
+          <div class="wrong-answer" lang="ar" dir="rtl">❌ إجابتك: <bdi>${esc(user)}</bdi></div>
+          <div class="correct-answer" lang="ar" dir="rtl">✅ الإجابة الصحيحة: <bdi>${esc(x.correct)}</bdi></div>
+        </div>`;
+      }).join('');
+  } else {
+    box.innerHTML = '<div class="mistakes-title" lang="ar" dir="rtl" style="color:#168f62">ممتاز! لا توجد أخطاء 🎉</div>';
+  }
+
+  // encouragement (Arabic, name isolated so it never scrambles the sentence)
+  const p = score / total * 100;
+  const m = $('encouragement-msg');
+  const nm = `<bdi>${esc(studentName)}</bdi>`;
+  m.lang = 'ar'; m.dir = 'rtl';
+  if (p === 100)      { s.style.background = '#2ed573'; m.innerHTML = `ممتاز يا ${nm}! 🏆`; }
+  else if (p >= 80)   { s.style.background = '#1e90ff'; m.innerHTML = `رائع يا ${nm}! 💪`; }
+  else if (p >= 50)   { s.style.background = '#ffa502'; m.innerHTML = `جيد يا ${nm}، راجع أخطاءك 👍`; }
+  else                { s.style.background = '#ff4757'; m.innerHTML = `لا تيأس يا ${nm}، حاول مرة أخرى ❤️`; }
+}
+
+function retryModule() {
+  loadModel(currentModel);
+  showScreen('quiz-screen');
+}
+
+function backToModules() {
+  showScreen('welcome-screen');   // the student name stays filled in
+}
+
+// ---------- WhatsApp report ----------
+function normalizePhone(v) {
+  let d = String(v).replace(/\D/g, '');
+  if (d.indexOf('0020') === 0) d = d.slice(4);                          // 0020 1xx...
+  else if (d.indexOf('20') === 0 && d.length >= 12) d = d.slice(2);     // +20 1xx...
+  if (d.charAt(0) === '0') d = d.slice(1);                              // 01xx...
+  return (d.length === 10 && d.charAt(0) === '1') ? '20' + d : null;
+}
+
+function getTeacherPhone() {
+  const input = TEACHER_PHONE || $('teacherPhone').value;
+  const phone = normalizePhone(input);
+  if (!phone) {
+    alert('Please enter a valid Egyptian mobile number, e.g. 01xxxxxxxxx\nمن فضلك اكتب رقم موبايل مصري صحيح');
+    return null;
+  }
+  if (!TEACHER_PHONE) {
+    try { localStorage.setItem('teacherPhone', $('teacherPhone').value.trim()); } catch (e) { /* ignore */ }
+  }
+  return phone;
+}
+
+// For reading questions, drop the passage and keep only the question itself
+function shortQuestion(q) {
+  const i = q.lastIndexOf('”');
+  return (q.indexOf('Read:') === 0 && i > -1) ? q.slice(i + 1).trim() : q;
+}
+
+function sendWhatsApp() {
+  const phone = getTeacherPhone();
+  if (!phone) return;
+
+  const skills = skillKeys().map(k => `${k} ${skillStats[k].correct}/${skillStats[k].total}`).join(' | ');
+  let msg = `*Final Revision - Prep 1*\n--------------------\n` +
+            `👤 *Student:* ${studentName}\n` +
+            `📝 *Module:* ${currentModel}\n` +
+            `📊 *Score:* ${$('score-display').innerText}\n` +
+            `🧩 *Skills:* ${skills}\n`;
+
+  if (wrongAnswersLog.length) {
+    msg += `\n*Mistakes (${wrongAnswersLog.length}):*\n`;
+    wrongAnswersLog.slice(0, MAX_MISTAKES_IN_REPORT).forEach(x => {
+      msg += `• [${x.tag}] ${shortQuestion(x.q)} → ${x.user} ✗ (correct: ${x.correct})\n`;
+    });
+    if (wrongAnswersLog.length > MAX_MISTAKES_IN_REPORT) {
+      msg += `… and ${wrongAnswersLog.length - MAX_MISTAKES_IN_REPORT} more\n`;
+    }
+  } else {
+    msg += '🎉 *Perfect score!*';
+  }
+
+  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`, '_blank');
+}
+
+</script>
+</body>
+</html>

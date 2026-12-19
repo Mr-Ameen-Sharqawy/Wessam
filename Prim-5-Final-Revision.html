@@ -1,0 +1,5084 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Final Revision | Grade 5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Fredoka:wght@400;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#ff9f43;--secondary:#00b894;--accent:#54a0ff;--dark:#222f3e;--bg:#f7f1e3;--danger:#ff6b6b}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Nunito','Cairo',sans-serif}body{background:var(--bg);background-image:radial-gradient(#00d2d3 1px,transparent 1px);background-size:20px 20px;color:var(--dark);min-height:100vh;display:flex;flex-direction:column;align-items:center}header{background:#fff;width:100%;padding:20px;text-align:center;box-shadow:0 4px 15px #0001;border-bottom:5px solid var(--primary)}h1{color:#00a8a8;font-family:Fredoka,sans-serif;font-size:2.2rem;text-shadow:2px 2px 0 #222f3e;margin-bottom:5px}h2{color:var(--primary);font-size:1.1rem}.container{width:95%;max-width:850px;margin:20px auto;background:white;border-radius:20px;box-shadow:0 10px 25px #0001;padding:20px;border:3px solid #00d2d3;flex:1}.screen{display:none;animation:fadeIn .4s ease-in-out}.screen.active{display:block}.input-group{margin:20px 0;text-align:center}label{display:block;font-size:1.2rem;margin-bottom:10px;font-weight:bold}input[type=text],input[type=number]{width:80%;padding:14px;font-size:1.1rem;border:3px solid #00d2d3;border-radius:50px;outline:none;text-align:center;background:#f9f9f9}input:focus{border-color:var(--primary);box-shadow:0 0 15px #ff9f434d}.btn{background:var(--primary);color:white;border:0;padding:14px 34px;font-size:1.1rem;border-radius:50px;cursor:pointer;font-weight:bold;box-shadow:0 5px 0 #e58e26;transition:.2s;margin-top:18px;width:100%;max-width:300px}.btn:active{transform:translateY(5px);box-shadow:none}.btn-blue{background:var(--accent);box-shadow:0 5px 0 #2e86de}.btn-whatsapp{background:#25d366;box-shadow:0 5px 0 #128c7e}.nav-tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px;padding-top:15px;border-top:2px dashed #eee}.tab-btn{background:#f1f2f6;border:2px solid #dfe4ea;padding:12px 20px;border-radius:15px;cursor:pointer;font-weight:bold;font-size:1.05rem;color:#747d8c;min-width:120px}.tab-btn:hover{background:#fff;border-color:var(--primary);color:var(--primary);transform:translateY(-2px)}.question-card{background:#fff;border:2px solid #f1f2f6;border-left:5px solid var(--accent);padding:18px;margin-bottom:16px;border-radius:15px}.question-text{font-size:1.12rem;font-weight:700;margin-bottom:13px;line-height:1.5}.reading-passage{background:#eef7ff;border:2px solid #b9ddff;border-radius:12px;padding:12px 14px;margin-bottom:12px;color:#24527a;font-size:1rem;line-height:1.65;font-weight:600}.reading-question{background:#fff8e8;border-left:4px solid #ff9f43;border-radius:8px;padding:10px 12px;margin-bottom:13px;color:#9a5b00;font-size:1.08rem;font-weight:700;line-height:1.5}.options-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.option-label{display:flex;align-items:center;background:#f8f9fa;padding:11px;border-radius:10px;border:2px solid #eee;cursor:pointer;font-size:1rem}.option-label:hover{border-color:var(--accent);background:#eef5ff}input[type=radio]{margin-right:10px;width:19px;height:19px;accent-color:var(--primary)}.progress{background:#eee;border-radius:20px;height:12px;margin:10px 0 20px;overflow:hidden}.progress-bar{height:100%;background:var(--secondary);width:0;transition:.3s}.score-circle{width:160px;height:160px;border-radius:50%;background:var(--secondary);color:#fff;display:flex;justify-content:center;align-items:center;font-size:3rem;font-weight:bold;margin:20px auto;border:6px solid #fff;box-shadow:0 0 0 6px var(--secondary)}.message{text-align:center;font-size:1.35rem;color:var(--primary);margin-bottom:25px;font-weight:bold}.report-section{background:#f1f2f6;padding:20px;border-radius:15px;margin-top:20px;text-align:center}.summary{text-align:center;font-weight:bold;color:#555;margin-bottom:8px}.mistakes-section{margin:15px 0;padding:15px;background:#fff5f5;border:2px solid #ffd0d0;border-radius:15px}.mistakes-title{color:#d63031;text-align:center;font-weight:bold;margin-bottom:10px;font-family:Cairo}.mistake-item{padding:9px 0;border-bottom:1px solid #ffdede;line-height:1.5}.mistake-item:last-child{border-bottom:0}.mistake-q{font-weight:bold}.wrong-answer{color:#d63031}.correct-answer{color:#168f62}footer{padding:20px;font-size:1rem;color:#666;text-align:center;font-weight:bold;background:#fff;width:100%;margin-top:20px;border-top:1px solid #eee}.heart{color:red}@keyframes fadeIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}@media(max-width:600px){.options-grid{grid-template-columns:1fr}h1{font-size:1.8rem}.score-circle{width:130px;height:130px;font-size:2.5rem}.container{width:100%;border:none;border-radius:0}.tab-btn{width:45%}}
+
+/* ---- additions ---- */
+input[type=tel]{width:80%;padding:14px;font-size:1.1rem;border:3px solid #00d2d3;border-radius:50px;outline:none;text-align:center;background:#f9f9f9}
+.option-label:focus-within{border-color:var(--accent);background:#eef5ff}
+.option-label.selected{border-color:var(--primary);background:#fff4e6}
+.skills-title{text-align:center;font-family:Cairo,sans-serif;font-weight:bold;color:#555;margin:16px 0 8px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:18px}
+.skill-chip{border:2px solid #dfe4ea;background:#f1f2f6;border-radius:14px;padding:8px 16px;min-width:120px;text-align:center;font-weight:bold}
+.skill-chip small{display:block;font-size:1.05rem;margin-top:2px}
+.skill-chip.good{border-color:#2ed573;background:#eafaf1;color:#168f62}
+.skill-chip.mid{border-color:#ffa502;background:#fff6e5;color:#b36b00}
+.skill-chip.low{border-color:#ff6b6b;background:#fff0f0;color:#d63031}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:15px}
+.actions .btn{margin-top:0}
+.mistake-item bdi{font-weight:bold}
+@media(prefers-reduced-motion:reduce){.screen{animation:none}.btn,.tab-btn,.progress-bar{transition:none}}
+
+/* ---- additions ---- */
+.options-grid label:last-child:nth-child(odd){grid-column:1/-1}
+/* ---- contact bar ---- */
+.contact-bar{width:100%;background:var(--dark);color:#fff;border-bottom:4px solid var(--primary);padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;align-items:center;font-family:'Cairo','Nunito',sans-serif}
+.contact-bar .cb-name{font-family:Fredoka,'Cairo',sans-serif;font-weight:600;font-size:1.05rem;letter-spacing:.3px}
+.contact-bar .cb-links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.contact-bar a{color:#fff;text-decoration:none;font-weight:bold;font-size:.95rem;padding:6px 16px;border-radius:50px;background:rgba(255,255,255,.14);transition:.2s}
+.contact-bar a:hover{transform:translateY(-2px)}
+.contact-bar a.wa{background:#25d366}
+.contact-bar a.call{background:var(--accent)}
+</style>
+</head>
+<body>
+<div class="contact-bar">
+  <span class="cb-name">Mrs. Wessam Ragab</span>
+  <span class="cb-links">
+    <a class="call" href="tel:+201225878491">📞 01225878491</a>
+    <a class="wa" href="https://wa.me/201225878491" target="_blank" rel="noopener" lang="ar" dir="rtl">💬 تواصل عبر الواتس</a>
+  </span>
+</div>
+
+<header><h1>Final Revision - Grade 5</h1><h2>Vocabulary • Grammar • Reading • Phonics</h2></header>
+<div class="container">
+
+<section id="welcome-screen" class="screen active">
+  <div class="input-group">
+    <div style="font-size:3rem;margin-bottom:10px">👋</div>
+    <h3 lang="ar" dir="rtl" style="margin-bottom:20px;font-family:Cairo">أهلاً بك يا بطل!</h3>
+    <label for="studentName">Enter Student Name:</label>
+    <input type="text" id="studentName" placeholder="e.g., Ahmed Ali" autocomplete="off">
+  </div>
+  <p lang="ar" dir="rtl" style="text-align:center;color:var(--dark);font-weight:bold;font-family:Cairo;font-size:1.15rem">اختر الموديول لتبدأ الاختبار</p>
+  <div class="nav-tabs" id="model-tabs"></div>
+</section>
+
+<section id="quiz-screen" class="screen">
+  <div style="text-align:center;margin-bottom:15px">
+    <h3 id="model-title" style="color:var(--primary)"></h3>
+    <div id="question-counter" class="summary"></div>
+  </div>
+  <div class="progress"><div id="progress-bar" class="progress-bar"></div></div>
+  <div id="quiz-content"></div>
+  <div style="text-align:center;padding-bottom:20px"><button class="btn" onclick="submitQuiz()">Submit Answers ✅</button></div>
+</section>
+
+<section id="result-screen" class="screen">
+  <div class="score-circle" id="score-display">0/30</div>
+  <div class="message" id="encouragement-msg"></div>
+  <div class="summary" id="result-summary"></div>
+  <div class="skills-title" lang="ar" dir="rtl">مستواك في كل مهارة</div>
+  <div class="skills" id="skills-box"></div>
+  <div id="mistakes-section" class="mistakes-section"></div>
+  <div class="report-section">
+    <h3 lang="ar" dir="rtl" style="margin-bottom:15px;font-family:Cairo">أرسل التقرير للمستر</h3>
+    <div id="teacher-phone-group">
+      <label for="teacherPhone" style="font-size:1rem">Teacher's WhatsApp Number:</label>
+      <input type="tel" id="teacherPhone" placeholder="01xxxxxxxxx" inputmode="numeric" autocomplete="off">
+    </div>
+    <button class="btn btn-whatsapp" onclick="sendWhatsApp()">Send via WhatsApp 💬</button>
+  </div>
+  <div class="actions">
+    <button class="btn" onclick="retryModule()">Retry This Module 🔁</button>
+    <button class="btn btn-blue" onclick="backToModules()">Try Another Module 🔄</button>
+  </div>
+</section>
+
+</div>
+<footer>Made with Love by Mrs. Wessam Ragab <span class="heart">❤</span></footer>
+
+<script>
+// ============================================================
+//  Settings (تقدر تعدلهم بسهولة)
+// ============================================================
+// Put the teacher's number here (e.g. '01012345678') to hide the phone box from students.
+// Leave it empty '' and the student types it once (it is remembered on that device).
+const TEACHER_PHONE = '01225878491';
+const SHUFFLE_QUESTIONS = true;   // random question order every attempt
+const SHUFFLE_OPTIONS   = true;   // random answer order every attempt
+const MAX_MISTAKES_IN_REPORT = 10;
+
+// ============================================================
+//  Questions  (tag = Vocabulary | Grammar | Reading)
+// ============================================================
+const allModels = {
+  "1": [
+    {
+      "q": "Gold is ___ than diamond.",
+      "options": [
+        "the cheapest",
+        "cheapest",
+        "cheaper",
+        "cheap"
+      ],
+      "a": "cheaper",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Sandstorms were called ___ in Ancient Egypt.",
+      "options": [
+        "Sirocco",
+        "Monsoon",
+        "Khamsin",
+        "Tornado"
+      ],
+      "a": "Khamsin",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Blood carries ___ and nutrients to every body cell.",
+      "options": [
+        "stress",
+        "nerves",
+        "oxygen",
+        "water"
+      ],
+      "a": "oxygen",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We can go on rides at a ___.",
+      "options": [
+        "restaurant",
+        "theme park",
+        "bakery",
+        "coffee shop"
+      ],
+      "a": "theme park",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Egypt builds new cities almost everywhere. My family and I live in the New Administrative Capital, 45 km east of Cairo. It’s a new city that helps reduce crowding in Cairo. The city is designed to be very smart. Modern technology is used to manage roads, water, energy, and almost everything. The city has green areas everywhere. It has also government offices and important buildings. The city where I live has the tallest building in Africa, the Iconic Tower, and a new airport! The Iconic Tower is 385 meters high and has 80 floors. It is made of strong glass and steel. From the top, I can see the whole city! People here can find great jobs and have a peaceful life. It is my favorite city in Egypt.” The Iconic Tower has 80 ___.",
+      "options": [
+        "gardens",
+        "walls",
+        "buildings",
+        "floors"
+      ],
+      "a": "floors",
+      "tag": "Reading"
+    },
+    {
+      "q": "Insects give lizards ___.",
+      "options": [
+        "water",
+        "energy",
+        "rock",
+        "home"
+      ],
+      "a": "energy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “This week, we learn about natural resources at school. Natural (1) ___ are things that we find in nature and help us in our daily (2) ___. Water, soil, minerals, wind and fossil (3) ___ are natural resources. Natural resources are very (4) ___, so we must use them wisely.” Complete (1): Natural ___ are things that we find in nature and help us in our daily ___.",
+      "options": [
+        "resources",
+        "dangerous",
+        "fuels",
+        "important",
+        "lives"
+      ],
+      "a": "resources",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “I am water. You might see me in a (1) ___, a river, a cloud or a tear. I can be quiet and still, or wild and crashing. I sleep in (2) ___ and dance in the rain. People drink me when they’re (3) ___, bathe in me when they’re dirty. Plants need me, (4) ___ search for me, and without me life would stop.” Complete (3): People drink me when they’re ___, bathe in me when they’re dirty.",
+      "options": [
+        "thirsty",
+        "glass",
+        "rain",
+        "animals",
+        "lakes"
+      ],
+      "a": "thirsty",
+      "tag": "Reading"
+    },
+    {
+      "q": "My grandpa lives on the second ___ of this building.",
+      "options": [
+        "shop",
+        "floor",
+        "canal",
+        "brick"
+      ],
+      "a": "floor",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The ___ systems brought water to crops in Ancient Egypt.",
+      "options": [
+        "mud brick",
+        "sandstorm",
+        "irrigation",
+        "wind"
+      ],
+      "a": "irrigation",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "After the accident, he went to the hospital for ___.",
+      "options": [
+        "ticket",
+        "rest",
+        "fun",
+        "treatment"
+      ],
+      "a": "treatment",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "___ means the things that are being loaded on the ships.",
+      "options": [
+        "Cargo",
+        "Fuel",
+        "Soil",
+        "Drought"
+      ],
+      "a": "Cargo",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Amr enjoys going to the ___.",
+      "options": [
+        "supermarket",
+        "barn",
+        "school",
+        "hotel"
+      ],
+      "a": "supermarket",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "___ in the Nile River are called water weeds.",
+      "options": [
+        "Animals",
+        "Insects",
+        "Plants",
+        "Fish"
+      ],
+      "a": "Plants",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Strong floods ___ many houses and farms.",
+      "options": [
+        "built",
+        "damaged",
+        "saved",
+        "protected"
+      ],
+      "a": "damaged",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Adel: Where do you like to go in your (1) ___? Youssef: I like going to the (2) ___. Adel: What do you do in the club? Youssef: I play (3) ___. Do you want to come with me? Adel: Oh yes! That’s a (4) ___ idea.” Complete (4): That’s a ___ idea.",
+      "options": [
+        "great",
+        "neighborhood",
+        "sports",
+        "club"
+      ],
+      "a": "great",
+      "tag": "Reading"
+    },
+    {
+      "q": "Farmers grow ___ to make bread.",
+      "options": [
+        "iron",
+        "wheat",
+        "sunlight",
+        "oil"
+      ],
+      "a": "wheat",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "___ are materials found in the deserts, like gold.",
+      "options": [
+        "Dreams",
+        "Fuels",
+        "Minerals",
+        "Towers"
+      ],
+      "a": "Minerals",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Deep breathing and playing outside can reduce ___.",
+      "options": [
+        "fun",
+        "price",
+        "stress",
+        "water"
+      ],
+      "a": "stress",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Omar and Tamer are friends. They live in the same neighborhood. There are many interesting places in their neighborhood. There is a big restaurant. Every Sunday, Omar and his family go to this restaurant to have dinner together. The supermarket and the bakery are two famous places in their neighborhood. Tamer and his brother always have fun picking out groceries at the supermarket. The bakery is Omar’s favorite place. He loves the smell of fresh bread. He always buys some fresh loaves of bread for breakfast.” The phrase “have fun” means “___”.",
+      "options": [
+        "relax",
+        "choose",
+        "pass",
+        "enjoy"
+      ],
+      "a": "enjoy",
+      "tag": "Reading"
+    },
+    {
+      "q": "A ___ person only thinks about himself.",
+      "options": [
+        "kind",
+        "selfish",
+        "helpful",
+        "friendly"
+      ],
+      "a": "selfish",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Farmers keep animals in the ___.",
+      "options": [
+        "schools",
+        "barns",
+        "hills",
+        "offices"
+      ],
+      "a": "barns",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "A ___ is a deep hole dug in the ground to find water.",
+      "options": [
+        "roof",
+        "farm",
+        "well",
+        "home"
+      ],
+      "a": "well",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Water is very important for our life. We can find it in rivers and lakes. There are many rivers around the world. The Nile River is one of the longest rivers around the world. Plants need water to grow. Animals look for water to stay alive. We should protect the river. Water is important for drinking and farming. The Nile River is a vital water resource. The Nile helps us grow crops like cotton and wheat. People drink water when they are thirsty. Without water life would stop. Water has no shape, but it can shape the world. It never stops moving. Water sometimes floods and sometimes freezes.” We can find water in rivers ___.",
+      "options": [
+        "mountains",
+        "deserts",
+        "lakes",
+        "forests"
+      ],
+      "a": "lakes",
+      "tag": "Reading"
+    },
+    {
+      "q": "Iron is also used in buildings and ___.",
+      "options": [
+        "carpets",
+        "shirts",
+        "gloves",
+        "bridges"
+      ],
+      "a": "bridges",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "If you want to buy groceries, go to the ___.",
+      "options": [
+        "supermarket",
+        "bakery",
+        "coffee shop",
+        "club"
+      ],
+      "a": "supermarket",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "To stay healthy, you should wash your ___ before and after eating.",
+      "options": [
+        "eyes",
+        "legs",
+        "hands",
+        "ears"
+      ],
+      "a": "hands",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Water is very important for our life. We can find it in rivers and lakes. There are many rivers around the world. The Nile River is one of the longest rivers around the world. Plants need water to grow. Animals look for water to stay alive. We should protect the river. Water is important for drinking and farming. The Nile River is a vital water resource. The Nile helps us grow crops like cotton and wheat. People drink water when they are thirsty. Without water life would stop. Water has no shape, but it can shape the world. It never stops moving. Water sometimes floods and sometimes freezes.” People drink water when they are ___.",
+      "options": [
+        "excited",
+        "thirsty",
+        "happy",
+        "hungry"
+      ],
+      "a": "thirsty",
+      "tag": "Reading"
+    },
+    {
+      "q": "I meet my friends and play video games in the ___.",
+      "options": [
+        "barn",
+        "community center",
+        "cottage",
+        "hut"
+      ],
+      "a": "community center",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Snakes often eat small animals like ___ or lizards.",
+      "options": [
+        "rats",
+        "hippos",
+        "camels",
+        "lions"
+      ],
+      "a": "rats",
+      "tag": "Vocabulary"
+    }
+  ],
+  "2": [
+    {
+      "q": "___ is a large amount of water covering dry land.",
+      "options": [
+        "Drought",
+        "Flood",
+        "Wildfire",
+        "Sandstorm"
+      ],
+      "a": "Flood",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The opposite of the word “non-renewable” is ___.",
+      "options": [
+        "new",
+        "renewable",
+        "bad",
+        "sad"
+      ],
+      "a": "renewable",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "You can buy fresh bread and cakes from the ___.",
+      "options": [
+        "restaurant",
+        "coffee shop",
+        "bakery",
+        "theme park"
+      ],
+      "a": "bakery",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "He works as a chef in a big ___.",
+      "options": [
+        "restaurant",
+        "museum",
+        "playground",
+        "garden"
+      ],
+      "a": "restaurant",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Hany was born ___ April.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "for"
+      ],
+      "a": "in",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “The little digger watched the big ship get stuck in the thick mud while trying to (1) ___ its cargo. Other (2) ___ tried to help but had to give up. The small digger didn’t (3) ___ and worked hard, clearing a (4) ___ around the ship. Its determination showed that even small helpers can solve big problems.” Complete (3): The small digger didn’t ___ and worked hard, clearing a ___ around the ship.",
+      "options": [
+        "dig",
+        "load",
+        "give up",
+        "path",
+        "machines"
+      ],
+      "a": "give up",
+      "tag": "Reading"
+    },
+    {
+      "q": "The heart is a strong ___ that keeps us alive.",
+      "options": [
+        "tool",
+        "muscle",
+        "machine",
+        "tongue"
+      ],
+      "a": "muscle",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Something that is not thin is ___.",
+      "options": [
+        "thick",
+        "hard",
+        "sad",
+        "muddy"
+      ],
+      "a": "thick",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I saw a deep ___ that was full of water last week.",
+      "options": [
+        "tool",
+        "well",
+        "frog",
+        "sun"
+      ],
+      "a": "well",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I visit my grandparents ___ Saturday.",
+      "options": [
+        "off",
+        "at",
+        "in",
+        "on"
+      ],
+      "a": "on",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “This week, we learn about natural resources at school. Natural (1) ___ are things that we find in nature and help us in our daily (2) ___. Water, soil, minerals, wind and fossil (3) ___ are natural resources. Natural resources are very (4) ___, so we must use them wisely.” Complete (4): Natural resources are very ___, so we must use them wisely.",
+      "options": [
+        "resources",
+        "dangerous",
+        "fuels",
+        "important",
+        "lives"
+      ],
+      "a": "important",
+      "tag": "Reading"
+    },
+    {
+      "q": "The tree had a thick ___ that supported its branches.",
+      "options": [
+        "leaf",
+        "crown",
+        "wing",
+        "trunk"
+      ],
+      "a": "trunk",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The city is designed as a ___ place with advanced technology and modern systems.",
+      "options": [
+        "very old",
+        "poorly planned",
+        "very smart",
+        "unsafe"
+      ],
+      "a": "very smart",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The two frogs were ___ and searching for a safe home.",
+      "options": [
+        "catching",
+        "feeding",
+        "resting",
+        "leaping"
+      ],
+      "a": "leaping",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "True or False: The Nile is the most important water source in Egypt.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The New Administrative Capital is a very smart city designed for the future. It helps reduce (1) ___ in Cairo. Many (2) ___ offices will move there. The famous Iconic (3) ___ will be built using strong (4) ___.” Complete (3): The famous Iconic ___ will be built using strong ___.",
+      "options": [
+        "steel",
+        "government",
+        "Capital",
+        "crowding",
+        "Tower"
+      ],
+      "a": "Tower",
+      "tag": "Reading"
+    },
+    {
+      "q": "True or False: The Nile helps us grow crops.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "___ fast food every day is an unhealthy habit.",
+      "options": [
+        "Baking",
+        "Frying",
+        "Grilling",
+        "Eating"
+      ],
+      "a": "Eating",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Humans need water, food and air to ___.",
+      "options": [
+        "swim",
+        "harm",
+        "leave",
+        "survive"
+      ],
+      "a": "survive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Youssef: I really loved our science lesson today. Mazen: Great! What was it about? Youssef: It was about (1) ___ in Egypt. Mazen: What minerals can we (2) ___ in Egypt? Youssef: Gold and (3) ___. Mazen: What are these minerals used for? Youssef: They are used for making (4) ___ and buildings.” Complete (1): Youssef: It was about ___ in Egypt.",
+      "options": [
+        "jewelry",
+        "find",
+        "iron",
+        "minerals"
+      ],
+      "a": "minerals",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Nada: What is your favorite place in your neighborhood? Salma: My favorite place is the (1) ___. Nada: Why do you like the coffee shop? Salma: I like it because it’s so (2) ___. Nada: What do you like to (3) ___ at the coffee shop? Salma: I like to have coffee and (4) ___.” Complete (1): Salma: My favorite place is the ___.",
+      "options": [
+        "relaxing",
+        "coffee shop",
+        "cake",
+        "have"
+      ],
+      "a": "coffee shop",
+      "tag": "Reading"
+    },
+    {
+      "q": "I heard about the flood ___ the news.",
+      "options": [
+        "for",
+        "out",
+        "of",
+        "on"
+      ],
+      "a": "on",
+      "tag": "Grammar"
+    },
+    {
+      "q": "I read every day to ___ my knowledge.",
+      "options": [
+        "reduce",
+        "increase",
+        "lose",
+        "beat"
+      ],
+      "a": "increase",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I travel to Aswan ___ February.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "behind"
+      ],
+      "a": "in",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Water is very important for our life. We can find it in rivers and lakes. There are many rivers around the world. The Nile River is one of the longest rivers around the world. Plants need water to grow. Animals look for water to stay alive. We should protect the river. Water is important for drinking and farming. The Nile River is a vital water resource. The Nile helps us grow crops like cotton and wheat. People drink water when they are thirsty. Without water life would stop. Water has no shape, but it can shape the world. It never stops moving. Water sometimes floods and sometimes freezes.” True or False: The Nile River is one of the longest rivers in the world.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Yesterday, I went to the bakery to buy some bread, then visited a (1) ___ for a cup of tea. In the evening, my friends and I met at a sports (2) ___ and later we had dinner at a nice (3) ___ near the (4) ___.” Complete (3): In the evening, my friends and I met at a sports ___ and later we had dinner at a nice ___ near the ___.",
+      "options": [
+        "restaurant",
+        "club",
+        "bakery",
+        "coffee shop",
+        "eat"
+      ],
+      "a": "restaurant",
+      "tag": "Reading"
+    },
+    {
+      "q": "The big ship got ___ in the thick, heavy mud.",
+      "options": [
+        "worried",
+        "stuck",
+        "scared",
+        "fertile"
+      ],
+      "a": "stuck",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Egypt builds new cities almost everywhere. My family and I live in the New Administrative Capital, 45 km east of Cairo. The city has green (1) ___ everywhere. It has also the (2) ___ building in Africa, the Iconic Tower, and a new airport. The Iconic (3) ___ is made of strong glass and (4) ___. It’s really wonderful.” Complete (1): The city has green ___ everywhere.",
+      "options": [
+        "steel",
+        "tallest",
+        "areas",
+        "Tower",
+        "plastic"
+      ],
+      "a": "areas",
+      "tag": "Reading"
+    },
+    {
+      "q": "Taking time to relax and sleep well is good for your ___.",
+      "options": [
+        "lunch box",
+        "bicycle",
+        "washing machine",
+        "mental health"
+      ],
+      "a": "mental health",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My cousin ___ excited about traveling to Aswan last Friday.",
+      "options": [
+        "is",
+        "were",
+        "was",
+        "are"
+      ],
+      "a": "was",
+      "tag": "Grammar"
+    }
+  ],
+  "3": [
+    {
+      "q": "Read: “Deep under the earth, we discover valuable mineral resources. (1) ___ is used for beautiful jewelry, while diamond is even more valuable. Copper helps carry electricity, and (2) ___ is super strong for buildings. Since these minerals are (3) ___ and take millions of years to form, we must use them (4) ___ and avoid waste.” Complete (2): Copper helps carry electricity, and ___ is super strong for buildings.",
+      "options": [
+        "Gold",
+        "non-renewable",
+        "iron",
+        "earth",
+        "wisely"
+      ],
+      "a": "iron",
+      "tag": "Reading"
+    },
+    {
+      "q": "The ___ says we need 3 cups of milk.",
+      "options": [
+        "picture",
+        "recipe",
+        "country",
+        "story"
+      ],
+      "a": "recipe",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We waited for our flight at the ___.",
+      "options": [
+        "hospital",
+        "school",
+        "market",
+        "airport"
+      ],
+      "a": "airport",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "True or False: The Nile gives us water for drinking and farming.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "My mother bought ___ bottles of water last week.",
+      "options": [
+        "a",
+        "some",
+        "an",
+        "any"
+      ],
+      "a": "some",
+      "tag": "Grammar"
+    },
+    {
+      "q": "The weather is cold ___ January.",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "to"
+      ],
+      "a": "in",
+      "tag": "Grammar"
+    },
+    {
+      "q": "He ___ for the exams last week.",
+      "options": [
+        "studied",
+        "to study",
+        "studies",
+        "study"
+      ],
+      "a": "studied",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Football is more popular ___ tennis.",
+      "options": [
+        "than",
+        "that",
+        "their",
+        "then"
+      ],
+      "a": "than",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Nada: What is your favorite place in your neighborhood? Salma: My favorite place is the (1) ___. Nada: Why do you like the coffee shop? Salma: I like it because it’s so (2) ___. Nada: What do you like to (3) ___ at the coffee shop? Salma: I like to have coffee and (4) ___.” Complete (4): Salma: I like to have coffee and ___.",
+      "options": [
+        "relaxing",
+        "coffee shop",
+        "cake",
+        "have"
+      ],
+      "a": "cake",
+      "tag": "Reading"
+    },
+    {
+      "q": "Iron is ___ than plastic.",
+      "options": [
+        "strong",
+        "the strong",
+        "stronger",
+        "strongest"
+      ],
+      "a": "stronger",
+      "tag": "Grammar"
+    },
+    {
+      "q": "It’s important to ___ for your pets every day.",
+      "options": [
+        "ignore",
+        "care",
+        "wait",
+        "play"
+      ],
+      "a": "care",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Which ending does the word “bridge” have?",
+      "options": [
+        "-tch",
+        "-dge",
+        "-igh"
+      ],
+      "a": "-dge",
+      "tag": "Phonics"
+    },
+    {
+      "q": "“Give up” means to ___.",
+      "options": [
+        "try harder",
+        "stop trying",
+        "win a game",
+        "share something"
+      ],
+      "a": "stop trying",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We ___ the Egyptian Museum last week.",
+      "options": [
+        "visiting",
+        "visits",
+        "visited",
+        "visit"
+      ],
+      "a": "visited",
+      "tag": "Grammar"
+    },
+    {
+      "q": "I ___ forget my homework. I’m very careful.",
+      "options": [
+        "never",
+        "always",
+        "often",
+        "sometimes"
+      ],
+      "a": "never",
+      "tag": "Grammar"
+    },
+    {
+      "q": "My brother ___ for his book everywhere, but he didn’t find it.",
+      "options": [
+        "took",
+        "made",
+        "looked",
+        "gave"
+      ],
+      "a": "looked",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Adel: Where do you like to go in your (1) ___? Youssef: I like going to the (2) ___. Adel: What do you do in the club? Youssef: I play (3) ___. Do you want to come with me? Adel: Oh yes! That’s a (4) ___ idea.” Complete (1): Adel: Where do you like to go in your ___?",
+      "options": [
+        "great",
+        "neighborhood",
+        "sports",
+        "club"
+      ],
+      "a": "neighborhood",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Egypt has many important natural resources. The Nile River is a vital (1) ___ source, and our (2) ___ land helps grow cotton. We also find oil and natural (3) ___ underground, which provide electricity. These gifts from nature, including various (4) ___ like gold, they are essential for our country’s development and future.” Complete (4): These gifts from nature, including various ___ like gold, they are essential for our country’s development and future.",
+      "options": [
+        "water",
+        "fertile",
+        "gas",
+        "minerals",
+        "natural"
+      ],
+      "a": "minerals",
+      "tag": "Reading"
+    },
+    {
+      "q": "I saw ___ elephant at the zoo.",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "an"
+      ],
+      "a": "an",
+      "tag": "Grammar"
+    },
+    {
+      "q": "The opposite of the word “easy” is ___.",
+      "options": [
+        "valuable",
+        "hard",
+        "soft",
+        "useful"
+      ],
+      "a": "hard",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We joined a sports ___ in our town.",
+      "options": [
+        "club",
+        "shop",
+        "lake",
+        "shade"
+      ],
+      "a": "club",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "He ___ sleeps late.",
+      "options": [
+        "ever",
+        "doesn’t",
+        "never",
+        "don’t"
+      ],
+      "a": "never",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “I’m Mohamed. I like to go to many places in my (1) ___. I usually go to the (2) ___ with my family. We have fun picking out groceries together. We often go to restaurants for (3) ___. I like going to the (4) ___ for coffee and cakes. It’s so relaxing.” Complete (3): We often go to restaurants for ___.",
+      "options": [
+        "loaves",
+        "coffee shop",
+        "supermarket",
+        "dinner",
+        "neighborhood"
+      ],
+      "a": "dinner",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Egypt has many important natural resources. The Nile River is a vital (1) ___ source, and our (2) ___ land helps grow cotton. We also find oil and natural (3) ___ underground, which provide electricity. These gifts from nature, including various (4) ___ like gold, they are essential for our country’s development and future.” Complete (1): The Nile River is a vital ___ source, and our ___ land helps grow cotton.",
+      "options": [
+        "water",
+        "fertile",
+        "gas",
+        "minerals",
+        "natural"
+      ],
+      "a": "water",
+      "tag": "Reading"
+    },
+    {
+      "q": "My mom ___ cooks delicious food. I love her recipes.",
+      "options": [
+        "always",
+        "never",
+        "rarely",
+        "doesn’t"
+      ],
+      "a": "always",
+      "tag": "Grammar"
+    },
+    {
+      "q": "There is a big park close ___ my school.",
+      "options": [
+        "of",
+        "for",
+        "to",
+        "in"
+      ],
+      "a": "to",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Workers ___ heavy bags on the truck.",
+      "options": [
+        "rush",
+        "load",
+        "bother",
+        "float"
+      ],
+      "a": "load",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Adel: Where do you like to go in your (1) ___? Youssef: I like going to the (2) ___. Adel: What do you do in the club? Youssef: I play (3) ___. Do you want to come with me? Adel: Oh yes! That’s a (4) ___ idea.” Complete (2): Youssef: I like going to the ___.",
+      "options": [
+        "great",
+        "neighborhood",
+        "sports",
+        "club"
+      ],
+      "a": "club",
+      "tag": "Reading"
+    },
+    {
+      "q": "Farmers keep their animals in the ___.",
+      "options": [
+        "barns",
+        "supermarket",
+        "club",
+        "bakery"
+      ],
+      "a": "barns",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "True or False: Water is important for all living things.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    }
+  ],
+  "4": [
+    {
+      "q": "They ___ to Alexandria last summer.",
+      "options": [
+        "travel",
+        "traveled",
+        "traveling",
+        "travels"
+      ],
+      "a": "traveled",
+      "tag": "Grammar"
+    },
+    {
+      "q": "My sister usually ___ to work by bus.",
+      "options": [
+        "goes",
+        "go",
+        "going",
+        "to go"
+      ],
+      "a": "goes",
+      "tag": "Grammar"
+    },
+    {
+      "q": "There aren’t ___ milk left in the fridge.",
+      "options": [
+        "any",
+        "a",
+        "some",
+        "an"
+      ],
+      "a": "any",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “The village is surrounded by green hills and colorful flowers. A small river flows through the center, and children play near its banks. Farmers work in the fields, growing vegetables and fruit. The market is busy on Fridays, with people selling handmade goods. Neighbors share food and stories, making life warm and friendly. The air is fresh, and the nights are full of stars.” The market is busy on ___.",
+      "options": [
+        "Mondays",
+        "Fridays",
+        "Saturdays",
+        "Sundays"
+      ],
+      "a": "Fridays",
+      "tag": "Reading"
+    },
+    {
+      "q": "A train is ___ than a plane.",
+      "options": [
+        "slowest",
+        "slower",
+        "slow",
+        "the slowest"
+      ],
+      "a": "slower",
+      "tag": "Grammar"
+    },
+    {
+      "q": "He trains three times a week at the fitness ___.",
+      "options": [
+        "theme park",
+        "coffee shop",
+        "club",
+        "hospital"
+      ],
+      "a": "club",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We need ___ to light our house.",
+      "options": [
+        "minerals",
+        "soil",
+        "electricity",
+        "wind"
+      ],
+      "a": "electricity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We ate ___ sweets after lunch.",
+      "options": [
+        "any",
+        "a",
+        "an",
+        "some"
+      ],
+      "a": "some",
+      "tag": "Grammar"
+    },
+    {
+      "q": "He ___ a beautiful gift on his birthday last week.",
+      "options": [
+        "get",
+        "gets",
+        "got",
+        "getting"
+      ],
+      "a": "got",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Mineral resources are natural materials found in the earth, like gold, iron, and copper. People use these minerals to make things we need every day, such as buildings, cars, and airplanes. Some minerals, like diamonds, are shiny and used in jewelry, while others, like copper help electricity move through. These resources are very important, but they take a long time to form, so we must use them wisely. Recycling and taking care of nature help protect our mineral resources for the future!” Diamonds are shiny and used in ___.",
+      "options": [
+        "electricity",
+        "pencils",
+        "jewelry",
+        "buildings"
+      ],
+      "a": "jewelry",
+      "tag": "Reading"
+    },
+    {
+      "q": "She ___ her plant, so it dies.",
+      "options": [
+        "always waters",
+        "rarely waters",
+        "waters often",
+        "waters rarely"
+      ],
+      "a": "rarely waters",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “I’m Mohamed. I like to go to many places in my (1) ___. I usually go to the (2) ___ with my family. We have fun picking out groceries together. We often go to restaurants for (3) ___. I like going to the (4) ___ for coffee and cakes. It’s so relaxing.” Complete (4): I like going to the ___ for coffee and cakes.",
+      "options": [
+        "loaves",
+        "coffee shop",
+        "supermarket",
+        "dinner",
+        "neighborhood"
+      ],
+      "a": "coffee shop",
+      "tag": "Reading"
+    },
+    {
+      "q": "The baby slept in a soft and ___ bed.",
+      "options": [
+        "harmful",
+        "noisy",
+        "cozy",
+        "metal"
+      ],
+      "a": "cozy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Water is important for life. We drink water every day to stay healthy. We use water to bathe and keep clean. Plants and animals also need water to survive. But water can cause floods that destroy homes and crops. Water is found in many shapes: clouds, oceans and even tears. We should use water wisely and save it for the future. Water never stops moving. It has no shape, but it can shape the world. Without water, plants and animals would die, humans would face many problems and life would stop.” The general idea of the text is about “___”.",
+      "options": [
+        "Minerals",
+        "Water",
+        "Video games",
+        "Desert"
+      ],
+      "a": "Water",
+      "tag": "Reading"
+    },
+    {
+      "q": "It is ___ nice journey to Aswan.",
+      "options": [
+        "an",
+        "some",
+        "any",
+        "a"
+      ],
+      "a": "a",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Natural gas is used to make ___.",
+      "options": [
+        "fuel",
+        "minerals",
+        "water",
+        "sand"
+      ],
+      "a": "fuel",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My sister always ___ her room.",
+      "options": [
+        "to clean",
+        "cleaning",
+        "cleans",
+        "clean"
+      ],
+      "a": "cleans",
+      "tag": "Grammar"
+    },
+    {
+      "q": "My uncle lives in a small ___.",
+      "options": [
+        "city",
+        "village",
+        "river",
+        "theme park"
+      ],
+      "a": "village",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Yesterday, I ___ my homework after school.",
+      "options": [
+        "do",
+        "did",
+        "does",
+        "doing"
+      ],
+      "a": "did",
+      "tag": "Grammar"
+    },
+    {
+      "q": "True or False: We can use gold to make jewelry.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “I live in an amazing village with my family. We have a great community (1) ___. There, we have restaurants and also a (2) ___. At night, the village is (3) ___. I walk near the fields and look at the (4) ___. My village is a happy place to live in.” Complete (4): I walk near the fields and look at the ___.",
+      "options": [
+        "stars",
+        "busiest",
+        "center",
+        "cinema",
+        "quiet"
+      ],
+      "a": "stars",
+      "tag": "Reading"
+    },
+    {
+      "q": "Ali is ___ selfish. He shares his toys with his friends.",
+      "options": [
+        "always",
+        "never",
+        "usually",
+        "often"
+      ],
+      "a": "never",
+      "tag": "Grammar"
+    },
+    {
+      "q": "The city is more crowded ___ the village.",
+      "options": [
+        "than",
+        "then",
+        "that",
+        "these"
+      ],
+      "a": "than",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “I’m Mohamed. I like to go to many places in my (1) ___. I usually go to the (2) ___ with my family. We have fun picking out groceries together. We often go to restaurants for (3) ___. I like going to the (4) ___ for coffee and cakes. It’s so relaxing.” Complete (2): I usually go to the ___ with my family.",
+      "options": [
+        "loaves",
+        "coffee shop",
+        "supermarket",
+        "dinner",
+        "neighborhood"
+      ],
+      "a": "supermarket",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Last week, a terrible thunderstorm hit our town, with loud lightning and heavy rain. The streets quickly filled with water, causing a (1) ______. We also heard about a spreading (2) ______ in a forest far away, which was very (3) ______. It’s important to know about these extreme weather events to stay (4) ______ indoors.” Complete (1): The streets quickly filled with water, causing a ___.",
+      "options": [
+        "flood",
+        "thunderstorm",
+        "wildfire",
+        "scary",
+        "safe"
+      ],
+      "a": "flood",
+      "tag": "Reading"
+    },
+    {
+      "q": "Nora and Yara always go ___ a walk together.",
+      "options": [
+        "in",
+        "for",
+        "off",
+        "on"
+      ],
+      "a": "for",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Nada: What is your favorite place in your neighborhood? Salma: My favorite place is the (1) ___. Nada: Why do you like the coffee shop? Salma: I like it because it’s so (2) ___. Nada: What do you like to (3) ___ at the coffee shop? Salma: I like to have coffee and (4) ___.” Complete (2): Salma: I like it because it’s so ___.",
+      "options": [
+        "relaxing",
+        "coffee shop",
+        "cake",
+        "have"
+      ],
+      "a": "relaxing",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The little digger watched the big ship get stuck in the thick mud while trying to (1) ___ its cargo. Other (2) ___ tried to help but had to give up. The small digger didn’t (3) ___ and worked hard, clearing a (4) ___ around the ship. Its determination showed that even small helpers can solve big problems.” Complete (4): The small digger didn’t ___ and worked hard, clearing a ___ around the ship.",
+      "options": [
+        "dig",
+        "load",
+        "give up",
+        "path",
+        "machines"
+      ],
+      "a": "path",
+      "tag": "Reading"
+    },
+    {
+      "q": "Iron is less ___ than gold and diamond.",
+      "options": [
+        "expensive",
+        "dangerous",
+        "popular",
+        "important"
+      ],
+      "a": "expensive",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The shop closes ___ midnight.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "a": "at",
+      "tag": "Grammar"
+    }
+  ],
+  "5": [
+    {
+      "q": "Is there ___ water in the bottle?",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "an"
+      ],
+      "a": "any",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Last week, a terrible thunderstorm hit our town, with loud lightning and heavy rain. The streets quickly filled with water, causing a (1) ______. We also heard about a spreading (2) ______ in a forest far away, which was very (3) ______. It’s important to know about these extreme weather events to stay (4) ______ indoors.” Complete (2): We also heard about a spreading ___ in a forest far away, which was very ___.",
+      "options": [
+        "flood",
+        "thunderstorm",
+        "wildfire",
+        "scary",
+        "safe"
+      ],
+      "a": "wildfire",
+      "tag": "Reading"
+    },
+    {
+      "q": "True or False: The land near the Nile is poor.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "False",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “I live in an amazing village with my family. We have a great community (1) ___. There, we have restaurants and also a (2) ___. At night, the village is (3) ___. I walk near the fields and look at the (4) ___. My village is a happy place to live in.” Complete (3): At night, the village is ___.",
+      "options": [
+        "stars",
+        "busiest",
+        "center",
+        "cinema",
+        "quiet"
+      ],
+      "a": "quiet",
+      "tag": "Reading"
+    },
+    {
+      "q": "The Nile is home ___ many different animals.",
+      "options": [
+        "too",
+        "under",
+        "to",
+        "at"
+      ],
+      "a": "to",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Yara is ___ careful than her sister.",
+      "options": [
+        "most",
+        "the most",
+        "more",
+        "many"
+      ],
+      "a": "more",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Last week, a terrible thunderstorm hit our town, with loud lightning and heavy rain. The streets quickly filled with water, causing a (1) ______. We also heard about a spreading (2) ______ in a forest far away, which was very (3) ______. It’s important to know about these extreme weather events to stay (4) ______ indoors.” Complete (3): We also heard about a spreading ___ in a forest far away, which was very ___.",
+      "options": [
+        "flood",
+        "thunderstorm",
+        "wildfire",
+        "scary",
+        "safe"
+      ],
+      "a": "scary",
+      "tag": "Reading"
+    },
+    {
+      "q": "My brother ___ goes to school by car.",
+      "options": [
+        "doesn’t",
+        "never",
+        "don’t",
+        "isn’t"
+      ],
+      "a": "never",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Deep under the earth, we discover valuable mineral resources. (1) ___ is used for beautiful jewelry, while diamond is even more valuable. Copper helps carry electricity, and (2) ___ is super strong for buildings. Since these minerals are (3) ___ and take millions of years to form, we must use them (4) ___ and avoid waste.” Complete (4): Since these minerals are ___ and take millions of years to form, we must use them ___ and avoid waste.",
+      "options": [
+        "Gold",
+        "non-renewable",
+        "iron",
+        "earth",
+        "wisely"
+      ],
+      "a": "wisely",
+      "tag": "Reading"
+    },
+    {
+      "q": "My mother ___ me up early every day.",
+      "options": [
+        "makes",
+        "wakes",
+        "gives",
+        "drives"
+      ],
+      "a": "wakes",
+      "tag": "Grammar"
+    },
+    {
+      "q": "In the village ___, people gather for a friendly meeting.",
+      "options": [
+        "air",
+        "square",
+        "animal",
+        "hill"
+      ],
+      "a": "square",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Last week, a terrible thunderstorm hit our town, with loud lightning and heavy rain. The streets quickly filled with water, causing a (1) ______. We also heard about a spreading (2) ______ in a forest far away, which was very (3) ______. It’s important to know about these extreme weather events to stay (4) ______ indoors.” Complete (4): It’s important to know about these extreme weather events to stay ___ indoors.",
+      "options": [
+        "flood",
+        "thunderstorm",
+        "wildfire",
+        "scary",
+        "safe"
+      ],
+      "a": "safe",
+      "tag": "Reading"
+    },
+    {
+      "q": "The kids had fun on the water rides at the ___.",
+      "options": [
+        "restaurant",
+        "coffee shop",
+        "theme park",
+        "bakery"
+      ],
+      "a": "theme park",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The chair is smaller ___ the table.",
+      "options": [
+        "than",
+        "that",
+        "their",
+        "then"
+      ],
+      "a": "than",
+      "tag": "Grammar"
+    },
+    {
+      "q": "___ lunchtime, I like to watch TV.",
+      "options": [
+        "In",
+        "On",
+        "At",
+        "By"
+      ],
+      "a": "At",
+      "tag": "Grammar"
+    },
+    {
+      "q": "You have to be brave. Don’t ___.",
+      "options": [
+        "try",
+        "load",
+        "give up",
+        "get up"
+      ],
+      "a": "give up",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Huge crocodiles are the kings ___ the Nile.",
+      "options": [
+        "of",
+        "off",
+        "down",
+        "by"
+      ],
+      "a": "of",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “A community is a place where people live together. It can be a big city or a small village. In a city, you find tall buildings, busy streets, and many shops like restaurants and supermarkets. In a village, you find cozy cottages, green fields, and barns. People in villages often know each other well. Whether big or small, every community has places where people can meet, work, and play together.” True or False: A community is a place where people live together.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "Do you have ___ pencils?",
+      "options": [
+        "any",
+        "a",
+        "an",
+        "some"
+      ],
+      "a": "any",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “On a warm morning, the flowers smiled, and the birds sang happily. The (1) ______ shone brightly, making everything look golden. By the afternoon, a hot (2) ______ made people stay inside. At night, the cool (3) ______ returned, and everyone felt comfortable again. Nature’s moods can change from hour to hour. We must take (4) ______ and stay prepared.” Complete (1): The ___ shone brightly, making everything look golden.",
+      "options": [
+        "sun",
+        "farmers",
+        "breeze",
+        "heat wave",
+        "care"
+      ],
+      "a": "sun",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Natural resources are materials we get from nature, such as water, sunlight, soil, and minerals. They are essential for life, helping plants grow, animals survive, and humans meet their needs. If we use them wisely, they will last for future generations. But wasting or damaging them can harm the balance of nature.” The verb “last” means “___”.",
+      "options": [
+        "reduce",
+        "continue",
+        "stop",
+        "make"
+      ],
+      "a": "continue",
+      "tag": "Reading"
+    },
+    {
+      "q": "Last week, we ___ tired after the trip.",
+      "options": [
+        "did",
+        "were",
+        "are",
+        "have"
+      ],
+      "a": "were",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “The little digger watched the big ship get stuck in the thick mud while trying to (1) ___ its cargo. Other (2) ___ tried to help but had to give up. The small digger didn’t (3) ___ and worked hard, clearing a (4) ___ around the ship. Its determination showed that even small helpers can solve big problems.” Complete (2): Other ___ tried to help but had to give up.",
+      "options": [
+        "dig",
+        "load",
+        "give up",
+        "path",
+        "machines"
+      ],
+      "a": "machines",
+      "tag": "Reading"
+    },
+    {
+      "q": "The ___ serves delicious pasta dishes.",
+      "options": [
+        "library",
+        "restaurant",
+        "bakery",
+        "theme park"
+      ],
+      "a": "restaurant",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Water is very important for our life. We can find it in rivers and lakes. There are many rivers around the world. The Nile River is one of the longest rivers around the world. Plants need water to grow. Animals look for water to stay alive. We should protect the river. Water is important for drinking and farming. The Nile River is a vital water resource. The Nile helps us grow crops like cotton and wheat. People drink water when they are thirsty. Without water life would stop. Water has no shape, but it can shape the world. It never stops moving. Water sometimes floods and sometimes freezes.” The Nile helps grow ___ like cotton and wheat.",
+      "options": [
+        "insects",
+        "animals",
+        "birds",
+        "crops"
+      ],
+      "a": "crops",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “On a warm morning, the flowers smiled, and the birds sang happily. The (1) ______ shone brightly, making everything look golden. By the afternoon, a hot (2) ______ made people stay inside. At night, the cool (3) ______ returned, and everyone felt comfortable again. Nature’s moods can change from hour to hour. We must take (4) ______ and stay prepared.” Complete (2): By the afternoon, a hot ___ made people stay inside.",
+      "options": [
+        "sun",
+        "farmers",
+        "breeze",
+        "heat wave",
+        "care"
+      ],
+      "a": "heat wave",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The Nile River is full of life! You can see large (1) ______ that (2) ______ fish and other animals. Tiny (3) ______ fly near the water, and small fish eat green (4) ______. It’s a busy place where every creature plays a part. Protecting the river helps all these amazing animals survive.” Complete (1): You can see large ___ that ___ fish and other animals.",
+      "options": [
+        "crocodiles",
+        "Nile",
+        "birds",
+        "hunt",
+        "water weeds"
+      ],
+      "a": "crocodiles",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Ziad is my cousin. He lives in a beautiful village. The village is small, but it is full of life and friendly people. Ziad lives with his family in a cozy cottage in the middle of the village. Every morning, he hears birds singing. The air is always fresh and the view is peaceful. The main square is the busiest part of Ziad’s village. On Saturdays, people meet there to shop at the market.” Ziad lives with his family in a cozy ___.",
+      "options": [
+        "cottage",
+        "cave",
+        "camp",
+        "tent"
+      ],
+      "a": "cottage",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Youssef: I really loved our science lesson today. Mazen: Great! What was it about? Youssef: It was about (1) ___ in Egypt. Mazen: What minerals can we (2) ___ in Egypt? Youssef: Gold and (3) ___. Mazen: What are these minerals used for? Youssef: They are used for making (4) ___ and buildings.” Complete (4): Youssef: They are used for making ___ and buildings.",
+      "options": [
+        "jewelry",
+        "find",
+        "iron",
+        "minerals"
+      ],
+      "a": "jewelry",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Playing sports is very important for me. I play (1) ______ regularly with my friends. Sports make my (2) ______ strong and help my muscles (3) ______. Swimming also (4) ______ our whole body. It makes our lungs strong.” Complete (1): I play ___ regularly with my friends.",
+      "options": [
+        "grow",
+        "helps",
+        "heart",
+        "lose",
+        "football"
+      ],
+      "a": "football",
+      "tag": "Reading"
+    }
+  ],
+  "6": [
+    {
+      "q": "Read: “Under the earth, we find precious materials called mineral resources. These resources are very (1) ___ in our daily lives. They include gold, (2) ___, copper, and iron. Each (3) ___ has its special qualities. All minerals are non-renewable, so we should use them wisely. (4) ___ work hard to get these resources from underground.” Complete (2): They include gold, ___, copper, and iron.",
+      "options": [
+        "diamond",
+        "dig",
+        "important",
+        "mineral",
+        "Miners"
+      ],
+      "a": "diamond",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Playing sports is very important for me. I play (1) ______ regularly with my friends. Sports make my (2) ______ strong and help my muscles (3) ______. Swimming also (4) ______ our whole body. It makes our lungs strong.” Complete (2): Sports make my ___ strong and help my muscles ___.",
+      "options": [
+        "grow",
+        "helps",
+        "heart",
+        "lose",
+        "football"
+      ],
+      "a": "heart",
+      "tag": "Reading"
+    },
+    {
+      "q": "There is a market in the main ___ of the city.",
+      "options": [
+        "barn",
+        "school",
+        "hospital",
+        "square"
+      ],
+      "a": "square",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "___ is a soft, white plant that is used to make fabric.",
+      "options": [
+        "Plastic",
+        "Glass",
+        "Leather",
+        "Cotton"
+      ],
+      "a": "Cotton",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "At the ___, you can go on rides.",
+      "options": [
+        "restaurant",
+        "hospital",
+        "market",
+        "theme park"
+      ],
+      "a": "theme park",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “The Nile River is full of life! You can see large (1) ______ that (2) ______ fish and other animals. Tiny (3) ______ fly near the water, and small fish eat green (4) ______. It’s a busy place where every creature plays a part. Protecting the river helps all these amazing animals survive.” Complete (2): You can see large ___ that ___ fish and other animals.",
+      "options": [
+        "crocodiles",
+        "Nile",
+        "birds",
+        "hunt",
+        "water weeds"
+      ],
+      "a": "hunt",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “On a warm morning, the flowers smiled, and the birds sang happily. The (1) ______ shone brightly, making everything look golden. By the afternoon, a hot (2) ______ made people stay inside. At night, the cool (3) ______ returned, and everyone felt comfortable again. Nature’s moods can change from hour to hour. We must take (4) ______ and stay prepared.” Complete (3): At night, the cool ___ returned, and everyone felt comfortable again.",
+      "options": [
+        "sun",
+        "farmers",
+        "breeze",
+        "heat wave",
+        "care"
+      ],
+      "a": "breeze",
+      "tag": "Reading"
+    },
+    {
+      "q": "True or False: Minerals help our country grow.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Yesterday, I went to the bakery to buy some bread, then visited a (1) ___ for a cup of tea. In the evening, my friends and I met at a sports (2) ___ and later we had dinner at a nice (3) ___ near the (4) ___.” Complete (1): Yesterday, I went to the bakery to buy some bread, then visited a ___ for a cup of tea.",
+      "options": [
+        "restaurant",
+        "club",
+        "bakery",
+        "coffee shop",
+        "eat"
+      ],
+      "a": "coffee shop",
+      "tag": "Reading"
+    },
+    {
+      "q": "I like to relax ___ the evening.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "of"
+      ],
+      "a": "in",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Playing sports is very important for me. I play (1) ______ regularly with my friends. Sports make my (2) ______ strong and help my muscles (3) ______. Swimming also (4) ______ our whole body. It makes our lungs strong.” Complete (3): Sports make my ___ strong and help my muscles ___.",
+      "options": [
+        "grow",
+        "helps",
+        "heart",
+        "lose",
+        "football"
+      ],
+      "a": "grow",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The Nile River is full of life! You can see large (1) ______ that (2) ______ fish and other animals. Tiny (3) ______ fly near the water, and small fish eat green (4) ______. It’s a busy place where every creature plays a part. Protecting the river helps all these amazing animals survive.” Complete (3): Tiny ___ fly near the water, and small fish eat green ___.",
+      "options": [
+        "crocodiles",
+        "Nile",
+        "birds",
+        "hunt",
+        "water weeds"
+      ],
+      "a": "birds",
+      "tag": "Reading"
+    },
+    {
+      "q": "Copper is a strong metal used for ___.",
+      "options": [
+        "cars",
+        "jewelry",
+        "electrical wires",
+        "bridges"
+      ],
+      "a": "electrical wires",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “On a warm morning, the flowers smiled, and the birds sang happily. The (1) ______ shone brightly, making everything look golden. By the afternoon, a hot (2) ______ made people stay inside. At night, the cool (3) ______ returned, and everyone felt comfortable again. Nature’s moods can change from hour to hour. We must take (4) ______ and stay prepared.” Complete (4): We must take ___ and stay prepared.",
+      "options": [
+        "sun",
+        "farmers",
+        "breeze",
+        "heat wave",
+        "care"
+      ],
+      "a": "care",
+      "tag": "Reading"
+    },
+    {
+      "q": "I think chicken is more delicious ___ meat.",
+      "options": [
+        "then",
+        "they",
+        "that",
+        "than"
+      ],
+      "a": "than",
+      "tag": "Grammar"
+    },
+    {
+      "q": "True or False: There is a market in the main square.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "She ___ traveling by plane. She is scared of heights.",
+      "options": [
+        "misplaced",
+        "dislikes",
+        "bicycle",
+        "misspell"
+      ],
+      "a": "dislikes",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Let’s go to the park ___ Friday.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "a": "on",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Playing sports is very important for me. I play (1) ______ regularly with my friends. Sports make my (2) ______ strong and help my muscles (3) ______. Swimming also (4) ______ our whole body. It makes our lungs strong.” Complete (4): Swimming also ___ our whole body.",
+      "options": [
+        "grow",
+        "helps",
+        "heart",
+        "lose",
+        "football"
+      ],
+      "a": "helps",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “One summer, the weather became extremely hot. The sun was strong, and the (1) ______ started to dry up. The frogs got (2) ______. They knew they couldn’t (3) ______ in the pond any longer because there wasn’t enough water for them. They decided to leave the pond for a new home where they could live (4) ______.” Complete (1): The sun was strong, and the ___ started to dry up.",
+      "options": [
+        "stay",
+        "worried",
+        "pond",
+        "safely",
+        "dry"
+      ],
+      "a": "pond",
+      "tag": "Reading"
+    },
+    {
+      "q": "Which ending does the word “bright” have?",
+      "options": [
+        "-tch",
+        "-dge",
+        "-igh"
+      ],
+      "a": "-igh",
+      "tag": "Phonics"
+    },
+    {
+      "q": "Read: “Iron is a super strong metal. So it is perfect for making cars, ships, and airplanes. It is also used in buildings and bridges. However, iron is less expensive than gold and diamond. Iron is found in Egypt. It is a non-renewable resource. We should use it wisely.” The general idea of the text is about “___”.",
+      "options": [
+        "Iron",
+        "Gold",
+        "Buildings",
+        "Deserts"
+      ],
+      "a": "Iron",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The Nile River is full of life! You can see large (1) ______ that (2) ______ fish and other animals. Tiny (3) ______ fly near the water, and small fish eat green (4) ______. It’s a busy place where every creature plays a part. Protecting the river helps all these amazing animals survive.” Complete (4): Tiny ___ fly near the water, and small fish eat green ___.",
+      "options": [
+        "crocodiles",
+        "Nile",
+        "birds",
+        "hunt",
+        "water weeds"
+      ],
+      "a": "water weeds",
+      "tag": "Reading"
+    },
+    {
+      "q": "Diamond is a rare ___ resource.",
+      "options": [
+        "plant",
+        "mineral",
+        "wire",
+        "building"
+      ],
+      "a": "mineral",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The New Administrative ___ helps reduce crowding in Cairo.",
+      "options": [
+        "River",
+        "Lake",
+        "Capital",
+        "Tower"
+      ],
+      "a": "Capital",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “One summer, the weather became extremely hot. The sun was strong, and the (1) ______ started to dry up. The frogs got (2) ______. They knew they couldn’t (3) ______ in the pond any longer because there wasn’t enough water for them. They decided to leave the pond for a new home where they could live (4) ______.” Complete (2): The frogs got ___.",
+      "options": [
+        "stay",
+        "worried",
+        "pond",
+        "safely",
+        "dry"
+      ],
+      "a": "worried",
+      "tag": "Reading"
+    },
+    {
+      "q": "Diamond is ___. It costs much money.",
+      "options": [
+        "valuable",
+        "cheap",
+        "renewable",
+        "delicious"
+      ],
+      "a": "valuable",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Amr loves to have fun with his friends at the ___.",
+      "options": [
+        "hospital",
+        "club",
+        "supermarket",
+        "school"
+      ],
+      "a": "club",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “My little sister likes animals so much. She has a lot of pictures of (1) ______ in her room. She knows a lot of information about each animal. She prefers (2) ______ animals so much. Her favorite animal is the (3) ______. Camels can live for a long time without water. They eat (4) ______ to stay strong.” Complete (1): She has a lot of pictures of ___ in her room.",
+      "options": [
+        "plants",
+        "birds",
+        "camel",
+        "animals",
+        "desert"
+      ],
+      "a": "animals",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Deep under the earth, we discover valuable mineral resources. (1) ___ is used for beautiful jewelry, while diamond is even more valuable. Copper helps carry electricity, and (2) ___ is super strong for buildings. Since these minerals are (3) ___ and take millions of years to form, we must use them (4) ___ and avoid waste.” Complete (3): Since these minerals are ___ and take millions of years to form, we must use them ___ and avoid waste.",
+      "options": [
+        "Gold",
+        "non-renewable",
+        "iron",
+        "earth",
+        "wisely"
+      ],
+      "a": "non-renewable",
+      "tag": "Reading"
+    }
+  ],
+  "7": [
+    {
+      "q": "Read: “My mother works as a nurse in a big hospital. My father is a (1) ______. They are (2) ______ workers. Their (3) ______ are important as they help people in (4) ______. I’m so proud of them.” Complete (1): My father is a ___.",
+      "options": [
+        "jobs",
+        "healthcare",
+        "market",
+        "paramedic",
+        "emergencies"
+      ],
+      "a": "paramedic",
+      "tag": "Reading"
+    },
+    {
+      "q": "Which ending does the word “match” have?",
+      "options": [
+        "-tch",
+        "-dge",
+        "-igh"
+      ],
+      "a": "-tch",
+      "tag": "Phonics"
+    },
+    {
+      "q": "Read: “One summer, the weather became extremely hot. The sun was strong, and the (1) ______ started to dry up. The frogs got (2) ______. They knew they couldn’t (3) ______ in the pond any longer because there wasn’t enough water for them. They decided to leave the pond for a new home where they could live (4) ______.” Complete (3): They knew they couldn’t ___ in the pond any longer because there wasn’t enough water for them.",
+      "options": [
+        "stay",
+        "worried",
+        "pond",
+        "safely",
+        "dry"
+      ],
+      "a": "stay",
+      "tag": "Reading"
+    },
+    {
+      "q": "Don’t ___ water. It’s very important.",
+      "options": [
+        "use",
+        "shape",
+        "save",
+        "waste"
+      ],
+      "a": "waste",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “My little sister likes animals so much. She has a lot of pictures of (1) ______ in her room. She knows a lot of information about each animal. She prefers (2) ______ animals so much. Her favorite animal is the (3) ______. Camels can live for a long time without water. They eat (4) ______ to stay strong.” Complete (2): She prefers ___ animals so much.",
+      "options": [
+        "plants",
+        "birds",
+        "camel",
+        "animals",
+        "desert"
+      ],
+      "a": "desert",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The New Administrative Capital is a very smart city designed for the future. It helps reduce (1) ___ in Cairo. Many (2) ___ offices will move there. The famous Iconic (3) ___ will be built using strong (4) ___.” Complete (1): It helps reduce ___ in Cairo.",
+      "options": [
+        "steel",
+        "government",
+        "Capital",
+        "crowding",
+        "Tower"
+      ],
+      "a": "crowding",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “My mother works as a nurse in a big hospital. My father is a (1) ______. They are (2) ______ workers. Their (3) ______ are important as they help people in (4) ______. I’m so proud of them.” Complete (2): They are ___ workers.",
+      "options": [
+        "jobs",
+        "healthcare",
+        "market",
+        "paramedic",
+        "emergencies"
+      ],
+      "a": "healthcare",
+      "tag": "Reading"
+    },
+    {
+      "q": "This T-shirt is made of ___.",
+      "options": [
+        "oil",
+        "cotton",
+        "iron",
+        "electricity"
+      ],
+      "a": "cotton",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The children enjoyed playing in the ___ last weekend.",
+      "options": [
+        "café",
+        "supermarket",
+        "theme park",
+        "restaurant"
+      ],
+      "a": "theme park",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “One summer, the weather became extremely hot. The sun was strong, and the (1) ______ started to dry up. The frogs got (2) ______. They knew they couldn’t (3) ______ in the pond any longer because there wasn’t enough water for them. They decided to leave the pond for a new home where they could live (4) ______.” Complete (4): They decided to leave the pond for a new home where they could live ___.",
+      "options": [
+        "stay",
+        "worried",
+        "pond",
+        "safely",
+        "dry"
+      ],
+      "a": "safely",
+      "tag": "Reading"
+    },
+    {
+      "q": "Airplanes are ___ than trains.",
+      "options": [
+        "fastest",
+        "faster",
+        "as fast",
+        "fast"
+      ],
+      "a": "faster",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “I live in an amazing village with my family. We have a great community (1) ___. There, we have restaurants and also a (2) ___. At night, the village is (3) ___. I walk near the fields and look at the (4) ___. My village is a happy place to live in.” Complete (2): There, we have restaurants and also a ___.",
+      "options": [
+        "stars",
+        "busiest",
+        "center",
+        "cinema",
+        "quiet"
+      ],
+      "a": "cinema",
+      "tag": "Reading"
+    },
+    {
+      "q": "Check your homework, so you don’t ___ any words.",
+      "options": [
+        "misplaced",
+        "dislikes",
+        "bicycle",
+        "misspell"
+      ],
+      "a": "misspell",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “My mother works as a nurse in a big hospital. My father is a (1) ______. They are (2) ______ workers. Their (3) ______ are important as they help people in (4) ______. I’m so proud of them.” Complete (3): Their ___ are important as they help people in ___.",
+      "options": [
+        "jobs",
+        "healthcare",
+        "market",
+        "paramedic",
+        "emergencies"
+      ],
+      "a": "jobs",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Once upon a time, in a cozy little house, lived a girl named Lily. One sunny morning, Lily looked out of her window and saw something strange. Big, fluffy clouds were floating upside down! ‘Oh no!’ she cried. ‘How will my flowers get sunshine if the clouds are upside down?’\nLily thought hard. She remembered her grandma saying that sometimes, a gentle whisper could fix things. So, Lily opened her window and whispered, ‘Please, dear clouds, turn right side up!’ One by one, they turned over, showing their bright, sunny sides. Lily clapped her hands with joy. Lily knew that even big problems could be solved with a little bit of kindness and a gentle whisper.” Big ___ could be solved with a little bit of kindness.",
+      "options": [
+        "effects",
+        "problems",
+        "sides",
+        "areas"
+      ],
+      "a": "problems",
+      "tag": "Reading"
+    },
+    {
+      "q": "He lives in a ___ surrounded by flowers and trees.",
+      "options": [
+        "cottage",
+        "desert",
+        "hill",
+        "mall"
+      ],
+      "a": "cottage",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “My little sister likes animals so much. She has a lot of pictures of (1) ______ in her room. She knows a lot of information about each animal. She prefers (2) ______ animals so much. Her favorite animal is the (3) ______. Camels can live for a long time without water. They eat (4) ______ to stay strong.” Complete (3): Her favorite animal is the ___.",
+      "options": [
+        "plants",
+        "birds",
+        "camel",
+        "animals",
+        "desert"
+      ],
+      "a": "camel",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The little digger watched the big ship get stuck in the thick mud while trying to (1) ___ its cargo. Other (2) ___ tried to help but had to give up. The small digger didn’t (3) ___ and worked hard, clearing a (4) ___ around the ship. Its determination showed that even small helpers can solve big problems.” Complete (1): The little digger watched the big ship get stuck in the thick mud while trying to ___ its cargo.",
+      "options": [
+        "dig",
+        "load",
+        "give up",
+        "path",
+        "machines"
+      ],
+      "a": "load",
+      "tag": "Reading"
+    },
+    {
+      "q": "My dad always comes back home ___ the evening.",
+      "options": [
+        "with",
+        "on",
+        "in",
+        "at"
+      ],
+      "a": "in",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Once upon a time, there was a very big ship which sailed across the ocean. It was huge. It was proud of its size and strength. One morning, the ship came close to the shore, but it got stuck in the heavy mud. All big machines tried to help, but they failed. A small digger was the only one that could help it.” The big ___ failed to help the big ship.",
+      "options": [
+        "digger",
+        "machines",
+        "trucks",
+        "shore"
+      ],
+      "a": "machines",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Once upon a time, in a cozy little house, lived a girl named Lily. One sunny morning, Lily looked out of her window and saw something strange. Big, fluffy clouds were floating upside down! ‘Oh no!’ she cried. ‘How will my flowers get sunshine if the clouds are upside down?’\nLily thought hard. She remembered her grandma saying that sometimes, a gentle whisper could fix things. So, Lily opened her window and whispered, ‘Please, dear clouds, turn right side up!’ One by one, they turned over, showing their bright, sunny sides. Lily clapped her hands with joy. Lily knew that even big problems could be solved with a little bit of kindness and a gentle whisper.” The word ‘fix’ means ‘___’.",
+      "options": [
+        "look",
+        "smile",
+        "damage",
+        "solve"
+      ],
+      "a": "solve",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “My little sister likes animals so much. She has a lot of pictures of (1) ______ in her room. She knows a lot of information about each animal. She prefers (2) ______ animals so much. Her favorite animal is the (3) ______. Camels can live for a long time without water. They eat (4) ______ to stay strong.” Complete (4): They eat ___ to stay strong.",
+      "options": [
+        "plants",
+        "birds",
+        "camel",
+        "animals",
+        "desert"
+      ],
+      "a": "plants",
+      "tag": "Reading"
+    },
+    {
+      "q": "Which ending does the word “fridge” have?",
+      "options": [
+        "-tch",
+        "-dge",
+        "-igh"
+      ],
+      "a": "-dge",
+      "tag": "Phonics"
+    },
+    {
+      "q": "Read: “Deep under the earth, we discover valuable mineral resources. (1) ___ is used for beautiful jewelry, while diamond is even more valuable. Copper helps carry electricity, and (2) ___ is super strong for buildings. Since these minerals are (3) ___ and take millions of years to form, we must use them (4) ___ and avoid waste.” Complete (1): ___ is used for beautiful jewelry, while diamond is even more valuable.",
+      "options": [
+        "Gold",
+        "non-renewable",
+        "iron",
+        "earth",
+        "wisely"
+      ],
+      "a": "Gold",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “My mother works as a nurse in a big hospital. My father is a (1) ______. They are (2) ______ workers. Their (3) ______ are important as they help people in (4) ______. I’m so proud of them.” Complete (4): Their ___ are important as they help people in ___.",
+      "options": [
+        "jobs",
+        "healthcare",
+        "market",
+        "paramedic",
+        "emergencies"
+      ],
+      "a": "emergencies",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “I am water. You might see me in a (1) ___, a river, a cloud or a tear. I can be quiet and still, or wild and crashing. I sleep in (2) ___ and dance in the rain. People drink me when they’re (3) ___, bathe in me when they’re dirty. Plants need me, (4) ___ search for me, and without me life would stop.” Complete (2): I sleep in ___ and dance in the rain.",
+      "options": [
+        "thirsty",
+        "glass",
+        "rain",
+        "animals",
+        "lakes"
+      ],
+      "a": "lakes",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Omar and Tamer are friends. They live in the same neighborhood. There are many interesting places in their neighborhood. There is a big restaurant. Every Sunday, Omar and his family go to this restaurant to have dinner together. The supermarket and the bakery are two famous places in their neighborhood. Tamer and his brother always have fun picking out groceries at the supermarket. The bakery is Omar’s favorite place. He loves the smell of fresh bread. He always buys some fresh loaves of bread for breakfast.” Tamer goes to the supermarket with his ___.",
+      "options": [
+        "cousin",
+        "friend",
+        "brother",
+        "father"
+      ],
+      "a": "brother",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Tom was a young boy. He was interested in trees and plants. He had a lot of trees in his garden. Tom’s favorite tree was the apple tree. It was a very big and strong tree. Tom used the tree for everything. He made crowns from its leaves. He ate its delicious apples. He rested in its shade and climbed its trunk with his friends. But Tom never thought about the tree’s needs. One day, Tom traveled away and when he came back, the tree was weak. Tom knew that he was selfish, so he decided to take care of the tree.” The word ‘delicious’ means ‘___’.",
+      "options": [
+        "scary",
+        "yummy",
+        "clear",
+        "fun"
+      ],
+      "a": "yummy",
+      "tag": "Reading"
+    },
+    {
+      "q": "My birthday is ___ 22nd March.",
+      "options": [
+        "in",
+        "next",
+        "at",
+        "on"
+      ],
+      "a": "on",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “I’m Adam, and I’d like to share how my habits have changed. In the past, I woke up late on weekends and didn’t exercise much. Now, I wake up early and exercise every morning - it makes me feel strong and happy. I used to watch TV all day, but now I play football with friends every Saturday. Before, I loved chips, burgers, and sweets. Now, I eat more fruits and vegetables, which give me important vitamins. My family’s habits changed too - we grill or bake food instead of frying like we used to do in the past, and we eat dinner early, followed by a walk.” This text is about ‘Adam’s ___’.",
+      "options": [
+        "favorite clothes",
+        "healthy changes",
+        "best friends",
+        "favorite places"
+      ],
+      "a": "healthy changes",
+      "tag": "Reading"
+    }
+  ],
+  "8": [
+    {
+      "q": "A ___ burns through trees and houses.",
+      "options": [
+        "wildfire",
+        "storm",
+        "drought",
+        "flood"
+      ],
+      "a": "wildfire",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Natural resources are materials we get from nature, such as water, sunlight, soil, and minerals. They are essential for life, helping plants grow, animals survive, and humans meet their needs. If we use them wisely, they will last for future generations. But wasting or damaging them can harm the balance of nature.” ___ is a natural resource.",
+      "options": [
+        "Plastic",
+        "Water",
+        "Car",
+        "Chair"
+      ],
+      "a": "Water",
+      "tag": "Reading"
+    },
+    {
+      "q": "___ are natural substances found in the earth.",
+      "options": [
+        "Winds",
+        "Minerals",
+        "Sunlight",
+        "Water"
+      ],
+      "a": "Minerals",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "True or False: Life in a village is noisy.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "False",
+      "tag": "Reading"
+    },
+    {
+      "q": "The city is very ___. It uses technology everywhere.",
+      "options": [
+        "smart",
+        "healthy",
+        "old",
+        "traditional"
+      ],
+      "a": "smart",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Noha is a polite girl. She always speaks in a ___ way.",
+      "options": [
+        "weak",
+        "hard",
+        "gentle",
+        "noisy"
+      ],
+      "a": "gentle",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “I’m Adam, and I’d like to share how my habits have changed. In the past, I woke up late on weekends and didn’t exercise much. Now, I wake up early and exercise every morning - it makes me feel strong and happy. I used to watch TV all day, but now I play football with friends every Saturday. Before, I loved chips, burgers, and sweets. Now, I eat more fruits and vegetables, which give me important vitamins. My family’s habits changed too - we grill or bake food instead of frying like we used to do in the past, and we eat dinner early, followed by a walk.” The opposite of the word ‘late’ is ‘___’.",
+      "options": [
+        "early",
+        "fit",
+        "healthy",
+        "strong"
+      ],
+      "a": "early",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Tom was a young boy. He was interested in trees and plants. He had a lot of trees in his garden. Tom’s favorite tree was the apple tree. It was a very big and strong tree. Tom used the tree for everything. He made crowns from its leaves. He ate its delicious apples. He rested in its shade and climbed its trunk with his friends. But Tom never thought about the tree’s needs. One day, Tom traveled away and when he came back, the tree was weak. Tom knew that he was selfish, so he decided to take care of the tree.” ‘The ___’ can be the best title for the text.",
+      "options": [
+        "Giving tree",
+        "Delicious apples",
+        "Huge trunk",
+        "Strong leaves"
+      ],
+      "a": "Giving tree",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Youssef: I really loved our science lesson today. Mazen: Great! What was it about? Youssef: It was about (1) ___ in Egypt. Mazen: What minerals can we (2) ___ in Egypt? Youssef: Gold and (3) ___. Mazen: What are these minerals used for? Youssef: They are used for making (4) ___ and buildings.” Complete (2): Mazen: What minerals can we ___ in Egypt?",
+      "options": [
+        "jewelry",
+        "find",
+        "iron",
+        "minerals"
+      ],
+      "a": "find",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The New Administrative Capital is a very smart city designed for the future. It helps reduce (1) ___ in Cairo. Many (2) ___ offices will move there. The famous Iconic (3) ___ will be built using strong (4) ___.” Complete (4): The famous Iconic ___ will be built using strong ___.",
+      "options": [
+        "steel",
+        "government",
+        "Capital",
+        "crowding",
+        "Tower"
+      ],
+      "a": "steel",
+      "tag": "Reading"
+    },
+    {
+      "q": "Fruits and vegetables are ___ than sweets and candies.",
+      "options": [
+        "health",
+        "healthier",
+        "as healthy",
+        "healthiest"
+      ],
+      "a": "healthier",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “The city is full of tall buildings, bright lights, and busy streets. Cars, buses, and trains carry people to work and school. There are parks where families relax and large shopping malls with many stores. At night, the streets glow with colorful signs. People from different places live together, making the city lively and exciting.” The city is full of ___.",
+      "options": [
+        "small huts",
+        "tall buildings",
+        "fields",
+        "farms"
+      ],
+      "a": "tall buildings",
+      "tag": "Reading"
+    },
+    {
+      "q": "I always visit my grandparents ___ Fridays.",
+      "options": [
+        "for",
+        "on",
+        "in",
+        "at"
+      ],
+      "a": "on",
+      "tag": "Grammar"
+    },
+    {
+      "q": "The wildfire ___ quickly in the forest.",
+      "options": [
+        "survived",
+        "became",
+        "spread",
+        "protected"
+      ],
+      "a": "spread",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The city is ___ crowded than the village.",
+      "options": [
+        "most",
+        "many",
+        "more",
+        "the"
+      ],
+      "a": "more",
+      "tag": "Grammar"
+    },
+    {
+      "q": "It’s so ___ to spend a day on the beach at the weekend.",
+      "options": [
+        "worrying",
+        "relaxing",
+        "annoying",
+        "terrible"
+      ],
+      "a": "relaxing",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Yara and Nada are my cousins. They live in Alexandria. Yara is a doctor. She works at a local hospital. She wears a white coat. She carries a stethoscope around her neck. Nada is a pharmacist. She always makes sure patients receive the correct medicine. She gives patients advice on how to use the medicine safely. Yara and Nada’s work is tiring but they are very proud to help other people.” The word ‘receive’ means ‘___’.",
+      "options": [
+        "stop",
+        "respond",
+        "get",
+        "check"
+      ],
+      "a": "get",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Trees are very important for our planet. They give us shade on hot days and their branches are homes for birds. Planting a lot of trees gives us fresh air. We can get fresh fruit from trees. We should care for trees by watering them and not cutting them down. They help keep our planet green and full of life. They give us so much, so we must be grateful and protect them.” The branches of the trees are home for ___.",
+      "options": [
+        "people",
+        "children",
+        "birds",
+        "books"
+      ],
+      "a": "birds",
+      "tag": "Reading"
+    },
+    {
+      "q": "Gold, diamond, copper and ___ are mineral resources.",
+      "options": [
+        "iron",
+        "water",
+        "sand",
+        "rocks"
+      ],
+      "a": "iron",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Ziad is my cousin. He lives in a beautiful village. The village is small, but it is full of life and friendly people. Ziad lives with his family in a cozy cottage in the middle of the village. Every morning, he hears birds singing. The air is always fresh and the view is peaceful. The main square is the busiest part of Ziad’s village. On Saturdays, people meet there to shop at the market.” True or False: The main square is the busiest part of Ziad’s village.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "Farmers grow many crops in the ___.",
+      "options": [
+        "fields",
+        "walls",
+        "stars",
+        "squares"
+      ],
+      "a": "fields",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "After the competition, the students ___ for the winners.",
+      "options": [
+        "paid",
+        "clapped",
+        "cared",
+        "waited"
+      ],
+      "a": "clapped",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The movie was ___ than I expected.",
+      "options": [
+        "more exciting",
+        "most exciting",
+        "exciting",
+        "excited"
+      ],
+      "a": "more exciting",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “A community is a place where people live together. It can be a big city or a small village. In a city, you find tall buildings, busy streets, and many shops like restaurants and supermarkets. In a village, you find cozy cottages, green fields, and barns. People in villages often know each other well. Whether big or small, every community has places where people can meet, work, and play together.” In a city, you find tall ___.",
+      "options": [
+        "buildings",
+        "barns",
+        "fields",
+        "offices"
+      ],
+      "a": "buildings",
+      "tag": "Reading"
+    },
+    {
+      "q": "They ___ to the beach last weekend.",
+      "options": [
+        "went",
+        "go",
+        "going",
+        "goes"
+      ],
+      "a": "went",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Water is very important for our life. We can find it in rivers and lakes. There are many rivers around the world. The Nile River is one of the longest rivers around the world. Plants need water to grow. Animals look for water to stay alive. We should protect the river. Water is important for drinking and farming. The Nile River is a vital water resource. The Nile helps us grow crops like cotton and wheat. People drink water when they are thirsty. Without water life would stop. Water has no shape, but it can shape the world. It never stops moving. Water sometimes floods and sometimes freezes.” True or False: Animals look for water to stay dangerous.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "False",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Trees are very important for our planet. They give us shade on hot days and their branches are homes for birds. Planting a lot of trees gives us fresh air. We can get fresh fruit from trees. We should care for trees by watering them and not cutting them down. They help keep our planet green and full of life. They give us so much, so we must be grateful and protect them.” Trees are very important for our ___.",
+      "options": [
+        "water",
+        "sport",
+        "blood",
+        "planet"
+      ],
+      "a": "planet",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Yara and Nada are my cousins. They live in Alexandria. Yara is a doctor. She works at a local hospital. She wears a white coat. She carries a stethoscope around her neck. Nada is a pharmacist. She always makes sure patients receive the correct medicine. She gives patients advice on how to use the medicine safely. Yara and Nada’s work is tiring but they are very proud to help other people.” Yara and Nada’s work is ___.",
+      "options": [
+        "harmful",
+        "tiring",
+        "easy",
+        "simple"
+      ],
+      "a": "tiring",
+      "tag": "Reading"
+    },
+    {
+      "q": "True or False: Without water, life will be great.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "False",
+      "tag": "Reading"
+    },
+    {
+      "q": "Tom made crowns from ___ when he was young.",
+      "options": [
+        "tree nests",
+        "tree leaves",
+        "tree apples",
+        "tree trunks"
+      ],
+      "a": "tree leaves",
+      "tag": "Vocabulary"
+    }
+  ],
+  "9": [
+    {
+      "q": "The new city’s bridges are built with strong ___ to ensure safety.",
+      "options": [
+        "clay",
+        "glass",
+        "steel",
+        "wood"
+      ],
+      "a": "steel",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Brush your teeth daily with ___ to stay healthy.",
+      "options": [
+        "toothbrush",
+        "soap",
+        "water",
+        "salt"
+      ],
+      "a": "toothbrush",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "True or False: Jewelry is made of gold.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “A community is a place where people live together. It can be a big city or a small village. In a city, you find tall buildings, busy streets, and many shops like restaurants and supermarkets. In a village, you find cozy cottages, green fields, and barns. People in villages often know each other well. Whether big or small, every community has places where people can meet, work, and play together.” This text is about the “___”.",
+      "options": [
+        "plants",
+        "community",
+        "animals",
+        "work"
+      ],
+      "a": "community",
+      "tag": "Reading"
+    },
+    {
+      "q": "When it is very cold, water ___.",
+      "options": [
+        "boils",
+        "freezes",
+        "flies",
+        "swims"
+      ],
+      "a": "freezes",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "She ___ a letter to her friend last week.",
+      "options": [
+        "write",
+        "wrote",
+        "writing",
+        "writes"
+      ],
+      "a": "wrote",
+      "tag": "Grammar"
+    },
+    {
+      "q": "We should work hard to ___ pollution.",
+      "options": [
+        "increase",
+        "reduce",
+        "include",
+        "organize"
+      ],
+      "a": "reduce",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Last week, he ___ his bike to the park.",
+      "options": [
+        "rode",
+        "riding",
+        "ride",
+        "rides"
+      ],
+      "a": "rode",
+      "tag": "Grammar"
+    },
+    {
+      "q": "We can buy bread and cakes at a ___.",
+      "options": [
+        "bakery",
+        "club",
+        "hospital",
+        "theme park"
+      ],
+      "a": "bakery",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The ship is ___ than the boat.",
+      "options": [
+        "big",
+        "biggest",
+        "bigger",
+        "the biggest"
+      ],
+      "a": "bigger",
+      "tag": "Grammar"
+    },
+    {
+      "q": "My father likes to eat ___ banana every day.",
+      "options": [
+        "an",
+        "any",
+        "a",
+        "some"
+      ],
+      "a": "a",
+      "tag": "Grammar"
+    },
+    {
+      "q": "He ___ football after school because he loves it.",
+      "options": [
+        "usually play",
+        "play usually",
+        "usually plays",
+        "plays usually"
+      ],
+      "a": "usually plays",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “The city is full of tall buildings, bright lights, and busy streets. Cars, buses, and trains carry people to work and school. There are parks where families relax and large shopping malls with many stores. At night, the streets glow with colorful signs. People from different places live together, making the city lively and exciting.” People travel by ___ in the city.",
+      "options": [
+        "horses and carts",
+        "cars, buses, and trains",
+        "only walking",
+        "boats"
+      ],
+      "a": "cars, buses, and trains",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Egypt is rich in natural resources that help us live. The Nile River is our most important water resource, providing water for drinking and farming. We also have oil and natural gas, which are used to make fuel and electricity. Our fertile land along the Nile helps us grow crops like cotton and wheat. Additionally, Egypt’s deserts contain valuable minerals such as gold and iron. These treasures are vital for our country’s growth.” Oil and natural gas are used to make ___.",
+      "options": [
+        "food and clothes",
+        "jewelry and buildings",
+        "fuel and electricity",
+        "water and soil"
+      ],
+      "a": "fuel and electricity",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Egypt builds new cities almost everywhere. My family and I live in the New Administrative Capital, 45 km east of Cairo. The city has green (1) ___ everywhere. It has also the (2) ___ building in Africa, the Iconic Tower, and a new airport. The Iconic (3) ___ is made of strong glass and (4) ___. It’s really wonderful.” Complete (3): The Iconic ___ is made of strong glass and ___.",
+      "options": [
+        "steel",
+        "tallest",
+        "areas",
+        "Tower",
+        "plastic"
+      ],
+      "a": "Tower",
+      "tag": "Reading"
+    },
+    {
+      "q": "Gold and diamond are ___ metals.",
+      "options": [
+        "cheap",
+        "weak",
+        "useless",
+        "precious"
+      ],
+      "a": "precious",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I ___ a movie with my family yesterday.",
+      "options": [
+        "watched",
+        "watch",
+        "watches",
+        "watching"
+      ],
+      "a": "watched",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Which ending does the word “right” have?",
+      "options": [
+        "-tch",
+        "-dge",
+        "-igh"
+      ],
+      "a": "-igh",
+      "tag": "Phonics"
+    },
+    {
+      "q": "Read: “The heart is a strong organ in the human body. It is about the size of a (1) ______. The heart works like a (2) ______ to send blood around the body. Blood moves through tubes called blood (3) ______. It also helps remove waste like (4) ______ dioxide from the body.” Complete (1): It is about the size of a ___.",
+      "options": [
+        "vessels",
+        "pump",
+        "fist",
+        "carbon",
+        "organ"
+      ],
+      "a": "fist",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Mineral resources are natural materials found in the earth, like gold, iron, and copper. People use these minerals to make things we need every day, such as buildings, cars, and airplanes. Some minerals, like diamonds, are shiny and used in jewelry, while others, like copper help electricity move through. These resources are very important, but they take a long time to form, so we must use them wisely. Recycling and taking care of nature help protect our mineral resources for the future!” The pronoun “them” refers to ___.",
+      "options": [
+        "mineral resources",
+        "buildings",
+        "cars",
+        "devices"
+      ],
+      "a": "mineral resources",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “My father had a mango tree in his garden. The tree was full of delicious (1) ______. Every day, he (2) ______ fresh mangoes and ate them. He always (3) ______ the tree and looked after it. The tree stayed strong and (4) ______.” Complete (1): The tree was full of delicious ___.",
+      "options": [
+        "picked",
+        "watered",
+        "mangoes",
+        "healthy",
+        "unhealthy"
+      ],
+      "a": "mangoes",
+      "tag": "Reading"
+    },
+    {
+      "q": "They ___ deep into the ground to find minerals.",
+      "options": [
+        "grow",
+        "build",
+        "dig",
+        "climb"
+      ],
+      "a": "dig",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Once, there were two frogs who couldn’t live in a pond any longer. So, they decided to look for a new (1) ______. After a long time, they saw a (2) ______ well. One of the frogs said, ‘This (3) ______ looks like a great place for us to live!’ But the other frog thought it wasn’t safe. So, they (4) ______ for a better home.” Complete (1): So, they decided to look for a new ___.",
+      "options": [
+        "damage",
+        "deep",
+        "well",
+        "home",
+        "searched"
+      ],
+      "a": "home",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “I live in an amazing village with my family. We have a great community (1) ___. There, we have restaurants and also a (2) ___. At night, the village is (3) ___. I walk near the fields and look at the (4) ___. My village is a happy place to live in.” Complete (1): We have a great community ___.",
+      "options": [
+        "stars",
+        "busiest",
+        "center",
+        "cinema",
+        "quiet"
+      ],
+      "a": "center",
+      "tag": "Reading"
+    },
+    {
+      "q": "Iron is ___ for making cars and ships.",
+      "options": [
+        "dangerous",
+        "sorry",
+        "perfect",
+        "bad"
+      ],
+      "a": "perfect",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “My father had a mango tree in his garden. The tree was full of delicious (1) ______. Every day, he (2) ______ fresh mangoes and ate them. He always (3) ______ the tree and looked after it. The tree stayed strong and (4) ______.” Complete (2): Every day, he ___ fresh mangoes and ate them.",
+      "options": [
+        "picked",
+        "watered",
+        "mangoes",
+        "healthy",
+        "unhealthy"
+      ],
+      "a": "picked",
+      "tag": "Reading"
+    },
+    {
+      "q": "The mall was full of people and the ___ made it hard to walk.",
+      "options": [
+        "crowding",
+        "reading",
+        "cleaning",
+        "jumping"
+      ],
+      "a": "crowding",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “The heart is a strong organ in the human body. It is about the size of a (1) ______. The heart works like a (2) ______ to send blood around the body. Blood moves through tubes called blood (3) ______. It also helps remove waste like (4) ______ dioxide from the body.” Complete (2): The heart works like a ___ to send blood around the body.",
+      "options": [
+        "vessels",
+        "pump",
+        "fist",
+        "carbon",
+        "organ"
+      ],
+      "a": "pump",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “I am water. You might see me in a (1) ___, a river, a cloud or a tear. I can be quiet and still, or wild and crashing. I sleep in (2) ___ and dance in the rain. People drink me when they’re (3) ___, bathe in me when they’re dirty. Plants need me, (4) ___ search for me, and without me life would stop.” Complete (1): You might see me in a ___, a river, a cloud or a tear.",
+      "options": [
+        "thirsty",
+        "glass",
+        "rain",
+        "animals",
+        "lakes"
+      ],
+      "a": "glass",
+      "tag": "Reading"
+    },
+    {
+      "q": "True or False: People live in cozy cottages.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    }
+  ],
+  "10": [
+    {
+      "q": "Read: “Once, there were two frogs who couldn’t live in a pond any longer. So, they decided to look for a new (1) ______. After a long time, they saw a (2) ______ well. One of the frogs said, ‘This (3) ______ looks like a great place for us to live!’ But the other frog thought it wasn’t safe. So, they (4) ______ for a better home.” Complete (2): After a long time, they saw a ___ well.",
+      "options": [
+        "damage",
+        "deep",
+        "well",
+        "home",
+        "searched"
+      ],
+      "a": "deep",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Water is important for life. We drink water every day to stay healthy. We use water to bathe and keep clean. Plants and animals also need water to survive. But water can cause floods that destroy homes and crops. Water is found in many shapes: clouds, oceans and even tears. We should use water wisely and save it for the future. Water never stops moving. It has no shape, but it can shape the world. Without water, plants and animals would die, humans would face many problems and life would stop.” The word “bathe” means to have a “___”.",
+      "options": [
+        "drink",
+        "game",
+        "meal",
+        "shower"
+      ],
+      "a": "shower",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The village is surrounded by green hills and colorful flowers. A small river flows through the center, and children play near its banks. Farmers work in the fields, growing vegetables and fruit. The market is busy on Fridays, with people selling handmade goods. Neighbors share food and stories, making life warm and friendly. The air is fresh, and the nights are full of stars.” The village is surrounded by ___.",
+      "options": [
+        "tall buildings",
+        "green hills and flowers",
+        "deserts",
+        "mountains of ice"
+      ],
+      "a": "green hills and flowers",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The heart is a strong organ in the human body. It is about the size of a (1) ______. The heart works like a (2) ______ to send blood around the body. Blood moves through tubes called blood (3) ______. It also helps remove waste like (4) ______ dioxide from the body.” Complete (3): Blood moves through tubes called blood ___.",
+      "options": [
+        "vessels",
+        "pump",
+        "fist",
+        "carbon",
+        "organ"
+      ],
+      "a": "vessels",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Egypt has many important natural resources. The Nile River is a vital (1) ___ source, and our (2) ___ land helps grow cotton. We also find oil and natural (3) ___ underground, which provide electricity. These gifts from nature, including various (4) ___ like gold, they are essential for our country’s development and future.” Complete (3): We also find oil and natural ___ underground, which provide electricity.",
+      "options": [
+        "water",
+        "fertile",
+        "gas",
+        "minerals",
+        "natural"
+      ],
+      "a": "gas",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Once, there were two frogs who couldn’t live in a pond any longer. So, they decided to look for a new (1) ______. After a long time, they saw a (2) ______ well. One of the frogs said, ‘This (3) ______ looks like a great place for us to live!’ But the other frog thought it wasn’t safe. So, they (4) ______ for a better home.” Complete (3): One of the frogs said, ‘This ___ looks like a great place for us to live!’",
+      "options": [
+        "damage",
+        "deep",
+        "well",
+        "home",
+        "searched"
+      ],
+      "a": "well",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “My father had a mango tree in his garden. The tree was full of delicious (1) ______. Every day, he (2) ______ fresh mangoes and ate them. He always (3) ______ the tree and looked after it. The tree stayed strong and (4) ______.” Complete (3): He always ___ the tree and looked after it.",
+      "options": [
+        "picked",
+        "watered",
+        "mangoes",
+        "healthy",
+        "unhealthy"
+      ],
+      "a": "watered",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “A community is a place where people live together. It can be a big city or a small village. In a city, you find tall buildings, busy streets, and many shops like restaurants and supermarkets. In a village, you find cozy cottages, green fields, and barns. People in villages often know each other well. Whether big or small, every community has places where people can meet, work, and play together.” True or False: People in towns often know each other well.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "False",
+      "tag": "Reading"
+    },
+    {
+      "q": "___ is soft, shiny, and easy to shape, often used for jewelry.",
+      "options": [
+        "Iron",
+        "Plastic",
+        "Copper",
+        "Gold"
+      ],
+      "a": "Gold",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Egypt builds new cities almost everywhere. My family and I live in the New Administrative Capital, 45 km east of Cairo. The city has green (1) ___ everywhere. It has also the (2) ___ building in Africa, the Iconic Tower, and a new airport. The Iconic (3) ___ is made of strong glass and (4) ___. It’s really wonderful.” Complete (2): It has also the ___ building in Africa, the Iconic Tower, and a new airport.",
+      "options": [
+        "steel",
+        "tallest",
+        "areas",
+        "Tower",
+        "plastic"
+      ],
+      "a": "tallest",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The heart is a strong organ in the human body. It is about the size of a (1) ______. The heart works like a (2) ______ to send blood around the body. Blood moves through tubes called blood (3) ______. It also helps remove waste like (4) ______ dioxide from the body.” Complete (4): It also helps remove waste like ___ dioxide from the body.",
+      "options": [
+        "vessels",
+        "pump",
+        "fist",
+        "carbon",
+        "organ"
+      ],
+      "a": "carbon",
+      "tag": "Reading"
+    },
+    {
+      "q": "True or False: We use water for drinking, cooking and washing.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "I usually ___ with warm water after a long day.",
+      "options": [
+        "bathe",
+        "cry",
+        "search",
+        "dig"
+      ],
+      "a": "bathe",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “My father had a mango tree in his garden. The tree was full of delicious (1) ______. Every day, he (2) ______ fresh mangoes and ate them. He always (3) ______ the tree and looked after it. The tree stayed strong and (4) ______.” Complete (4): The tree stayed strong and ___.",
+      "options": [
+        "picked",
+        "watered",
+        "mangoes",
+        "healthy",
+        "unhealthy"
+      ],
+      "a": "healthy",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Once, there were two frogs who couldn’t live in a pond any longer. So, they decided to look for a new (1) ______. After a long time, they saw a (2) ______ well. One of the frogs said, ‘This (3) ______ looks like a great place for us to live!’ But the other frog thought it wasn’t safe. So, they (4) ______ for a better home.” Complete (4): So, they ___ for a better home.",
+      "options": [
+        "damage",
+        "deep",
+        "well",
+        "home",
+        "searched"
+      ],
+      "a": "searched",
+      "tag": "Reading"
+    },
+    {
+      "q": "The bell rings ___ 7:30 a.m.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "a": "at",
+      "tag": "Grammar"
+    },
+    {
+      "q": "We will meet ___ 5 o’clock.",
+      "options": [
+        "in",
+        "on",
+        "for",
+        "at"
+      ],
+      "a": "at",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “My uncle is a doctor. He works in a big (1) ______ in Cairo. He uses his knowledge and skills to check (2) ______. He diagnoses their (3) ______ and provides (4) ______. His job is very hard.” Complete (1): He works in a big ___ in Cairo.",
+      "options": [
+        "fun",
+        "treatments",
+        "hospital",
+        "patients",
+        "diseases"
+      ],
+      "a": "hospital",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Once upon a time, there was a very big ship which sailed across the ocean. It was huge. It was proud of its size and strength. One morning, the ship came close to the shore, but it got stuck in the heavy mud. All big machines tried to help, but they failed. A small digger was the only one that could help it.” The word “huge” means very ___.",
+      "options": [
+        "careful",
+        "thick",
+        "big",
+        "small"
+      ],
+      "a": "big",
+      "tag": "Reading"
+    },
+    {
+      "q": "Which ending does the word “watch” have?",
+      "options": [
+        "-tch",
+        "-dge",
+        "-igh"
+      ],
+      "a": "-tch",
+      "tag": "Phonics"
+    },
+    {
+      "q": "Read: “My mom taught me a new recipe for Egyptian Koshari. It’s a (1) ______ meal with many (2) ______. We even made a colorful (3) ______ to advertise our favorite restaurant, which serves the best Koshari in town! It’s important to share good food, not to be (4) ______ with yummy dishes.” Complete (1): It’s a ___ meal with many ___.",
+      "options": [
+        "recipe",
+        "ingredients",
+        "selfish",
+        "flyer",
+        "delicious"
+      ],
+      "a": "delicious",
+      "tag": "Reading"
+    },
+    {
+      "q": "I ___ my book. Now, I can’t find it.",
+      "options": [
+        "misplaced",
+        "dislikes",
+        "bicycle",
+        "misspell"
+      ],
+      "a": "misplaced",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Some places in the world have different types of extreme weather. You can find floods which cause great damage. The water covers streets and many cars are stuck. It’s scary. Also water can reach and come into homes. A wildfire is another type of extreme weather which happens in the forests of some places. Fires can spread quickly when it’s so dry. Many trees can be burned and animals can lose their homes. Drought also is a dangerous type of extreme weather. It happens when there is no rain for a long time. We can’t grow many crops or keep animals.” The text is about ‘___’.",
+      "options": [
+        "Habits",
+        "Extreme weather",
+        "Food",
+        "Water"
+      ],
+      "a": "Extreme weather",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “A community is a place where people live together. It can be a big city or a small village. In a city, you find tall buildings, busy streets, and many shops like restaurants and supermarkets. In a village, you find cozy cottages, green fields, and barns. People in villages often know each other well. Whether big or small, every community has places where people can meet, work, and play together.” The word “cozy” means ___.",
+      "options": [
+        "small",
+        "sad",
+        "comfortable",
+        "tall"
+      ],
+      "a": "comfortable",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Iron is a super strong metal. So it is perfect for making cars, ships, and airplanes. It is also used in buildings and bridges. However, iron is less expensive than gold and diamond. Iron is found in Egypt. It is a non-renewable resource. We should use it wisely.” The word “perfect” means “___”.",
+      "options": [
+        "dangerous",
+        "healthy",
+        "excellent",
+        "expensive"
+      ],
+      "a": "excellent",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The New Administrative Capital in Egypt is a modern city designed to reduce crowding in Cairo. It has wide streets, green spaces, and smart buildings. Government offices, business centers, and schools are located there. Iconic landmarks like the Iconic Tower attract visitors. The city uses advanced technology to provide clean energy and efficient services, making it a model for future development.” The New Administrative Capital was built to reduce ___.",
+      "options": [
+        "books",
+        "crowding",
+        "tourism",
+        "farms"
+      ],
+      "a": "crowding",
+      "tag": "Reading"
+    },
+    {
+      "q": "True or False: Ali reads that Egypt has minerals.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Some places in the world have different types of extreme weather. You can find floods which cause great damage. The water covers streets and many cars are stuck. It’s scary. Also water can reach and come into homes. A wildfire is another type of extreme weather which happens in the forests of some places. Fires can spread quickly when it’s so dry. Many trees can be burned and animals can lose their homes. Drought also is a dangerous type of extreme weather. It happens when there is no rain for a long time. We can’t grow many crops or keep animals.” Water comes into homes during ___.",
+      "options": [
+        "flood",
+        "drought",
+        "sandstorm",
+        "heat wave"
+      ],
+      "a": "flood",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “My mom taught me a new recipe for Egyptian Koshari. It’s a (1) ______ meal with many (2) ______. We even made a colorful (3) ______ to advertise our favorite restaurant, which serves the best Koshari in town! It’s important to share good food, not to be (4) ______ with yummy dishes.” Complete (2): It’s a ___ meal with many ___.",
+      "options": [
+        "recipe",
+        "ingredients",
+        "selfish",
+        "flyer",
+        "delicious"
+      ],
+      "a": "ingredients",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Ziad is my cousin. He lives in a beautiful village. The village is small, but it is full of life and friendly people. Ziad lives with his family in a cozy cottage in the middle of the village. Every morning, he hears birds singing. The air is always fresh and the view is peaceful. The main square is the busiest part of Ziad’s village. On Saturdays, people meet there to shop at the market.” The word “peaceful” means ___.",
+      "options": [
+        "tasty",
+        "huge",
+        "noisy",
+        "quiet"
+      ],
+      "a": "quiet",
+      "tag": "Reading"
+    }
+  ],
+  "11": [
+    {
+      "q": "Read: “My uncle is a doctor. He works in a big (1) ______ in Cairo. He uses his knowledge and skills to check (2) ______. He diagnoses their (3) ______ and provides (4) ______. His job is very hard.” Complete (2): He uses his knowledge and skills to check ___.",
+      "options": [
+        "fun",
+        "treatments",
+        "hospital",
+        "patients",
+        "diseases"
+      ],
+      "a": "patients",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Under the earth, we find precious materials called mineral resources. These resources are very (1) ___ in our daily lives. They include gold, (2) ___, copper, and iron. Each (3) ___ has its special qualities. All minerals are non-renewable, so we should use them wisely. (4) ___ work hard to get these resources from underground.” Complete (1): These resources are very ___ in our daily lives.",
+      "options": [
+        "diamond",
+        "dig",
+        "important",
+        "mineral",
+        "Miners"
+      ],
+      "a": "important",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Nature can sometimes change in powerful ways, leading to extreme weather. A sandstorm carries strong winds and dust, making it hard to see. During a heat wave, temperatures become dangerously high for many days. A flood happens when too much water covers dry land, often causing damage. When there’s no rain for a long time, it’s called a drought, which can harm crops and animals. Learning about these events helps us understand how to stay safe.” What is it called when a lot of water covers dry land?",
+      "options": [
+        "Sandstorm",
+        "Heat wave",
+        "Flood",
+        "Drought"
+      ],
+      "a": "Flood",
+      "tag": "Reading"
+    },
+    {
+      "q": "I will visit my cousins ___ November.",
+      "options": [
+        "at",
+        "off",
+        "in",
+        "on"
+      ],
+      "a": "in",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Reading books is more useful ___ watching TV.",
+      "options": [
+        "this",
+        "that",
+        "than",
+        "then"
+      ],
+      "a": "than",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “My uncle is a doctor. He works in a big (1) ______ in Cairo. He uses his knowledge and skills to check (2) ______. He diagnoses their (3) ______ and provides (4) ______. His job is very hard.” Complete (3): He diagnoses their ___ and provides ___.",
+      "options": [
+        "fun",
+        "treatments",
+        "hospital",
+        "patients",
+        "diseases"
+      ],
+      "a": "diseases",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “My mom taught me a new recipe for Egyptian Koshari. It’s a (1) ______ meal with many (2) ______. We even made a colorful (3) ______ to advertise our favorite restaurant, which serves the best Koshari in town! It’s important to share good food, not to be (4) ______ with yummy dishes.” Complete (3): We even made a colorful ___ to advertise our favorite restaurant, which serves the best Koshari in town!",
+      "options": [
+        "recipe",
+        "ingredients",
+        "selfish",
+        "flyer",
+        "delicious"
+      ],
+      "a": "flyer",
+      "tag": "Reading"
+    },
+    {
+      "q": "Ali likes hanging ___ with his friends.",
+      "options": [
+        "by",
+        "on",
+        "out",
+        "off"
+      ],
+      "a": "out",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The ship was ___ than the digger.",
+      "options": [
+        "big",
+        "biggest",
+        "as big",
+        "bigger"
+      ],
+      "a": "bigger",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Nada: What is your favorite place in your neighborhood? Salma: My favorite place is the (1) ___. Nada: Why do you like the coffee shop? Salma: I like it because it’s so (2) ___. Nada: What do you like to (3) ___ at the coffee shop? Salma: I like to have coffee and (4) ___.” Complete (3): Nada: What do you like to ___ at the coffee shop?",
+      "options": [
+        "relaxing",
+        "coffee shop",
+        "cake",
+        "have"
+      ],
+      "a": "have",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “My uncle is a doctor. He works in a big (1) ______ in Cairo. He uses his knowledge and skills to check (2) ______. He diagnoses their (3) ______ and provides (4) ______. His job is very hard.” Complete (4): He diagnoses their ___ and provides ___.",
+      "options": [
+        "fun",
+        "treatments",
+        "hospital",
+        "patients",
+        "diseases"
+      ],
+      "a": "treatments",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Nature can sometimes change in powerful ways, leading to extreme weather. A sandstorm carries strong winds and dust, making it hard to see. During a heat wave, temperatures become dangerously high for many days. A flood happens when too much water covers dry land, often causing damage. When there’s no rain for a long time, it’s called a drought, which can harm crops and animals. Learning about these events helps us understand how to stay safe.” Which extreme weather event involves dangerously high temperatures for many days?",
+      "options": [
+        "Flood",
+        "Sandstorm",
+        "Heat wave",
+        "Drought"
+      ],
+      "a": "Heat wave",
+      "tag": "Reading"
+    },
+    {
+      "q": "There are many minerals in Egypt such as ___ and copper.",
+      "options": [
+        "glass",
+        "water",
+        "iron",
+        "sand"
+      ],
+      "a": "iron",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “My mom taught me a new recipe for Egyptian Koshari. It’s a (1) ______ meal with many (2) ______. We even made a colorful (3) ______ to advertise our favorite restaurant, which serves the best Koshari in town! It’s important to share good food, not to be (4) ______ with yummy dishes.” Complete (4): It’s important to share good food, not to be ___ with yummy dishes.",
+      "options": [
+        "recipe",
+        "ingredients",
+        "selfish",
+        "flyer",
+        "delicious"
+      ],
+      "a": "selfish",
+      "tag": "Reading"
+    },
+    {
+      "q": "The air is ___ and everything feels calm in the village.",
+      "options": [
+        "bad",
+        "unhealthy",
+        "fresh",
+        "noisy"
+      ],
+      "a": "fresh",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “This week, we learn about natural resources at school. Natural (1) ___ are things that we find in nature and help us in our daily (2) ___. Water, soil, minerals, wind and fossil (3) ___ are natural resources. Natural resources are very (4) ___, so we must use them wisely.” Complete (2): Natural ___ are things that we find in nature and help us in our daily ___.",
+      "options": [
+        "resources",
+        "dangerous",
+        "fuels",
+        "important",
+        "lives"
+      ],
+      "a": "lives",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Ancient Egyptians were clever at dealing with nature’s changes. They built (1) ______ to manage the Nile’s (2) ______. When a drought made the river’s water low, they used irrigation. They also knew how to protect themselves from the strong winds and sand of a (3) ______ by building homes with thick mud (4) ______.” Complete (1): They built ___ to manage the Nile’s ___.",
+      "options": [
+        "floodwater",
+        "sandstorm",
+        "canals",
+        "bricks",
+        "irrigation"
+      ],
+      "a": "canals",
+      "tag": "Reading"
+    },
+    {
+      "q": "Everyone ___ the show. It was amazing!",
+      "options": [
+        "admired",
+        "covered",
+        "removed",
+        "transported"
+      ],
+      "a": "admired",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “I’m Mohamed. I like to go to many places in my (1) ___. I usually go to the (2) ___ with my family. We have fun picking out groceries together. We often go to restaurants for (3) ___. I like going to the (4) ___ for coffee and cakes. It’s so relaxing.” Complete (1): I like to go to many places in my ___.",
+      "options": [
+        "loaves",
+        "coffee shop",
+        "supermarket",
+        "dinner",
+        "neighborhood"
+      ],
+      "a": "neighborhood",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Ahmed and his family went on a trip to Aswan. They went by train. On their way, they enjoyed the Nile River. It’s one of the longest rivers in the world. They saw different kinds of colorful fish. Small fish eat plants in the water. These plants are called water weeds. They also saw different kinds of birds. Birds eat small fish, insects and even plants near the river. In Aswan, they saw crocodiles. Crocodiles are the kings of the Nile. Ahmed’s father said that they should keep the Nile River clean.” Ahmed and his family went to ___.",
+      "options": [
+        "Luxor",
+        "Cairo",
+        "Suez",
+        "Aswan"
+      ],
+      "a": "Aswan",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The New Administrative Capital in Egypt is a modern city designed to reduce crowding in Cairo. It has wide streets, green spaces, and smart buildings. Government offices, business centers, and schools are located there. Iconic landmarks like the Iconic Tower attract visitors. The city uses advanced technology to provide clean energy and efficient services, making it a model for future development.” The word “modern” is the opposite of ___.",
+      "options": [
+        "new",
+        "ugly",
+        "old",
+        "messy"
+      ],
+      "a": "old",
+      "tag": "Reading"
+    },
+    {
+      "q": "True or False: Iron is used to make cars and ships.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "What did you do ___ Saturday?",
+      "options": [
+        "behind",
+        "at",
+        "on",
+        "in"
+      ],
+      "a": "on",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Playing sports has a good effect on your health. It makes your body stronger. Football, for example, makes your heart strong and helps your muscles grow. It also increases energy. Swimming is very good, too. It helps the whole body. It makes your lungs strong. Exercise helps you lose weight and makes your bones stronger. Sports can help you with your mental health because exercising regularly helps you sleep better and reduces stress.” This text is about the importance of ___.",
+      "options": [
+        "muscles",
+        "sports",
+        "lungs",
+        "heart"
+      ],
+      "a": "sports",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Egypt has many important natural resources. The Nile River is a vital (1) ___ source, and our (2) ___ land helps grow cotton. We also find oil and natural (3) ___ underground, which provide electricity. These gifts from nature, including various (4) ___ like gold, they are essential for our country’s development and future.” Complete (2): The Nile River is a vital ___ source, and our ___ land helps grow cotton.",
+      "options": [
+        "water",
+        "fertile",
+        "gas",
+        "minerals",
+        "natural"
+      ],
+      "a": "fertile",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Ancient Egyptians were clever at dealing with nature’s changes. They built (1) ______ to manage the Nile’s (2) ______. When a drought made the river’s water low, they used irrigation. They also knew how to protect themselves from the strong winds and sand of a (3) ______ by building homes with thick mud (4) ______.” Complete (2): They built ___ to manage the Nile’s ___.",
+      "options": [
+        "floodwater",
+        "sandstorm",
+        "canals",
+        "bricks",
+        "irrigation"
+      ],
+      "a": "floodwater",
+      "tag": "Reading"
+    },
+    {
+      "q": "Children go on rides at a ___.",
+      "options": [
+        "post office",
+        "theme park",
+        "café",
+        "bakery"
+      ],
+      "a": "theme park",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "True or False: Minerals take a few months to form.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "False",
+      "tag": "Reading"
+    },
+    {
+      "q": "___ is a mineral found in Egypt’s deserts.",
+      "options": [
+        "Cotton",
+        "Wheat",
+        "Gold",
+        "Water"
+      ],
+      "a": "Gold",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Playing sports has a good effect on your health. It makes your body stronger. Football, for example, makes your heart strong and helps your muscles grow. It also increases energy. Swimming is very good, too. It helps the whole body. It makes your lungs strong. Exercise helps you lose weight and makes your bones stronger. Sports can help you with your mental health because exercising regularly helps you sleep better and reduces stress.” The word ‘increases’ is the opposite of ‘___’.",
+      "options": [
+        "reduces",
+        "collects",
+        "exercises",
+        "mixes"
+      ],
+      "a": "reduces",
+      "tag": "Reading"
+    }
+  ],
+  "12": [
+    {
+      "q": "Read: “The New Administrative Capital is a very smart city designed for the future. It helps reduce (1) ___ in Cairo. Many (2) ___ offices will move there. The famous Iconic (3) ___ will be built using strong (4) ___.” Complete (2): Many ___ offices will move there.",
+      "options": [
+        "steel",
+        "government",
+        "Capital",
+        "crowding",
+        "Tower"
+      ],
+      "a": "government",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Ahmed and his family went on a trip to Aswan. They went by train. On their way, they enjoyed the Nile River. It’s one of the longest rivers in the world. They saw different kinds of colorful fish. Small fish eat plants in the water. These plants are called water weeds. They also saw different kinds of birds. Birds eat small fish, insects and even plants near the river. In Aswan, they saw crocodiles. Crocodiles are the kings of the Nile. Ahmed’s father said that they should keep the Nile River clean.” The word ‘Small’ is the opposite of ‘___’.",
+      "options": [
+        "deep",
+        "short",
+        "large",
+        "old"
+      ],
+      "a": "large",
+      "tag": "Reading"
+    },
+    {
+      "q": "True or False: Water is one of the most important natural resources.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "People go to green ___ to relax and enjoy nature.",
+      "options": [
+        "floods",
+        "areas",
+        "storms",
+        "habits"
+      ],
+      "a": "areas",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Ancient Egyptians were clever at dealing with nature’s changes. They built (1) ______ to manage the Nile’s (2) ______. When a drought made the river’s water low, they used irrigation. They also knew how to protect themselves from the strong winds and sand of a (3) ______ by building homes with thick mud (4) ______.” Complete (3): They also knew how to protect themselves from the strong winds and sand of a ___ by building homes with thick mud ___.",
+      "options": [
+        "floodwater",
+        "sandstorm",
+        "canals",
+        "bricks",
+        "irrigation"
+      ],
+      "a": "sandstorm",
+      "tag": "Reading"
+    },
+    {
+      "q": "Gold is ___ than silver.",
+      "options": [
+        "expensive",
+        "more expensive",
+        "the expensive",
+        "as expensive"
+      ],
+      "a": "more expensive",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Koshari is a tasty Egyptian meal with many simple ingredients in one bowl. It has rice, pasta, lentils and red sauce. You can make red sauce using tomatoes, garlic, vinegar and some spices. You also need to make crispy onions by cutting onions into thin slices and frying them in oil until they turn brown and crunchy. You can add a spicy tomato sauce and dakka for more flavor. This mix of foods makes Koshari very yummy.” The word ‘yummy’ means ‘___’.",
+      "options": [
+        "tasty",
+        "simple",
+        "spicy",
+        "terrible"
+      ],
+      "a": "tasty",
+      "tag": "Reading"
+    },
+    {
+      "q": "The New Administrative Capital will help ___ in Cairo by moving many services outside the city.",
+      "options": [
+        "increase traffic",
+        "reduce crowding",
+        "block roads",
+        "cause flooding"
+      ],
+      "a": "reduce crowding",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Ancient Egyptians were clever at dealing with nature’s changes. They built (1) ______ to manage the Nile’s (2) ______. When a drought made the river’s water low, they used irrigation. They also knew how to protect themselves from the strong winds and sand of a (3) ______ by building homes with thick mud (4) ______.” Complete (4): They also knew how to protect themselves from the strong winds and sand of a ___ by building homes with thick mud ___.",
+      "options": [
+        "floodwater",
+        "sandstorm",
+        "canals",
+        "bricks",
+        "irrigation"
+      ],
+      "a": "bricks",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “The heart is an important part of our body. It is about the size of our fist. The heart pumps blood to all parts of the body. It works all the time. To keep the heart healthy, we should eat healthy food, drink a lot of water, and sleep well. We should also do exercise to make our heart strong. Too much stress is bad for the heart. If we take care of our heart, we feel good and full of energy.” The text is about ‘___’.",
+      "options": [
+        "The heart",
+        "The skin",
+        "Oxygen",
+        "Cells"
+      ],
+      "a": "The heart",
+      "tag": "Reading"
+    },
+    {
+      "q": "My mom made a list of ___ before going shopping.",
+      "options": [
+        "trucks",
+        "habits",
+        "rides",
+        "groceries"
+      ],
+      "a": "groceries",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Don’t touch ___ wires with wet hands.",
+      "options": [
+        "electrical",
+        "non-renewable",
+        "safe",
+        "natural"
+      ],
+      "a": "electrical",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “The heart is an important part of our body. It is about the size of our fist. The heart pumps blood to all parts of the body. It works all the time. To keep the heart healthy, we should eat healthy food, drink a lot of water, and sleep well. We should also do exercise to make our heart strong. Too much stress is bad for the heart. If we take care of our heart, we feel good and full of energy.” The word ‘bad’ is the opposite of ‘___’.",
+      "options": [
+        "soft",
+        "good",
+        "easy",
+        "hard"
+      ],
+      "a": "good",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Yesterday, I went to the bakery to buy some bread, then visited a (1) ___ for a cup of tea. In the evening, my friends and I met at a sports (2) ___ and later we had dinner at a nice (3) ___ near the (4) ___.” Complete (2): In the evening, my friends and I met at a sports ___ and later we had dinner at a nice ___ near the ___.",
+      "options": [
+        "restaurant",
+        "club",
+        "bakery",
+        "coffee shop",
+        "eat"
+      ],
+      "a": "club",
+      "tag": "Reading"
+    },
+    {
+      "q": "___ is used to make cars, ships, airplanes and bridges.",
+      "options": [
+        "Plastic",
+        "Paper",
+        "Oil",
+        "Iron"
+      ],
+      "a": "Iron",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Last week, I read an interesting story. It was about two frogs. The two frogs were best friends. They lived together in a small pond near the edge of the village. One summer, the sun was strong, and the pond started to dry up. The frogs got worried. They decided to leave the pond. The two frogs leaped through fields and grass, looking for another pond. After a long time, they saw a deep well. One of the frogs thought it was a great place for them to live! The water was cool, and it was very deep. The other frog thought it wasn’t safe for them. They decided not to live in the well. Instead, they kept leaping and searching for a safe home.” The word ‘leaped’ means to ‘___’.",
+      "options": [
+        "eat quickly",
+        "run fast",
+        "walk slowly",
+        "jump high"
+      ],
+      "a": "jump high",
+      "tag": "Reading"
+    },
+    {
+      "q": "The ___ can carry rocks and sand from one place to another.",
+      "options": [
+        "barn",
+        "well",
+        "digger",
+        "cottage"
+      ],
+      "a": "digger",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Adel: Where do you like to go in your (1) ___? Youssef: I like going to the (2) ___. Adel: What do you do in the club? Youssef: I play (3) ___. Do you want to come with me? Adel: Oh yes! That’s a (4) ___ idea.” Complete (3): Youssef: I play ___.",
+      "options": [
+        "great",
+        "neighborhood",
+        "sports",
+        "club"
+      ],
+      "a": "sports",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Koshari is a tasty Egyptian meal with many simple ingredients in one bowl. It has rice, pasta, lentils and red sauce. You can make red sauce using tomatoes, garlic, vinegar and some spices. You also need to make crispy onions by cutting onions into thin slices and frying them in oil until they turn brown and crunchy. You can add a spicy tomato sauce and dakka for more flavor. This mix of foods makes Koshari very yummy.” Koshari has rice and ___.",
+      "options": [
+        "fish",
+        "pasta",
+        "beans",
+        "meat"
+      ],
+      "a": "pasta",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Youssef: I really loved our science lesson today. Mazen: Great! What was it about? Youssef: It was about (1) ___ in Egypt. Mazen: What minerals can we (2) ___ in Egypt? Youssef: Gold and (3) ___. Mazen: What are these minerals used for? Youssef: They are used for making (4) ___ and buildings.” Complete (3): Youssef: Gold and ___.",
+      "options": [
+        "jewelry",
+        "find",
+        "iron",
+        "minerals"
+      ],
+      "a": "iron",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Crocodiles are very strong animals. They are the (1) ______ of the Nile! It’s amazing how all animals in the river find food to (2) ______. Each animal plays an (3) ______ role. That’s why we need to (4) ______ the river. We need to keep it clean and safe.” Complete (1): They are the ___ of the Nile!",
+      "options": [
+        "important",
+        "die",
+        "survive",
+        "kings",
+        "protect"
+      ],
+      "a": "kings",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Egypt builds new cities almost everywhere. My family and I live in the New Administrative Capital, 45 km east of Cairo. The city has green (1) ___ everywhere. It has also the (2) ___ building in Africa, the Iconic Tower, and a new airport. The Iconic (3) ___ is made of strong glass and (4) ___. It’s really wonderful.” Complete (4): The Iconic ___ is made of strong glass and ___.",
+      "options": [
+        "steel",
+        "tallest",
+        "areas",
+        "Tower",
+        "plastic"
+      ],
+      "a": "steel",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “I am water. You might see me in a (1) ___, a river, a cloud or a tear. I can be quiet and still, or wild and crashing. I sleep in (2) ___ and dance in the rain. People drink me when they’re (3) ___, bathe in me when they’re dirty. Plants need me, (4) ___ search for me, and without me life would stop.” Complete (4): Plants need me, ___ search for me, and without me life would stop.",
+      "options": [
+        "thirsty",
+        "glass",
+        "rain",
+        "animals",
+        "lakes"
+      ],
+      "a": "animals",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Last week, I read an interesting story. It was about two frogs. The two frogs were best friends. They lived together in a small pond near the edge of the village. One summer, the sun was strong, and the pond started to dry up. The frogs got worried. They decided to leave the pond. The two frogs leaped through fields and grass, looking for another pond. After a long time, they saw a deep well. One of the frogs thought it was a great place for them to live! The water was cool, and it was very deep. The other frog thought it wasn’t safe for them. They decided not to live in the well. Instead, they kept leaping and searching for a safe home.” The two frogs decided to ___ the pond.",
+      "options": [
+        "keep",
+        "damage",
+        "stay in",
+        "leave"
+      ],
+      "a": "leave",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Healthcare workers like doctors, nurses, pharmacists, and paramedics are real-life heroes who spend their lives helping others. They work day and night to keep people healthy and treat illnesses. Doctors use their knowledge and skills to check patients, diagnose diseases and provide treatments. Pharmacists play a very important role, too. They make sure patients receive the correct medicine and give advice on how to use it safely. Paramedics respond quickly in emergencies. They give help on the spot and take patients to hospitals.” The general idea of the text is about ___.",
+      "options": [
+        "mechanics",
+        "vets",
+        "actors",
+        "healthcare workers"
+      ],
+      "a": "healthcare workers",
+      "tag": "Reading"
+    },
+    {
+      "q": "He lives in a ___ cottage with a big garden.",
+      "options": [
+        "modern",
+        "dark",
+        "noisy",
+        "cozy"
+      ],
+      "a": "cozy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Egypt is rich in natural resources that help us live. The Nile River is our most important water resource, providing water for drinking and farming. We also have oil and natural gas, which are used to make fuel and electricity. Our fertile land along the Nile helps us grow crops like cotton and wheat. Additionally, Egypt’s deserts contain valuable minerals such as gold and iron. These treasures are vital for our country’s growth.” ___ is the most important water resource in Egypt.",
+      "options": [
+        "The Red Sea",
+        "Lake Nasser",
+        "The Nile River",
+        "The Mediterranean Sea"
+      ],
+      "a": "The Nile River",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Sometimes, the weather in Ancient Egypt brought problems like floods, droughts, and sandstorms. These problems affected the way people live. Sandstorms were very dangerous in Ancient Egypt.\nSandstorms, called Khamsin, brought strong, hot winds with sand. It was hard to see and breathe. People stayed inside to stay safe. They built their homes with thick mud bricks to protect themselves from the wind and sand.\nThe Ancient Egyptians didn’t have modern machines, but they found smart ways to survive. They worked hard, used simple tools, and protected themselves from heat, and floods.” The word ‘modern’ means ‘___’.",
+      "options": [
+        "old",
+        "new",
+        "slow",
+        "dangerous"
+      ],
+      "a": "new",
+      "tag": "Reading"
+    },
+    {
+      "q": "She always does her homework ___ night.",
+      "options": [
+        "beside",
+        "on",
+        "in",
+        "at"
+      ],
+      "a": "at",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Healthcare workers like doctors, nurses, pharmacists, and paramedics are real-life heroes who spend their lives helping others. They work day and night to keep people healthy and treat illnesses. Doctors use their knowledge and skills to check patients, diagnose diseases and provide treatments. Pharmacists play a very important role, too. They make sure patients receive the correct medicine and give advice on how to use it safely. Paramedics respond quickly in emergencies. They give help on the spot and take patients to hospitals.” The word ‘diseases’ means ‘___’.",
+      "options": [
+        "hero",
+        "care",
+        "health",
+        "illnesses"
+      ],
+      "a": "illnesses",
+      "tag": "Reading"
+    }
+  ],
+  "13": [
+    {
+      "q": "The big ship ___ for two months across the ocean.",
+      "options": [
+        "pulled",
+        "sailed",
+        "carried",
+        "flew"
+      ],
+      "a": "sailed",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I have lunch with my family ___ 2 p.m.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "under"
+      ],
+      "a": "at",
+      "tag": "Grammar"
+    },
+    {
+      "q": "True or False: Egypt’s forests contain gold and iron.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "False",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Crocodiles are very strong animals. They are the (1) ______ of the Nile! It’s amazing how all animals in the river find food to (2) ______. Each animal plays an (3) ______ role. That’s why we need to (4) ______ the river. We need to keep it clean and safe.” Complete (2): It’s amazing how all animals in the river find food to ___.",
+      "options": [
+        "important",
+        "die",
+        "survive",
+        "kings",
+        "protect"
+      ],
+      "a": "survive",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Sometimes, the weather in Ancient Egypt brought problems like floods, droughts, and sandstorms. These problems affected the way people live. Sandstorms were very dangerous in Ancient Egypt.\nSandstorms, called Khamsin, brought strong, hot winds with sand. It was hard to see and breathe. People stayed inside to stay safe. They built their homes with thick mud bricks to protect themselves from the wind and sand.\nThe Ancient Egyptians didn’t have modern machines, but they found smart ways to survive. They worked hard, used simple tools, and protected themselves from heat, and floods.” During sandstorms, it was ___ to see and breathe.",
+      "options": [
+        "easy",
+        "good",
+        "hard",
+        "healthy"
+      ],
+      "a": "hard",
+      "tag": "Reading"
+    },
+    {
+      "q": "I always have my favorite hot drink at the ___.",
+      "options": [
+        "coffee shop",
+        "hospital",
+        "bakery",
+        "library"
+      ],
+      "a": "coffee shop",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "They used a ___ to make a big hole in the ground.",
+      "options": [
+        "digger",
+        "ship",
+        "crown",
+        "ring"
+      ],
+      "a": "digger",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "True or False: Farmers keep their animals in the markets.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "False",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Crocodiles are very strong animals. They are the (1) ______ of the Nile! It’s amazing how all animals in the river find food to (2) ______. Each animal plays an (3) ______ role. That’s why we need to (4) ______ the river. We need to keep it clean and safe.” Complete (3): Each animal plays an ___ role.",
+      "options": [
+        "important",
+        "die",
+        "survive",
+        "kings",
+        "protect"
+      ],
+      "a": "important",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “There are many ways to stay healthy. One of these ways is to eat healthy food like (1) ______ and vegetables. Fruits and vegetables give us (2) ______. Playing (3) ______ is another way. We should play sports every day to be (4) ______ and strong.” Complete (1): One of these ways is to eat healthy food like ___ and vegetables.",
+      "options": [
+        "fit",
+        "habits",
+        "fruits",
+        "vitamins",
+        "sports"
+      ],
+      "a": "fruits",
+      "tag": "Reading"
+    },
+    {
+      "q": "Gold is bright and ___.",
+      "options": [
+        "fresh",
+        "shiny",
+        "colorful",
+        "liquid"
+      ],
+      "a": "shiny",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The football match is ___ Tuesday.",
+      "options": [
+        "of",
+        "in",
+        "at",
+        "on"
+      ],
+      "a": "on",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Droughts happened when there was not enough rain. The Nile’s water became low, and the land became (1) ______. Crops could not (2) ______. To solve this, the Ancient Egyptians made (3) ______ systems to bring water to their (4) ______.” Complete (1): The Nile’s water became low, and the land became ___.",
+      "options": [
+        "fields",
+        "dry",
+        "happen",
+        "irrigation",
+        "grow"
+      ],
+      "a": "dry",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Under the earth, we find precious materials called mineral resources. These resources are very (1) ___ in our daily lives. They include gold, (2) ___, copper, and iron. Each (3) ___ has its special qualities. All minerals are non-renewable, so we should use them wisely. (4) ___ work hard to get these resources from underground.” Complete (4): ___ work hard to get these resources from underground.",
+      "options": [
+        "diamond",
+        "dig",
+        "important",
+        "mineral",
+        "Miners"
+      ],
+      "a": "Miners",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Crocodiles are very strong animals. They are the (1) ______ of the Nile! It’s amazing how all animals in the river find food to (2) ______. Each animal plays an (3) ______ role. That’s why we need to (4) ______ the river. We need to keep it clean and safe.” Complete (4): That’s why we need to ___ the river.",
+      "options": [
+        "important",
+        "die",
+        "survive",
+        "kings",
+        "protect"
+      ],
+      "a": "protect",
+      "tag": "Reading"
+    },
+    {
+      "q": "Winter is ___ than summer.",
+      "options": [
+        "cold",
+        "the coldest",
+        "as cold",
+        "colder"
+      ],
+      "a": "colder",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Egypt builds new cities almost everywhere. My family and I live in the New Administrative Capital, 45 km east of Cairo. It’s a new city that helps reduce crowding in Cairo. The city is designed to be very smart. Modern technology is used to manage roads, water, energy, and almost everything. The city has green areas everywhere. It has also government offices and important buildings. The city where I live has the tallest building in Africa, the Iconic Tower, and a new airport! The Iconic Tower is 385 meters high and has 80 floors. It is made of strong glass and steel. From the top, I can see the whole city! People here can find great jobs and have a peaceful life. It is my favorite city in Egypt.” The word “strong” is the opposite of ___.",
+      "options": [
+        "loud",
+        "weak",
+        "funny",
+        "noisy"
+      ],
+      "a": "weak",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “There are many ways to stay healthy. One of these ways is to eat healthy food like (1) ______ and vegetables. Fruits and vegetables give us (2) ______. Playing (3) ______ is another way. We should play sports every day to be (4) ______ and strong.” Complete (2): Fruits and vegetables give us ___.",
+      "options": [
+        "fit",
+        "habits",
+        "fruits",
+        "vitamins",
+        "sports"
+      ],
+      "a": "vitamins",
+      "tag": "Reading"
+    },
+    {
+      "q": "Amr enjoys buying ___ with his family.",
+      "options": [
+        "games",
+        "toys",
+        "books",
+        "groceries"
+      ],
+      "a": "groceries",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My old ___ was red.",
+      "options": [
+        "misplaced",
+        "dislikes",
+        "bicycle",
+        "misspell"
+      ],
+      "a": "bicycle",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "The art class is ___ Thursday.",
+      "options": [
+        "of",
+        "in",
+        "at",
+        "on"
+      ],
+      "a": "on",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Droughts happened when there was not enough rain. The Nile’s water became low, and the land became (1) ______. Crops could not (2) ______. To solve this, the Ancient Egyptians made (3) ______ systems to bring water to their (4) ______.” Complete (2): Crops could not ___.",
+      "options": [
+        "fields",
+        "dry",
+        "happen",
+        "irrigation",
+        "grow"
+      ],
+      "a": "grow",
+      "tag": "Reading"
+    },
+    {
+      "q": "___ is goods which are carried by a large ship.",
+      "options": [
+        "Information",
+        "Traffic",
+        "Cargo",
+        "Furniture"
+      ],
+      "a": "Cargo",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “There are many ways to stay healthy. One of these ways is to eat healthy food like (1) ______ and vegetables. Fruits and vegetables give us (2) ______. Playing (3) ______ is another way. We should play sports every day to be (4) ______ and strong.” Complete (3): Playing ___ is another way.",
+      "options": [
+        "fit",
+        "habits",
+        "fruits",
+        "vitamins",
+        "sports"
+      ],
+      "a": "sports",
+      "tag": "Reading"
+    },
+    {
+      "q": "My uncle works ___ an oil company.",
+      "options": [
+        "from",
+        "to",
+        "by",
+        "for"
+      ],
+      "a": "for",
+      "tag": "Grammar"
+    },
+    {
+      "q": "I travel to Aswan ___ February.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "off"
+      ],
+      "a": "in",
+      "tag": "Grammar"
+    },
+    {
+      "q": "Read: “Even though the desert is hot and dry, many animals do well there. Snakes often eat small animals like rats or lizards to survive. Camels are well-adapted to the desert and eat plants to stay strong. Lizards get their energy by eating insects. Some desert animals, like owls, come out at night when it’s cooler, while others hide under rocks during the day to stay cool. Each animal in the desert has an important role, helping nature stay in balance.” Lizards eat ___ to get energy in the desert.",
+      "options": [
+        "plants",
+        "rats",
+        "insects",
+        "camels"
+      ],
+      "a": "insects",
+      "tag": "Reading"
+    },
+    {
+      "q": "At night, my uncle walks near the ___.",
+      "options": [
+        "centers",
+        "squares",
+        "fields",
+        "barns"
+      ],
+      "a": "fields",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “Under the earth, we find precious materials called mineral resources. These resources are very (1) ___ in our daily lives. They include gold, (2) ___, copper, and iron. Each (3) ___ has its special qualities. All minerals are non-renewable, so we should use them wisely. (4) ___ work hard to get these resources from underground.” Complete (3): Each ___ has its special qualities.",
+      "options": [
+        "diamond",
+        "dig",
+        "important",
+        "mineral",
+        "Miners"
+      ],
+      "a": "mineral",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Even though the desert is hot and dry, many animals do well there. Snakes often eat small animals like rats or lizards to survive. Camels are well-adapted to the desert and eat plants to stay strong. Lizards get their energy by eating insects. Some desert animals, like owls, come out at night when it’s cooler, while others hide under rocks during the day to stay cool. Each animal in the desert has an important role, helping nature stay in balance.” Owls usually come out ___ in the desert.",
+      "options": [
+        "during the day",
+        "at night",
+        "when it’s hot",
+        "when it rains"
+      ],
+      "a": "at night",
+      "tag": "Reading"
+    }
+  ],
+  "14": [
+    {
+      "q": "Read: “Droughts happened when there was not enough rain. The Nile’s water became low, and the land became (1) ______. Crops could not (2) ______. To solve this, the Ancient Egyptians made (3) ______ systems to bring water to their (4) ______.” Complete (3): To solve this, the Ancient Egyptians made ___ systems to bring water to their ___.",
+      "options": [
+        "fields",
+        "dry",
+        "happen",
+        "irrigation",
+        "grow"
+      ],
+      "a": "irrigation",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “This week, we learn about natural resources at school. Natural (1) ___ are things that we find in nature and help us in our daily (2) ___. Water, soil, minerals, wind and fossil (3) ___ are natural resources. Natural resources are very (4) ___, so we must use them wisely.” Complete (3): Water, soil, minerals, wind and fossil ___ are natural resources.",
+      "options": [
+        "resources",
+        "dangerous",
+        "fuels",
+        "important",
+        "lives"
+      ],
+      "a": "fuels",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Droughts happened when there was not enough rain. The Nile’s water became low, and the land became (1) ______. Crops could not (2) ______. To solve this, the Ancient Egyptians made (3) ______ systems to bring water to their (4) ______.” Complete (4): To solve this, the Ancient Egyptians made ___ systems to bring water to their ___.",
+      "options": [
+        "fields",
+        "dry",
+        "happen",
+        "irrigation",
+        "grow"
+      ],
+      "a": "fields",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Ziad is my cousin. He lives in a beautiful village. The village is small, but it is full of life and friendly people. Ziad lives with his family in a cozy cottage in the middle of the village. Every morning, he hears birds singing. The air is always fresh and the view is peaceful. The main square is the busiest part of Ziad’s village. On Saturdays, people meet there to shop at the market.” True or False: Ziad lives in a beautiful village.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “There are many ways to stay healthy. One of these ways is to eat healthy food like (1) ______ and vegetables. Fruits and vegetables give us (2) ______. Playing (3) ______ is another way. We should play sports every day to be (4) ______ and strong.” Complete (4): We should play sports every day to be ___ and strong.",
+      "options": [
+        "fit",
+        "habits",
+        "fruits",
+        "vitamins",
+        "sports"
+      ],
+      "a": "fit",
+      "tag": "Reading"
+    },
+    {
+      "q": "True or False: We find minerals underground.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Ziad is my cousin. He lives in a beautiful village. The village is small, but it is full of life and friendly people. Ziad lives with his family in a cozy cottage in the middle of the village. Every morning, he hears birds singing. The air is always fresh and the view is peaceful. The main square is the busiest part of Ziad’s village. On Saturdays, people meet there to shop at the market.” People in Ziad’s village are ___.",
+      "options": [
+        "lazy",
+        "worried",
+        "friendly",
+        "scared"
+      ],
+      "a": "friendly",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Water is very important for our life. We can find it in rivers and lakes. There are many rivers around the world. The Nile River is one of the longest rivers around the world. Plants need water to grow. Animals look for water to stay alive. We should protect the river. Water is important for drinking and farming. The Nile River is a vital water resource. The Nile helps us grow crops like cotton and wheat. People drink water when they are thirsty. Without water life would stop. Water has no shape, but it can shape the world. It never stops moving. Water sometimes floods and sometimes freezes.” True or False: Animals look for water to stay dangerous.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "False",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Ahmed and his family went on a trip to Aswan. They went by train. On their way, they enjoyed the Nile River. It’s one of the longest rivers in the world. They saw different kinds of colorful fish. Small fish eat plants in the water. These plants are called water weeds. They also saw different kinds of birds. Birds eat small fish, insects and even plants near the river. In Aswan, they saw crocodiles. Crocodiles are the kings of the Nile. Ahmed’s father said that they should keep the Nile River clean.” The word ‘Small’ is the opposite of ‘___’.",
+      "options": [
+        "deep",
+        "short",
+        "large",
+        "old"
+      ],
+      "a": "large",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “One summer, the weather became extremely hot. The sun was strong, and the (1) ______ started to dry up. The frogs got (2) ______. They knew they couldn’t (3) ______ in the pond any longer because there wasn’t enough water for them. They decided to leave the pond for a new home where they could live (4) ______.” Complete (4): They decided to leave the pond for a new home where they could live ___.",
+      "options": [
+        "stay",
+        "worried",
+        "pond",
+        "safely",
+        "dry"
+      ],
+      "a": "safely",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Once, there were two frogs who couldn’t live in a pond any longer. So, they decided to look for a new (1) ______. After a long time, they saw a (2) ______ well. One of the frogs said, ‘This (3) ______ looks like a great place for us to live!’ But the other frog thought it wasn’t safe. So, they (4) ______ for a better home.” Complete (2): After a long time, they saw a ___ well.",
+      "options": [
+        "damage",
+        "deep",
+        "well",
+        "home",
+        "searched"
+      ],
+      "a": "deep",
+      "tag": "Reading"
+    },
+    {
+      "q": "You have to be brave. Don’t ___.",
+      "options": [
+        "try",
+        "load",
+        "give up",
+        "get up"
+      ],
+      "a": "give up",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My dad always comes back home ___ the evening.",
+      "options": [
+        "with",
+        "on",
+        "in",
+        "at"
+      ],
+      "a": "in",
+      "tag": "Grammar"
+    },
+    {
+      "q": "She ___ her plant, so it dies.",
+      "options": [
+        "always waters",
+        "rarely waters",
+        "waters often",
+        "waters rarely"
+      ],
+      "a": "rarely waters",
+      "tag": "Grammar"
+    },
+    {
+      "q": "True or False: Minerals help our country grow.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "True",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “I live in an amazing village with my family. We have a great community (1) ___. There, we have restaurants and also a (2) ___. At night, the village is (3) ___. I walk near the fields and look at the (4) ___. My village is a happy place to live in.” Complete (2): There, we have restaurants and also a ___.",
+      "options": [
+        "stars",
+        "busiest",
+        "center",
+        "cinema",
+        "quiet"
+      ],
+      "a": "cinema",
+      "tag": "Reading"
+    },
+    {
+      "q": "After the accident, he went to the hospital for ___.",
+      "options": [
+        "ticket",
+        "rest",
+        "fun",
+        "treatment"
+      ],
+      "a": "treatment",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "My mom made a list of ___ before going shopping.",
+      "options": [
+        "trucks",
+        "habits",
+        "rides",
+        "groceries"
+      ],
+      "a": "groceries",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “I live in an amazing village with my family. We have a great community (1) ___. There, we have restaurants and also a (2) ___. At night, the village is (3) ___. I walk near the fields and look at the (4) ___. My village is a happy place to live in.” Complete (3): At night, the village is ___.",
+      "options": [
+        "stars",
+        "busiest",
+        "center",
+        "cinema",
+        "quiet"
+      ],
+      "a": "quiet",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “On a warm morning, the flowers smiled, and the birds sang happily. The (1) ______ shone brightly, making everything look golden. By the afternoon, a hot (2) ______ made people stay inside. At night, the cool (3) ______ returned, and everyone felt comfortable again. Nature’s moods can change from hour to hour. We must take (4) ______ and stay prepared.” Complete (3): At night, the cool ___ returned, and everyone felt comfortable again.",
+      "options": [
+        "sun",
+        "farmers",
+        "breeze",
+        "heat wave",
+        "care"
+      ],
+      "a": "breeze",
+      "tag": "Reading"
+    },
+    {
+      "q": "Insects give lizards ___.",
+      "options": [
+        "water",
+        "energy",
+        "rock",
+        "home"
+      ],
+      "a": "energy",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Blood carries ___ and nutrients to every body cell.",
+      "options": [
+        "stress",
+        "nerves",
+        "oxygen",
+        "water"
+      ],
+      "a": "oxygen",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "We need ___ to light our house.",
+      "options": [
+        "minerals",
+        "soil",
+        "electricity",
+        "wind"
+      ],
+      "a": "electricity",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "True or False: The land near the Nile is poor.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "a": "False",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Last week, I read an interesting story. It was about two frogs. The two frogs were best friends. They lived together in a small pond near the edge of the village. One summer, the sun was strong, and the pond started to dry up. The frogs got worried. They decided to leave the pond. The two frogs leaped through fields and grass, looking for another pond. After a long time, they saw a deep well. One of the frogs thought it was a great place for them to live! The water was cool, and it was very deep. The other frog thought it wasn’t safe for them. They decided not to live in the well. Instead, they kept leaping and searching for a safe home.” The word ‘leaped’ means to ‘___’.",
+      "options": [
+        "eat quickly",
+        "run fast",
+        "walk slowly",
+        "jump high"
+      ],
+      "a": "jump high",
+      "tag": "Reading"
+    },
+    {
+      "q": "___ are natural substances found in the earth.",
+      "options": [
+        "Winds",
+        "Minerals",
+        "Sunlight",
+        "Water"
+      ],
+      "a": "Minerals",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "Read: “My little sister likes animals so much. She has a lot of pictures of (1) ______ in her room. She knows a lot of information about each animal. She prefers (2) ______ animals so much. Her favorite animal is the (3) ______. Camels can live for a long time without water. They eat (4) ______ to stay strong.” Complete (2): She prefers ___ animals so much.",
+      "options": [
+        "plants",
+        "birds",
+        "camel",
+        "animals",
+        "desert"
+      ],
+      "a": "desert",
+      "tag": "Reading"
+    },
+    {
+      "q": "Read: “Once, there were two frogs who couldn’t live in a pond any longer. So, they decided to look for a new (1) ______. After a long time, they saw a (2) ______ well. One of the frogs said, ‘This (3) ______ looks like a great place for us to live!’ But the other frog thought it wasn’t safe. So, they (4) ______ for a better home.” Complete (3): One of the frogs said, ‘This ___ looks like a great place for us to live!’",
+      "options": [
+        "damage",
+        "deep",
+        "well",
+        "home",
+        "searched"
+      ],
+      "a": "well",
+      "tag": "Reading"
+    },
+    {
+      "q": "___ means the things that are being loaded on the ships.",
+      "options": [
+        "Cargo",
+        "Fuel",
+        "Soil",
+        "Drought"
+      ],
+      "a": "Cargo",
+      "tag": "Vocabulary"
+    },
+    {
+      "q": "I travel to Aswan ___ February.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "off"
+      ],
+      "a": "in",
+      "tag": "Grammar"
+    }
+  ]
+};
+
+// ============================================================
+//  App
+// ============================================================
+let currentModel = 1;
+let studentName = '';
+let quiz = [];              // questions of the current attempt (after shuffling)
+let wrongAnswersLog = [];
+let skillStats = {};
+const SKILL_ORDER = ['Vocabulary', 'Grammar', 'Reading', 'Phonics'];
+const skillKeys = () => SKILL_ORDER.filter(k => skillStats[k]).concat(Object.keys(skillStats).filter(k => SKILL_ORDER.indexOf(k) < 0));
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+// Shuffle the questions, but keep questions that share one reading passage together and in order: Complete (1), (2), (3)...
+function orderQuestions(list) {
+  const re = /^Read:\s*[“\"]([\s\S]*?)[”\"]\s*(.*)$/;
+  const blocks = [], byPassage = {};
+  list.forEach(x => {
+    const m = x.tag === 'Reading' ? x.q.match(re) : null;
+    if (!m) { blocks.push([x]); return; }
+    if (!byPassage[m[1]]) { byPassage[m[1]] = []; blocks.push(byPassage[m[1]]); }
+    byPassage[m[1]].push(x);
+  });
+  const num = x => { const m = x.q.match(/Complete \((\d+)\)/); return m ? +m[1] : 1e6; };
+  blocks.forEach(b => { if (b.length > 1) b.sort((p, q) => num(p) - num(q)); });
+  return shuffle(blocks).flat();
+}
+
+function showScreen(id) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  $(id).classList.add('active');
+  window.scrollTo(0, 0);
+}
+
+window.onload = () => {
+  const tabs = $('model-tabs');
+  for (let i = 1; i <= 14; i++) {
+    const b = document.createElement('button');
+    b.className = 'tab-btn';
+    b.innerText = `Module ${i}`;
+    b.onclick = () => startApp(i);
+    tabs.appendChild(b);
+  }
+  if (TEACHER_PHONE) {
+    $('teacher-phone-group').style.display = 'none';
+  } else {
+    try { $('teacherPhone').value = localStorage.getItem('teacherPhone') || ''; } catch (e) { /* storage not available */ }
+  }
+};
+
+function startApp(id) {
+  const n = $('studentName');
+  if (!n.value.trim()) {
+    alert('Please enter your name first!\nمن فضلك اكتب اسمك يا بطل');
+    n.focus();
+    return;
+  }
+  studentName = n.value.trim();
+  loadModel(id);
+  showScreen('quiz-screen');
+}
+
+function updateProgress() {
+  const done = document.querySelectorAll('#quiz-content input[type=radio]:checked').length;
+  $('progress-bar').style.width = `${done / quiz.length * 100}%`;
+}
+
+function loadModel(id) {
+  currentModel = id;
+  const base = allModels[String(id)].map(x => ({
+    q: x.q, a: x.a, tag: x.tag,
+    options: SHUFFLE_OPTIONS ? shuffle(x.options) : x.options.slice()
+  }));
+  quiz = SHUFFLE_QUESTIONS ? orderQuestions(base) : base;
+
+  $('model-title').innerText = `📝 Grade 5 - Final Revision - Module ${id}`;
+  $('question-counter').innerText = `${quiz.length} multiple-choice questions`;
+  $('progress-bar').style.width = '0%';
+
+  const c = $('quiz-content');
+  c.innerHTML = '';
+  quiz.forEach((x, i) => {
+    const card = document.createElement('div');
+    card.className = 'question-card';
+
+    const readingMatch = x.tag === 'Reading' ? x.q.match(/^Read:\s*[“\"]([\s\S]*?)[”\"]\s*(.*)$/) : null;
+    if (readingMatch) {
+      const passage = document.createElement('div');
+      passage.className = 'reading-passage';
+      passage.innerText = `📖 ${readingMatch[1]}`;
+      card.appendChild(passage);
+      const q = document.createElement('div');
+      q.className = 'reading-question';
+      q.innerText = `${i + 1}. ${readingMatch[2]}`;
+      card.appendChild(q);
+    } else {
+      const q = document.createElement('div');
+      q.className = 'question-text';
+      q.innerText = `${i + 1}. ${x.q}`;
+      card.appendChild(q);
+    }
+
+    const g = document.createElement('div');
+    g.className = 'options-grid';
+    x.options.forEach(o => {
+      const l = document.createElement('label');
+      l.className = 'option-label';
+      const r = document.createElement('input');
+      r.type = 'radio';
+      r.name = `q${i}`;
+      r.value = o;
+      r.onchange = () => {
+        g.querySelectorAll('.option-label').forEach(el => el.classList.remove('selected'));
+        l.classList.add('selected');
+        updateProgress();
+      };
+      l.appendChild(r);
+      l.appendChild(document.createTextNode(o));
+      g.appendChild(l);
+    });
+    card.appendChild(g);
+    c.appendChild(card);
+  });
+}
+
+function submitQuiz() {
+  const answered = quiz.filter((_, i) => document.querySelector(`input[name=q${i}]:checked`)).length;
+  const ok = answered < quiz.length
+    ? confirm(`You answered ${answered} of ${quiz.length}. Finish anyway?`)
+    : confirm('Are you sure you want to finish the quiz?');
+  if (ok) gradeQuiz();
+}
+
+function gradeQuiz() {
+  let score = 0;
+  wrongAnswersLog = [];
+  skillStats = {};
+  quiz.forEach((x, i) => {
+    if (!skillStats[x.tag]) skillStats[x.tag] = { correct: 0, total: 0 };
+    const st = skillStats[x.tag];
+    st.total++;
+    const sel = document.querySelector(`input[name=q${i}]:checked`);
+    if (sel && sel.value === x.a) {
+      score++;
+      st.correct++;
+    } else {
+      wrongAnswersLog.push({ n: i + 1, q: x.q, user: sel ? sel.value : 'No Answer', correct: x.a, tag: x.tag });
+    }
+  });
+  showResults(score, quiz.length);
+}
+
+function showResults(score, total) {
+  showScreen('result-screen');
+
+  const s = $('score-display');
+  s.innerText = `${score}/${total}`;
+  const noAnswer = wrongAnswersLog.filter(x => x.user === 'No Answer').length;
+  $('result-summary').innerText = `Answered: ${total - noAnswer}/${total} | Mistakes: ${wrongAnswersLog.length}`;
+
+  // per-skill chips
+  $('skills-box').innerHTML = skillKeys().map(k => {
+    const st = skillStats[k];
+    const p = st.correct / st.total;
+    const cls = p >= 0.8 ? 'good' : p >= 0.5 ? 'mid' : 'low';
+    return `<div class="skill-chip ${cls}">${esc(k)}<small>${st.correct}/${st.total}</small></div>`;
+  }).join('');
+
+  // mistakes review
+  const box = $('mistakes-section');
+  if (wrongAnswersLog.length) {
+    box.innerHTML = '<div class="mistakes-title" lang="ar" dir="rtl">مراجعة الأخطاء</div>' +
+      wrongAnswersLog.map(x => {
+        const user = x.user === 'No Answer' ? 'لم تجب' : x.user;
+        return `<div class="mistake-item">
+          <div class="mistake-q">${x.n}. ${esc(x.q)}</div>
+          <div class="wrong-answer" lang="ar" dir="rtl">❌ إجابتك: <bdi>${esc(user)}</bdi></div>
+          <div class="correct-answer" lang="ar" dir="rtl">✅ الإجابة الصحيحة: <bdi>${esc(x.correct)}</bdi></div>
+        </div>`;
+      }).join('');
+  } else {
+    box.innerHTML = '<div class="mistakes-title" lang="ar" dir="rtl" style="color:#168f62">ممتاز! لا توجد أخطاء 🎉</div>';
+  }
+
+  // encouragement (Arabic, name isolated so it never scrambles the sentence)
+  const p = score / total * 100;
+  const m = $('encouragement-msg');
+  const nm = `<bdi>${esc(studentName)}</bdi>`;
+  m.lang = 'ar'; m.dir = 'rtl';
+  if (p === 100)      { s.style.background = '#2ed573'; m.innerHTML = `ممتاز يا ${nm}! 🏆`; }
+  else if (p >= 80)   { s.style.background = '#1e90ff'; m.innerHTML = `رائع يا ${nm}! 💪`; }
+  else if (p >= 50)   { s.style.background = '#ffa502'; m.innerHTML = `جيد يا ${nm}، راجع أخطاءك 👍`; }
+  else                { s.style.background = '#ff4757'; m.innerHTML = `لا تيأس يا ${nm}، حاول مرة أخرى ❤️`; }
+}
+
+function retryModule() {
+  loadModel(currentModel);
+  showScreen('quiz-screen');
+}
+
+function backToModules() {
+  showScreen('welcome-screen');   // the student name stays filled in
+}
+
+// ---------- WhatsApp report ----------
+function normalizePhone(v) {
+  let d = String(v).replace(/\D/g, '');
+  if (d.indexOf('0020') === 0) d = d.slice(4);                          // 0020 1xx...
+  else if (d.indexOf('20') === 0 && d.length >= 12) d = d.slice(2);     // +20 1xx...
+  if (d.charAt(0) === '0') d = d.slice(1);                              // 01xx...
+  return (d.length === 10 && d.charAt(0) === '1') ? '20' + d : null;
+}
+
+function getTeacherPhone() {
+  const input = TEACHER_PHONE || $('teacherPhone').value;
+  const phone = normalizePhone(input);
+  if (!phone) {
+    alert('Please enter a valid Egyptian mobile number, e.g. 01xxxxxxxxx\nمن فضلك اكتب رقم موبايل مصري صحيح');
+    return null;
+  }
+  if (!TEACHER_PHONE) {
+    try { localStorage.setItem('teacherPhone', $('teacherPhone').value.trim()); } catch (e) { /* ignore */ }
+  }
+  return phone;
+}
+
+// For reading questions, drop the passage and keep only the question itself
+function shortQuestion(q) {
+  const i = q.lastIndexOf('”');
+  return (q.indexOf('Read:') === 0 && i > -1) ? q.slice(i + 1).trim() : q;
+}
+
+function sendWhatsApp() {
+  const phone = getTeacherPhone();
+  if (!phone) return;
+
+  const skills = skillKeys().map(k => `${k} ${skillStats[k].correct}/${skillStats[k].total}`).join(' | ');
+  let msg = `*Final Revision - Grade 5*\n--------------------\n` +
+            `👤 *Student:* ${studentName}\n` +
+            `📝 *Module:* ${currentModel}\n` +
+            `📊 *Score:* ${$('score-display').innerText}\n` +
+            `🧩 *Skills:* ${skills}\n`;
+
+  if (wrongAnswersLog.length) {
+    msg += `\n*Mistakes (${wrongAnswersLog.length}):*\n`;
+    wrongAnswersLog.slice(0, MAX_MISTAKES_IN_REPORT).forEach(x => {
+      msg += `• [${x.tag}] ${shortQuestion(x.q)} → ${x.user} ✗ (correct: ${x.correct})\n`;
+    });
+    if (wrongAnswersLog.length > MAX_MISTAKES_IN_REPORT) {
+      msg += `… and ${wrongAnswersLog.length - MAX_MISTAKES_IN_REPORT} more\n`;
+    }
+  } else {
+    msg += '🎉 *Perfect score!*';
+  }
+
+  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`, '_blank');
+}
+
+</script>
+</body>
+</html>
